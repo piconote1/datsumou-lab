@@ -33,6 +33,14 @@ export default {
 		if (url.pathname === "/sitemap-index.xml") {
 			return new Response("Not found", { status: 404, headers: { "Content-Type": "text/plain; charset=utf-8" } });
 		}
+		// 子サイトマップの新しい URL（2026-11-29）。/sitemaps/posts.xml などを、中で /sitemap-posts.xml などに振り替える（中身は同じ）。
+		// 旧 URL（/sitemap-posts.xml など）は、目次（/sitemap.xml）経由で Google が取りに来ない（原因は未確定。
+		// 2026-11-21 に Search Console で直接送信→削除した履歴が関係している可能性）。目次には、履歴のない新しい URL を載せて試す。旧 URL も 200 のまま残す。
+		const childSitemap = /^\/sitemaps\/(posts|pages|categories)\.xml$/.exec(url.pathname);
+		if (childSitemap) {
+			url.pathname = `/sitemap-${childSitemap[1]}.xml`;
+			request = new Request(url.toString(), request);
+		}
 		const isPublicGetHtml =
 			request.method === "GET" &&
 			!LOCAL_HOST.test(url.hostname) &&

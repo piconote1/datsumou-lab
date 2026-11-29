@@ -41,7 +41,8 @@ export const GET: APIRoute = async ({ url }) => {
 	const lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'];
 	for (const i of items) {
 		lines.push("  <sitemap>");
-		lines.push(`    <loc>${esc(`${origin}/sitemap-${i.name}.xml`)}</loc>`);
+		// 子の URL は /sitemaps/〜.xml（2026-11-29）。worker.ts で /sitemap-〜.xml に振り替える。理由は worker.ts を参照。
+		lines.push(`    <loc>${esc(`${origin}/sitemaps/${i.name}.xml`)}</loc>`);
 		lines.push(`    <lastmod>${esc(i.lastmod)}</lastmod>`);
 		lines.push("  </sitemap>");
 	}
