@@ -260,10 +260,7 @@
 .dt-tabs [data-tab-title="仕様"] thead th:nth-child(3){width:27%}
 .dt-tabs [data-tab-title="仕様"] thead th:nth-child(4){width:37%}
 .dt-tabs [data-tab-title="効果・痛み"] thead th:nth-child(1),.dt-tabs [data-tab-title="効果・痛み"] tbody tr>th:first-child{width:19%;min-width:0;max-width:none}
-.dt-tabs [data-tab-title="効果・痛み"] thead th:nth-child(2){width:16%}
-.dt-tabs [data-tab-title="効果・痛み"] thead th:nth-child(3){width:23%}
-.dt-tabs [data-tab-title="効果・痛み"] thead th:nth-child(4){width:23%}
-.dt-tabs [data-tab-title="効果・痛み"] thead th:nth-child(5){width:19%}
+.dt-tabs [data-tab-title="効果・痛み"] thead th:nth-child(2),.dt-tabs [data-tab-title="効果・痛み"] thead th:nth-child(3),.dt-tabs [data-tab-title="効果・痛み"] thead th:nth-child(4),.dt-tabs [data-tab-title="効果・痛み"] thead th:nth-child(5){width:20.25%}
 .dt-tabs [data-tab-title="価格・承認"] thead th:nth-child(1),.dt-tabs [data-tab-title="価格・承認"] tbody tr>th:first-child{width:19%;min-width:0;max-width:none}
 .dt-tabs [data-tab-title="価格・承認"] thead th:nth-child(2){width:30%}
 .dt-tabs [data-tab-title="価格・承認"] thead th:nth-child(3){width:22%}
