@@ -250,3 +250,21 @@
 .dt-map-tabs .dt-tabs__tab{padding:9px 2px;font-size:12px}
 .dt-map-panel{padding:10px}
 .dt-map-box,.dt-map-box iframe,.dt-map-box a.dt-map-embed,.dt-map-facade{min-height:340px;height:340px}}
+
+/* 脱毛機の一覧（機種ごと）のタブ表の列幅。記事のHTMLブロックでは style 属性と colgroup が取り除かれるため、CSS で指定する。2026-12-01 */
+.dt-tabs [data-tab-title="仕様"] table,
+.dt-tabs [data-tab-title="効果・痛み"] table,
+.dt-tabs [data-tab-title="価格・承認"] table{table-layout:fixed;min-width:640px}
+.dt-tabs [data-tab-title="仕様"] thead th:nth-child(1),.dt-tabs [data-tab-title="仕様"] tbody tr>th:first-child{width:19%;min-width:0;max-width:none}
+.dt-tabs [data-tab-title="仕様"] thead th:nth-child(2){width:17%}
+.dt-tabs [data-tab-title="仕様"] thead th:nth-child(3){width:27%}
+.dt-tabs [data-tab-title="仕様"] thead th:nth-child(4){width:37%}
+.dt-tabs [data-tab-title="効果・痛み"] thead th:nth-child(1),.dt-tabs [data-tab-title="効果・痛み"] tbody tr>th:first-child{width:19%;min-width:0;max-width:none}
+.dt-tabs [data-tab-title="効果・痛み"] thead th:nth-child(2){width:16%}
+.dt-tabs [data-tab-title="効果・痛み"] thead th:nth-child(3){width:23%}
+.dt-tabs [data-tab-title="効果・痛み"] thead th:nth-child(4){width:23%}
+.dt-tabs [data-tab-title="効果・痛み"] thead th:nth-child(5){width:19%}
+.dt-tabs [data-tab-title="価格・承認"] thead th:nth-child(1),.dt-tabs [data-tab-title="価格・承認"] tbody tr>th:first-child{width:19%;min-width:0;max-width:none}
+.dt-tabs [data-tab-title="価格・承認"] thead th:nth-child(2){width:30%}
+.dt-tabs [data-tab-title="価格・承認"] thead th:nth-child(3){width:22%}
+.dt-tabs [data-tab-title="価格・承認"] thead th:nth-child(4){width:29%}
