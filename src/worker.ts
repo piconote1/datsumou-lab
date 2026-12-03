@@ -7,6 +7,39 @@ export { PluginBridge };
 // ローカル確認（localhost など）では転送しない。
 const LOCAL_HOST = /^(localhost|127\.0\.0\.1|\[::1\]|.*\.local)$/i;
 
+// 旧サイトの URL は 410（完全に削除済み）を返す（2026-12-03）。
+// このドメインは、2011〜2021 に別の脱毛サイト（WordPress）、2023 に中国語の小説サイト（/xiaoshuo/ 等）が使っていた。
+// Google はその URL を今も記録しており（例: /sitemap.xml の参照元が /xiaoshuo/〜/amp）、Googlebot も取りに来る。
+// 404 より 410 のほうが「戻らない」ことが明確なので、記録を早く捨ててもらう狙い（効果の大きさは未確認）。
+// 対象は Wayback Machine の記録（C:\AiProject\scratch\datsumou-lab-old-urls\）から、今のサイトで使っていないパスだけ。
+// 今のサイトのパス（/posts /pages /category/今のカテゴリー /tag /search /brand /hero /_astro /_emdash 等）は含めない。
+// 新しいページやカテゴリーを、下の名前で作るときは、ここから外すこと。
+const OLD_SITE_TOP = new Set([
+	// 2023 中国語の小説サイト
+	"xiaoshuo", "read", "web", "paihangbang", "booklist", "bookcase", "%E9%9A%90%E7%A7%81%E6%94%BF%E7%AD%96",
+	// 旧 WordPress（脱毛サイト）
+	"admin", "wp-json", "wp-content", "wp-includes", "wp-admin", "wp-login.php", "xmlrpc.php", "wp-sitemap.xml",
+	"salon", "knowledge", "parts", "question", "esthe-vs-medical", "taiken", "esthesalon", "relation", "vio", "self",
+	"iryou", "choose", "real-voice", "beginner", "problem", "top", "cautions", "area", "index.html", "terms",
+	"sitemap", "sample-page", "privacy-policy", "privacy", "piubello.html", "musee-pla.html", "musee-pla", "loader.js",
+	"hygienina.html", "history", "ginza", "food", "follow", "feed", "emoreju", "emo", "e-laby.html", "datsumouki",
+	"cream-2", "corporate", "copyright", "contact", "concept", "comments", "churu-hada", "brazilianwax.html", "author",
+]);
+// 旧 WordPress のカテゴリー（今のカテゴリー basic faq money region select visit とは重ならない）
+const OLD_SITE_CATEGORY = new Set([
+	"beginner", "cautions", "esthe-vs-medical", "esthesalon", "knowledge", "parts",
+	"problem", "question", "relation", "self", "taiken", "vio",
+]);
+// 旧 WordPress のトップに付いていた問い合わせ（/?p=102 など）。今はトップがそのまま表示され、同じ内容の URL が増える。
+// utm_ などの計測用の問い合わせは含めない。
+const OLD_SITE_ROOT_PARAMS = ["p", "page_id", "cat", "attachment_id", "m", "q", "PHPSESSID"];
+function isOldSiteUrl(pathname: string, params?: URLSearchParams): boolean {
+	const seg = pathname.split("/").filter(Boolean);
+	if (seg.length === 0) return !!params && OLD_SITE_ROOT_PARAMS.some((k) => params.has(k));
+	if (OLD_SITE_TOP.has(seg[0])) return true;
+	return seg[0] === "category" && seg.length >= 2 && OLD_SITE_CATEGORY.has(seg[1]);
+}
+
 export default {
 	...handler,
 	async fetch(request: Request, env: unknown, ctx: ExecutionContext): Promise<Response> {
@@ -16,6 +49,13 @@ export default {
 			// GET・HEAD は 301、それ以外は、方法を保つ 308
 			const status = request.method === "GET" || request.method === "HEAD" ? 301 : 308;
 			return Response.redirect(url.toString(), status);
+		}
+		// 旧サイトの URL は、転送せずに 410（上の OLD_SITE_TOP を参照）
+		if ((request.method === "GET" || request.method === "HEAD") && isOldSiteUrl(url.pathname, url.searchParams)) {
+			return new Response("Gone", {
+				status: 410,
+				headers: { "Content-Type": "text/plain; charset=utf-8", "X-Robots-Tag": "noindex" },
+			});
 		}
 		// 末尾が「/」の URL（トップ・管理画面・API を除く）は、「/」なしの URL へ 301 で転送する（2026-11-20）。
 		// 同じ内容が2つの URL で表示されるのを防ぐ。
