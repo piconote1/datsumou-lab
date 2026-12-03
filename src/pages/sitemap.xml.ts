@@ -41,8 +41,11 @@ export const GET: APIRoute = async ({ url }) => {
 	const lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'];
 	for (const i of items) {
 		lines.push("  <sitemap>");
-		// 子の URL は /sitemaps/〜.xml（2026-11-29）。worker.ts で /sitemap-〜.xml に振り替える。理由は worker.ts を参照。
-		lines.push(`    <loc>${esc(`${origin}/sitemaps/${i.name}.xml`)}</loc>`);
+		// 子の URL は、サイトのルート直下の /sitemap-〜.xml にする（2026-12-03 に /sitemaps/〜.xml から戻した）。
+		// Google の決まり: Search Console で直接送信しないサイトマップが伝えられるのは、置き場所の親ディレクトリ以下の URL だけ。
+		// /sitemaps/ に置くと、目次経由では /posts/〜 などが範囲外になり、検出 0 になる。
+		// https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap?hl=ja
+		lines.push(`    <loc>${esc(`${origin}/sitemap-${i.name}.xml`)}</loc>`);
 		lines.push(`    <lastmod>${esc(i.lastmod)}</lastmod>`);
 		lines.push("  </sitemap>");
 	}

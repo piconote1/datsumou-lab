@@ -33,9 +33,10 @@ export default {
 		if (url.pathname === "/sitemap-index.xml") {
 			return new Response("Not found", { status: 404, headers: { "Content-Type": "text/plain; charset=utf-8" } });
 		}
-		// 子サイトマップの新しい URL（2026-11-29）。/sitemaps/posts.xml などを、中で /sitemap-posts.xml などに振り替える（中身は同じ）。
-		// 旧 URL（/sitemap-posts.xml など）は、目次（/sitemap.xml）経由で Google が取りに来ない（原因は未確定。
-		// 2026-11-21 に Search Console で直接送信→削除した履歴が関係している可能性）。目次には、履歴のない新しい URL を載せて試す。旧 URL も 200 のまま残す。
+		// /sitemaps/posts.xml などを、中で /sitemap-posts.xml などに振り替える（中身は同じ）。
+		// 2026-11-29 に目次の子をこの URL にしたが、サブフォルダのため目次経由では /posts/〜 が範囲外になり、検出 0 だった。
+		// 2026-12-03 に目次の子はルートの /sitemap-〜.xml に戻した（sitemap.xml.ts を参照）。
+		// この3本は 2026-12-03 に Search Console へ直接登録したので、振り替えは残す（消すと登録済みのサイトマップが 404 になる）。
 		const childSitemap = /^\/sitemaps\/(posts|pages|categories)\.xml$/.exec(url.pathname);
 		if (childSitemap) {
 			url.pathname = `/sitemap-${childSitemap[1]}.xml`;
