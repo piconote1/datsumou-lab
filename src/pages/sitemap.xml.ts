@@ -41,11 +41,13 @@ export const GET: APIRoute = async ({ url }) => {
 	const lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'];
 	for (const i of items) {
 		lines.push("  <sitemap>");
-		// 子の URL は、サイトのルート直下の /sitemap-〜.xml にする（2026-12-03 に /sitemaps/〜.xml から戻した）。
-		// Google の決まり: Search Console で直接送信しないサイトマップが伝えられるのは、置き場所の親ディレクトリ以下の URL だけ。
-		// /sitemaps/ に置くと、目次経由では /posts/〜 などが範囲外になり、検出 0 になる。
-		// https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap?hl=ja
-		lines.push(`    <loc>${esc(`${origin}/sitemap-${i.name}.xml`)}</loc>`);
+		// 子の URL は、サイトのルート直下の /sitemap-〜-v2.xml（2026-12-03）。worker.ts で /sitemap-〜.xml に振り替える（中身は同じ）。
+		// ・ルート直下にする理由: Google の決まりで、Search Console で直接送信しないサイトマップが伝えられるのは、
+		//   置き場所の親ディレクトリ以下の URL だけ。/sitemaps/ に置くと /posts/〜 などが範囲外になり、検出 0 になる。
+		//   https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap?hl=ja
+		// ・新しい名前にする理由: /sitemap-〜.xml は 2026-11-21 に Search Console・Bing で直接送信→削除した履歴があり、
+		//   目次経由では検出 0 のまま（けんと側は履歴がなく、同じ形で認識される）。履歴のない URL を載せる。
+		lines.push(`    <loc>${esc(`${origin}/sitemap-${i.name}-v2.xml`)}</loc>`);
 		lines.push(`    <lastmod>${esc(i.lastmod)}</lastmod>`);
 		lines.push("  </sitemap>");
 	}

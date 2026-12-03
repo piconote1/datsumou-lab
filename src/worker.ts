@@ -33,11 +33,13 @@ export default {
 		if (url.pathname === "/sitemap-index.xml") {
 			return new Response("Not found", { status: 404, headers: { "Content-Type": "text/plain; charset=utf-8" } });
 		}
-		// /sitemaps/posts.xml などを、中で /sitemap-posts.xml などに振り替える（中身は同じ）。
-		// 2026-11-29 に目次の子をこの URL にしたが、サブフォルダのため目次経由では /posts/〜 が範囲外になり、検出 0 だった。
-		// 2026-12-03 に目次の子はルートの /sitemap-〜.xml に戻した（sitemap.xml.ts を参照）。
-		// この3本は 2026-12-03 に Search Console へ直接登録したので、振り替えは残す（消すと登録済みのサイトマップが 404 になる）。
-		const childSitemap = /^\/sitemaps\/(posts|pages|categories)\.xml$/.exec(url.pathname);
+		// 子サイトマップの別名を、中で /sitemap-posts.xml などに振り替える（中身は同じ）。
+		// ・/sitemap-〜-v2.xml: 目次（/sitemap.xml）に載せている子（2026-12-03〜）。理由は sitemap.xml.ts を参照。
+		// ・/sitemaps/〜.xml: 2026-11-29〜12-03 に目次に載せていた子。サブフォルダのため目次経由では検出 0 だった。
+		//   2026-12-03 に Search Console へ直接登録したので、振り替えは残す（消すと登録済みのサイトマップが 404 になる）。
+		const childSitemap =
+			/^\/sitemap-(posts|pages|categories)-v2\.xml$/.exec(url.pathname) ??
+			/^\/sitemaps\/(posts|pages|categories)\.xml$/.exec(url.pathname);
 		if (childSitemap) {
 			url.pathname = `/sitemap-${childSitemap[1]}.xml`;
 			request = new Request(url.toString(), request);
