@@ -22,4 +22,8 @@
 	"triggers": {
 		"crons": ["* * * * *"],
 	},
+	// Workers Logs（2026-12-03）。ここに書かないと、デプロイのたびにダッシュボードの設定が無効に戻る。
+	"observability": {
+		"enabled": true,
+	},
 }

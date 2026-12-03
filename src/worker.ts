@@ -33,6 +33,14 @@ export default {
 		if (url.pathname === "/sitemap-index.xml") {
 			return new Response("Not found", { status: 404, headers: { "Content-Type": "text/plain; charset=utf-8" } });
 		}
+		// 目次の別名 /sitemap-main.xml を、中で /sitemap.xml に振り替える（中身は同じ。2026-12-03）。
+		// /sitemap.xml は、Google が旧サイト（2023年の中国語サイト）のページから見つけた URL として記録しており
+		// （URL 検査の参照元が /xiaoshuo/〜/amp）、目次として送信しても「読み込まれたサイトマップ」が0件になる。
+		// 記録のない URL で目次を出す。/sitemap.xml も Search Console に登録済みなので、そのまま残す。
+		if (url.pathname === "/sitemap-main.xml") {
+			url.pathname = "/sitemap.xml";
+			request = new Request(url.toString(), request);
+		}
 		// 子サイトマップの別名を、中で /sitemap-posts.xml などに振り替える（中身は同じ）。
 		// ・/sitemap-〜-v2.xml: 目次（/sitemap.xml）に載せている子（2026-12-03〜）。理由は sitemap.xml.ts を参照。
 		// ・/sitemaps/〜.xml: 2026-11-29〜12-03 に目次に載せていた子。サブフォルダのため目次経由では検出 0 だった。

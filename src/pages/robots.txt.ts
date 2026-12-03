@@ -15,7 +15,10 @@ export const GET: APIRoute = ({ url }) => {
 		"Disallow: /_emdash/",
 		"Allow: /_emdash/api/media/file/",
 		"",
-		`Sitemap: ${url.origin}/sitemap.xml`,
+		// 目次は /sitemap-main.xml（2026-12-03）。中身は /sitemap.xml と同じ（worker.ts で振り替え）。
+		// /sitemap.xml は、Google が旧サイト（2023年の中国語サイト）のページから見つけた URL として記録しており、
+		// 目次として送信しても子が0件の扱いになるため、記録のない URL を使う。
+		`Sitemap: ${url.origin}/sitemap-main.xml`,
 		"",
 	].join("\n");
 	return new Response(body, {
