@@ -78,111 +78,17 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 		</div>
 
 		<h2 class="ribbon" id="compare"><span class="spark">✦</span>3院の違いを一覧で比べる<span class="spark">✦</span></h2>
-
-		<div class="ptab">
-			<input type="radio" name="ptab" id="pt1" checked>
-			<input type="radio" name="ptab" id="pt2">
-			<input type="radio" name="ptab" id="pt3">
-			<div class="ptab-labels">
-				<label for="pt1">料金</label>
-				<label for="pt2">追加費用・契約・保証</label>
-				<label for="pt3">機種・店舗情報</label>
+		<div class="dt-tabs lp-dt">
+			<input type="radio" name="lptab" id="lt1" checked>
+			<input type="radio" name="lptab" id="lt2">
+			<input type="radio" name="lptab" id="lt3">
+			<div class="dt-tabs__tabs" role="tablist">
+				<label class="dt-tabs__tab" for="lt1">料金</label>
+				<label class="dt-tabs__tab" for="lt2">追加費用・契約・保証</label>
+				<label class="dt-tabs__tab" for="lt3">機種・店舗情報</label>
 			</div>
-
-			<div class="panel panel-1">
-				<table class="ptable">
-					<thead><tr><th>クリニック</th><th>全身</th><th>全身+VIO</th><th>全身+顔+VIO</th><th>詳細</th></tr></thead>
-					<tbody>
-						<tr>
-							<th><span class="rk">1</span>フレイアクリニック</th>
-							<td><small>安心</small><br>5回 148,000円</td>
-							<td><small>クイック</small><br>5回 52,800円<br><small>安心</small><br>5回 217,000円</td>
-							<td><small>クイック</small><br>5回 94,600円<br><small>安心</small><br>5回 266,000円</td>
-							<td><a class="pbtn" href="https://frey-a.jp/" rel="sponsored noopener" target="_blank">公式サイト</a></td>
-						</tr>
-						<tr>
-							<th><span class="rk">2</span>レジーナクリニック</th>
-							<td>5回 216,000円</td>
-							<td><small>デビュー</small><br>5回 52,800円<br><small>オーダーメイド</small><br>5回 265,200円</td>
-							<td><small>デビュー</small><br>5回 99,000円<br><small>オーダーメイド</small><br>5回 326,400円</td>
-							<td><a class="pbtn" href="https://reginaclinic.jp/" rel="sponsored noopener" target="_blank">公式サイト</a></td>
-						</tr>
-						<tr>
-							<th><span class="rk">3</span>リゼクリニック</th>
-							<td>5回 77,800円<br><small>（7回104,800円・9回129,800円）</small></td>
-							<td>5回 109,800円<br><small>（7回149,800円・9回188,800円）</small></td>
-							<td>5回 144,800円<br><small>（7回199,800円・9回248,800円）</small></td>
-							<td><a class="pbtn" href="https://rizeclinic.com/" rel="sponsored noopener" target="_blank">公式サイト</a></td>
-						</tr>
-					</tbody>
-				</table>
-			</div>
-
-			<div class="panel panel-2">
-				<table class="ptable">
-					<thead><tr><th>クリニック</th><th>シェービング</th><th>麻酔</th><th>キャンセル・変更</th><th>有効期限</th><th>初診・薬代</th><th>詳細</th></tr></thead>
-					<tbody>
-						<tr>
-							<th><span class="rk">1</span>フレイアクリニック</th>
-							<td>手が届かない範囲は無料（クイックは背面のみ）</td>
-							<td>安心：追加なし／クイック：1部位3,300円</td>
-							<td>施術日の1営業日前19時まで（安心は期限後も1人1回無料照射）</td>
-							<td>未確認</td>
-							<td>無料</td>
-							<td><a class="pbtn" href="https://frey-a.jp/" rel="sponsored noopener" target="_blank">公式サイト</a></td>
-						</tr>
-						<tr>
-							<th><span class="rk">2</span>レジーナクリニック</th>
-							<td>プランの範囲で追加費用なし</td>
-							<td>追加費用なし（デビュープランのみ3,300円）</td>
-							<td>予約日の2営業日前20時まで</td>
-							<td>5回365日／8回以上730日</td>
-							<td>未確認</td>
-							<td><a class="pbtn" href="https://reginaclinic.jp/" rel="sponsored noopener" target="_blank">公式サイト</a></td>
-						</tr>
-						<tr>
-							<th><span class="rk">3</span>リゼクリニック</th>
-							<td>0円</td>
-							<td>クリーム3,300円（1本）／笑気3,300円（30分）／テープ550円（1枚）</td>
-							<td>変更・キャンセル料0円</td>
-							<td>5年間</td>
-							<td>カウンセリング0円・初診再診0円</td>
-							<td><a class="pbtn" href="https://rizeclinic.com/" rel="sponsored noopener" target="_blank">公式サイト</a></td>
-						</tr>
-					</tbody>
-				</table>
-			</div>
-
-			<div class="panel panel-3">
-				<table class="ptable">
-					<thead><tr><th>クリニック</th><th>機種</th><th>方式</th><th>院数</th><th>詳細</th></tr></thead>
-					<tbody>
-						<tr>
-							<th><span class="rk">1</span>フレイアクリニック</th>
-							<td>メディオスターシリーズ（機種は指定できません）</td>
-							<td>蓄熱式と熱破壊式の使い分け</td>
-							<td>19院</td>
-							<td><a class="pbtn" href="https://frey-a.jp/" rel="sponsored noopener" target="_blank">公式サイト</a></td>
-						</tr>
-						<tr>
-							<th><span class="rk">2</span>レジーナクリニック</th>
-							<td>ジェントルマックスプロ／ジェントルマックスプロプラス／ジェントルレーズプロ</td>
-							<td>熱破壊式・蓄熱式（プランにより選択。デビュープランは機種を選べません）</td>
-							<td>未確認</td>
-							<td><a class="pbtn" href="https://reginaclinic.jp/" rel="sponsored noopener" target="_blank">公式サイト</a></td>
-						</tr>
-						<tr>
-							<th><span class="rk">3</span>リゼクリニック</th>
-							<td>ラシャ／メディオスターNeXT PRO／ジェントルYAGプロ</td>
-							<td>ラシャは熱破壊式と蓄熱式を切替。NeXT PROは蓄熱式</td>
-							<td>29院</td>
-							<td><a class="pbtn" href="https://rizeclinic.com/" rel="sponsored noopener" target="_blank">公式サイト</a></td>
-						</tr>
-					</tbody>
-				</table>
-			</div>
+<div data-tab-title="料金" class="lp-panel lp-panel-1"><div class="dt-root"><div class="dt-wrap"><table><thead><tr><th>クリニック</th><th>全身</th><th>全身+VIO</th><th>全身+顔+VIO</th><th>詳細</th></tr></thead><tbody><tr><th class="dt-logo"><span class="dt-logoline"><img class="dt-rank" src="/_emdash/api/media/file/01M848HJG5Z54HYX4B6R91K002.webp" alt="1位" width="24" height="30" loading="lazy" /><img src="/_emdash/api/media/file/01M8489GQNW1YBT67AVJTPTYCD.webp" alt="フレイアクリニック" width="112" height="27" loading="lazy" /></span><a class="dt-name" href="https://www.frey-a.jp/menu/" target="_blank">フレイアクリニック</a></th><td><div class="dt-m"><small>クイック</small></div><div class="dt-p"><span>―</span></div><div class="dt-m"><small>安心</small></div><div class="dt-p"><span>5回</span><span>148,000円<small class="dt-r">※2</small></span></div></td><td><div class="dt-m"><small>クイック</small></div><div class="dt-p"><span>5回</span><span>52,800円<small class="dt-r">※2</small></span></div><div class="dt-m"><small>安心</small></div><div class="dt-p"><span>5回</span><span>217,000円<small class="dt-r">※2</small></span></div></td><td><div class="dt-m"><small>クイック</small></div><div class="dt-p"><span>5回</span><span>94,600円<small class="dt-r">※2</small></span></div><div class="dt-m"><small>安心</small></div><div class="dt-p"><span>5回</span><span>266,000円<small class="dt-r">※2</small></span></div></td><td><a class="dt-mini" href="https://www.frey-a.jp/menu/" target="_blank">公式サイト</a></td></tr><tr><th class="dt-logo"><span class="dt-logoline"><img class="dt-rank" src="/_emdash/api/media/file/01M848HJX0NWXKXJ4T7Z5ATC2T.webp" alt="2位" width="24" height="30" loading="lazy" /><img src="/_emdash/api/media/file/01M848CMG5RKFE4K3A327GKV32.webp" alt="レジーナクリニック" width="112" height="27" loading="lazy" /></span><a class="dt-name" href="https://www.reginaclinic.jp/" target="_blank">レジーナクリニック</a></th><td><div class="dt-m"><small>デビュー</small></div><div class="dt-p"><span>―</span></div><div class="dt-m"><small>オーダーメイド</small></div><div class="dt-p"><span>5回</span><span>216,000円</span></div></td><td><div class="dt-m"><small>デビュー</small></div><div class="dt-p"><span>5回</span><span>52,800円<small class="dt-r">※1</small></span></div><div class="dt-m"><small>オーダーメイド</small></div><div class="dt-p"><span>5回</span><span>265,200円<small class="dt-r">※1</small></span></div></td><td><div class="dt-m"><small>デビュー</small></div><div class="dt-p"><span>5回</span><span>99,000円<small class="dt-r">※1</small></span></div><div class="dt-m"><small>オーダーメイド</small></div><div class="dt-p"><span>5回</span><span>326,400円</span></div></td><td><a class="dt-mini" href="https://www.reginaclinic.jp/" target="_blank">公式サイト</a></td></tr><tr><th class="dt-logo"><span class="dt-logoline"><img class="dt-rank" src="/_emdash/api/media/file/01M848HKAQ28PSEVVNBFJR525D.webp" alt="3位" width="24" height="30" loading="lazy" /><img src="/_emdash/api/media/file/01M84B74DWJZ83Z1J4S9NQPT2C.webp" alt="リゼクリニック" width="112" height="34" loading="lazy" /></span><a class="dt-name" href="https://www.rizeclinic.com/" target="_blank">リゼクリニック</a></th><td><div class="dt-p"><span>5回</span><span>77,800円<small class="dt-r">※3</small></span></div></td><td><div class="dt-p"><span>5回</span><span>109,800円<small class="dt-r">※3</small></span></div></td><td><div class="dt-p"><span>5回</span><span>144,800円<small class="dt-r">※3</small></span></div></td><td><a class="dt-mini" href="https://www.rizeclinic.com/" target="_blank">公式サイト</a></td></tr></tbody></table></div><div class="dt-notes"><small>価格は税込で、公式ページの表示にもとづきます。割引・キャンペーンの適用前の価格です。</small><small>※1 レジーナは2つのプランがあります。安い方のデビュープランは女性限定で、蓄熱式のみです。オーダーメイドの全身+VIOは、全身+VIOまたは顔のセット割引の適用後の価格です。</small><small>※2 フレイアは2つのプランがあります。安い方のクイックプランは、蓄熱式のみで、当日のみ契約できます。価格は、カウンセリング当日の契約時の割引料金です。</small><small>※3 リゼは、平日割・学割（各10%OFF）があり、併用はできません。表は割引前の表示価格です。</small></div></div></div><div data-tab-title="追加費用・契約・保証" class="lp-panel lp-panel-2"><div class="dt-root"><div class="dt-wrap"><table><thead><tr><th>クリニック</th><th>麻酔・シェービング</th><th>有効期限・キャンセル</th><th>保証</th><th>詳細</th></tr></thead><tbody><tr><th class="dt-logo"><span class="dt-logoline"><img class="dt-rank" src="/_emdash/api/media/file/01M848HJG5Z54HYX4B6R91K002.webp" alt="1位" width="24" height="30" loading="lazy" /><img src="/_emdash/api/media/file/01M8489GQNW1YBT67AVJTPTYCD.webp" alt="フレイアクリニック" width="112" height="27" loading="lazy" /></span><a class="dt-name" href="https://www.frey-a.jp/menu/" target="_blank">フレイアクリニック</a></th><td><div class="dt-m">麻酔：安心 無料／クイック 1部位3,300円</div><div class="dt-m">剃毛：手の届かない範囲無料（クイック背面のみ）</div></td><td><div class="dt-m">期限：記載なし（安心は期限後照射1回）</div><div class="dt-m">キャンセル：1営業日前19時まで無料</div></td><td><div class="dt-m">①期限後の照射：1人1回無料（安心のみ）</div><div class="dt-m">②前払金保証：あり</div></td><td><a class="dt-mini" href="https://www.frey-a.jp/menu/" target="_blank">公式サイト</a></td></tr><tr><th class="dt-logo"><span class="dt-logoline"><img class="dt-rank" src="/_emdash/api/media/file/01M848HJX0NWXKXJ4T7Z5ATC2T.webp" alt="2位" width="24" height="30" loading="lazy" /><img src="/_emdash/api/media/file/01M848CMG5RKFE4K3A327GKV32.webp" alt="レジーナクリニック" width="112" height="27" loading="lazy" /></span><a class="dt-name" href="https://www.reginaclinic.jp/" target="_blank">レジーナクリニック</a></th><td><div class="dt-m">麻酔：無料（デビュー 1部位3,300円）</div><div class="dt-m">剃毛：手の届かない範囲は無料</div></td><td><div class="dt-m">期限：5回 365日／8回以上 730日</div><div class="dt-m">キャンセル：2営業日前20時まで無料</div></td><td><div class="dt-m">①照射漏れ：再照射無料</div><div class="dt-m">（オーダーメイドのみ）</div></td><td><a class="dt-mini" href="https://www.reginaclinic.jp/" target="_blank">公式サイト</a></td></tr><tr><th class="dt-logo"><span class="dt-logoline"><img class="dt-rank" src="/_emdash/api/media/file/01M848HKAQ28PSEVVNBFJR525D.webp" alt="3位" width="24" height="30" loading="lazy" /><img src="/_emdash/api/media/file/01M84B74DWJZ83Z1J4S9NQPT2C.webp" alt="リゼクリニック" width="112" height="34" loading="lazy" /></span><a class="dt-name" href="https://www.rizeclinic.com/" target="_blank">リゼクリニック</a></th><td><div class="dt-m">麻酔：クリーム・笑気 3,300円／テープ 550円</div><div class="dt-m">剃毛：0円（剃り残し無料）</div></td><td><div class="dt-m">期限：5年間</div><div class="dt-m">キャンセル：予約3時間前まで0円</div></td><td><div class="dt-m">①肌トラブル：治療費無料</div><div class="dt-m">②打ち漏れ：再照射無料</div></td><td><a class="dt-mini" href="https://www.rizeclinic.com/" target="_blank">公式サイト</a></td></tr></tbody></table></div><div class="dt-notes"><small>追加費用・有効期限・キャンセル規定・保証は各院公式サイトの記載にもとづきます（プランにより条件が異なります）。</small></div></div></div><div data-tab-title="機種・店舗情報" class="lp-panel lp-panel-3"><div class="dt-root"><div class="dt-wrap"><table><thead><tr><th>クリニック</th><th>脱毛機</th><th>機種指定</th><th>店舗数</th><th>詳細</th></tr></thead><tbody><tr><th class="dt-logo"><span class="dt-logoline"><img class="dt-rank" src="/_emdash/api/media/file/01M848HJG5Z54HYX4B6R91K002.webp" alt="1位" width="24" height="30" loading="lazy" /><img src="/_emdash/api/media/file/01M8489GQNW1YBT67AVJTPTYCD.webp" alt="フレイアクリニック" width="112" height="27" loading="lazy" /></span><a class="dt-name" href="https://www.frey-a.jp/menu/" target="_blank">フレイアクリニック</a></th><td><div class="dt-m"><span class="dt-tag dt-tag--both">併用</span><span class="dt-nm">メディオスターNeXT PRO</span></div><div class="dt-m"><span class="dt-tag dt-tag--both">併用</span><span class="dt-nm">メディオスターモノリス</span></div><div class="dt-m"><span class="dt-tag dt-tag--store">蓄熱</span><span class="dt-nm">ソプラノチタニウム</span></div></td><td><div class="dt-m">原則指定不可</div><div class="dt-m">（安心は方式の選択可／クイックは蓄熱のみ）</div></td><td>19院<div class="dt-stores"><span class="dt-stores__label">店舗一覧（19院）</span><ul><li><a href="https://www.frey-a.jp/clinic/sapporo/" target="_blank">札幌院</a></li><li><a href="https://www.frey-a.jp/clinic/ikebukuro/" target="_blank">池袋院</a></li><li><a href="https://www.frey-a.jp/clinic/shinjuku/" target="_blank">新宿院</a></li><li><a href="https://www.frey-a.jp/clinic/ginza/" target="_blank">銀座院</a></li><li><a href="https://www.frey-a.jp/clinic/shibuya/" target="_blank">渋谷院</a></li><li><a href="https://www.frey-a.jp/clinic/ueno/" target="_blank">上野院</a></li><li><a href="https://www.frey-a.jp/clinic/machida/" target="_blank">町田院</a></li><li><a href="https://www.frey-a.jp/clinic/tachikawa/" target="_blank">立川院</a></li><li><a href="https://www.frey-a.jp/clinic/yokohama/" target="_blank">横浜院</a></li><li><a href="https://www.frey-a.jp/clinic/kawasaki/" target="_blank">川崎院</a></li><li><a href="https://www.frey-a.jp/clinic/omiya/" target="_blank">大宮院</a></li><li><a href="https://www.frey-a.jp/clinic/chiba/" target="_blank">千葉院</a></li><li><a href="https://www.frey-a.jp/clinic/nagoya/" target="_blank">名古屋院</a></li><li><a href="https://www.frey-a.jp/clinic/nagoyasakae/" target="_blank">名古屋栄院</a></li><li><a href="https://www.frey-a.jp/clinic/osakaumeda/" target="_blank">大阪梅田院</a></li><li><a href="https://www.frey-a.jp/clinic/namba/" target="_blank">なんば院</a></li><li><a href="https://www.frey-a.jp/clinic/kyoto/" target="_blank">京都院</a></li><li><a href="https://www.frey-a.jp/clinic/fukuokatenjin/" target="_blank">福岡天神院</a></li><li><a href="https://www.frey-a.jp/clinic/okinawanaha/" target="_blank">沖縄那覇院</a></li></ul></div></td><td><a class="dt-mini" href="https://www.frey-a.jp/menu/" target="_blank">公式サイト</a></td></tr><tr><th class="dt-logo"><span class="dt-logoline"><img class="dt-rank" src="/_emdash/api/media/file/01M848HJX0NWXKXJ4T7Z5ATC2T.webp" alt="2位" width="24" height="30" loading="lazy" /><img src="/_emdash/api/media/file/01M848CMG5RKFE4K3A327GKV32.webp" alt="レジーナクリニック" width="112" height="27" loading="lazy" /></span><a class="dt-name" href="https://www.reginaclinic.jp/" target="_blank">レジーナクリニック</a></th><td><div class="dt-m"><span class="dt-tag dt-tag--heat">熱破壊</span><span class="dt-nm">ジェントルマックスプロ</span></div><div class="dt-m"><span class="dt-tag dt-tag--heat">熱破壊</span><span class="dt-nm">ジェントルマックスプロプラス</span></div><div class="dt-m"><span class="dt-tag dt-tag--heat">熱破壊</span><span class="dt-nm">ジェントルレーズプロ</span></div><div class="dt-m"><span class="dt-tag dt-tag--store">蓄熱</span><span class="dt-nm">ソプラノチタニウム</span></div></td><td><div class="dt-m">オーダーメイド：指定可</div><div class="dt-m">デビュー：蓄熱式のみ（指定不可）</div></td><td>21院<div class="dt-stores"><span class="dt-stores__label">店舗一覧（21院）</span><ul><li><a href="https://www.reginaclinic.jp/clinic/sapporo/" target="_blank">札幌院</a></li><li><a href="https://www.reginaclinic.jp/clinic/sendai/" target="_blank">仙台院</a></li><li><a href="https://www.reginaclinic.jp/clinic/omiya/" target="_blank">大宮院</a></li><li><a href="https://www.reginaclinic.jp/clinic/chiba/" target="_blank">千葉院</a></li><li><a href="https://www.reginaclinic.jp/clinic/kashiwa/" target="_blank">柏院</a></li><li><a href="https://www.reginaclinic.jp/clinic/yokohama/" target="_blank">横浜院</a></li><li><a href="https://www.reginaclinic.jp/clinic/shinjuku/" target="_blank">新宿院</a></li><li><a href="https://www.reginaclinic.jp/clinic/ginza/" target="_blank">銀座院</a></li><li><a href="https://www.reginaclinic.jp/clinic/shibuya/" target="_blank">渋谷院</a></li><li><a href="https://www.reginaclinic.jp/clinic/kichijoji/" target="_blank">吉祥寺院</a></li><li><a href="https://www.reginaclinic.jp/clinic/ikebukuro/" target="_blank">池袋院</a></li><li><a href="https://www.reginaclinic.jp/clinic/ueno/" target="_blank">上野院</a></li><li><a href="https://www.reginaclinic.jp/clinic/machida/" target="_blank">町田院</a></li><li><a href="https://www.reginaclinic.jp/clinic/shizuoka/" target="_blank">静岡院</a></li><li><a href="https://www.reginaclinic.jp/clinic/nagoya/" target="_blank">名古屋駅桜通院</a></li><li><a href="https://www.reginaclinic.jp/clinic/kyoto/" target="_blank">京都四条河原町院</a></li><li><a href="https://www.reginaclinic.jp/clinic/shinsaibashi/" target="_blank">心斎橋院</a></li><li><a href="https://www.reginaclinic.jp/clinic/umeda/" target="_blank">大阪梅田院</a></li><li><a href="https://www.reginaclinic.jp/clinic/kobe/" target="_blank">神戸三宮院</a></li><li><a href="https://www.reginaclinic.jp/clinic/hiroshima/" target="_blank">広島院</a></li><li><a href="https://www.reginaclinic.jp/clinic/fukuoka/" target="_blank">福岡博多天神院</a></li></ul></div></td><td><a class="dt-mini" href="https://www.reginaclinic.jp/" target="_blank">公式サイト</a></td></tr><tr><th class="dt-logo"><span class="dt-logoline"><img class="dt-rank" src="/_emdash/api/media/file/01M848HKAQ28PSEVVNBFJR525D.webp" alt="3位" width="24" height="30" loading="lazy" /><img src="/_emdash/api/media/file/01M84B74DWJZ83Z1J4S9NQPT2C.webp" alt="リゼクリニック" width="112" height="34" loading="lazy" /></span><a class="dt-name" href="https://www.rizeclinic.com/" target="_blank">リゼクリニック</a></th><td><div class="dt-m"><span class="dt-tag dt-tag--both">併用</span><span class="dt-nm">ラシャ</span></div><div class="dt-m"><span class="dt-tag dt-tag--both">併用</span><span class="dt-nm">メディオスターNeXT PRO</span></div><div class="dt-m"><span class="dt-tag dt-tag--heat">熱破壊</span><span class="dt-nm">ジェントルヤグプロ</span></div></td><td><div class="dt-m">指定不可</div><div class="dt-m">（医師・看護師が肌・毛質に合わせ選定）</div></td><td>29院<div class="dt-stores"><span class="dt-stores__label">店舗一覧（29院）</span><ul><li><a href="https://www.rizeclinic.com/locations/sapporo/" target="_blank">札幌院</a></li><li><a href="https://www.rizeclinic.com/locations/aomori/" target="_blank">青森院</a></li><li><a href="https://www.rizeclinic.com/locations/hachinohe/" target="_blank">八戸院</a></li><li><a href="https://www.rizeclinic.com/locations/morioka/" target="_blank">盛岡院</a></li><li><a href="https://www.rizeclinic.com/locations/sendai/" target="_blank">仙台院</a></li><li><a href="https://www.rizeclinic.com/locations/iwaki/" target="_blank">いわき院</a></li><li><a href="https://www.rizeclinic.com/locations/koriyama/" target="_blank">郡山院</a></li><li><a href="https://www.rizeclinic.com/locations/omiya_east/" target="_blank">大宮院</a></li><li><a href="https://www.rizeclinic.com/locations/chiba/" target="_blank">千葉院</a></li><li><a href="https://www.rizeclinic.com/locations/kashiwa/" target="_blank">柏院</a></li><li><a href="https://www.rizeclinic.com/locations/ikebukuro/" target="_blank">池袋院</a></li><li><a href="https://www.rizeclinic.com/locations/shinjuku_3chome/" target="_blank">新宿東口院</a></li><li><a href="https://www.rizeclinic.com/locations/shibuya_inokashira/" target="_blank">渋谷院</a></li><li><a href="https://www.rizeclinic.com/locations/ginza/" target="_blank">銀座院</a></li><li><a href="https://www.rizeclinic.com/locations/tachikawa/" target="_blank">立川院</a></li><li><a href="https://www.rizeclinic.com/locations/machida/" target="_blank">町田院</a></li><li><a href="https://www.rizeclinic.com/locations/kawasaki/" target="_blank">川崎院</a></li><li><a href="https://www.rizeclinic.com/locations/yokohama/" target="_blank">横浜院</a></li><li><a href="https://www.rizeclinic.com/locations/niigata/" target="_blank">新潟院</a></li><li><a href="https://www.rizeclinic.com/locations/shizuoka/" target="_blank">静岡院</a></li><li><a href="https://www.rizeclinic.com/locations/nagoya_sakae/" target="_blank">名古屋栄院</a></li><li><a href="https://www.rizeclinic.com/locations/nagoya_ekimae/" target="_blank">名古屋駅前院</a></li><li><a href="https://www.rizeclinic.com/locations/kyoto_kawaramachi/" target="_blank">京都河原町院</a></li><li><a href="https://www.rizeclinic.com/locations/osaka_umeda/" target="_blank">大阪梅田院</a></li><li><a href="https://www.rizeclinic.com/locations/osaka_shinsaibashi/" target="_blank">心斎橋院</a></li><li><a href="https://www.rizeclinic.com/locations/kobe_sannomiya/" target="_blank">神戸三宮院</a></li><li><a href="https://www.rizeclinic.com/locations/hiroshima/" target="_blank">広島院</a></li><li><a href="https://www.rizeclinic.com/locations/fukuoka_tenjinekimae/" target="_blank">福岡天神院</a></li><li><a href="https://www.rizeclinic.com/locations/kumamoto/" target="_blank">熊本院</a></li></ul></div></td><td><a class="dt-mini" href="https://www.rizeclinic.com/" target="_blank">公式サイト</a></td></tr></tbody></table></div><div class="dt-notes"><small>取り扱い機種・機種指定の条件・店舗数は各院公式サイトの記載にもとづきます。最新状況はカウンセリング時にご確認ください。</small></div></div></div>
 		</div>
-		<p class="small">料金は税込です。デビュープランは女性限定で、予告なく終わる可能性があります。「未確認」は、公式サイトで確認できなかった項目です。</p>
 
 		<h2 class="ribbon"><span class="spark">✦</span>院ごとの詳しい情報<span class="spark">✦</span></h2>
 		<div class="rank-band detail-band">
@@ -192,7 +98,7 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 				<div class="rank-badge b1"><svg class="crown" viewBox="0 0 24 16" aria-hidden="true"><path d="M2 14 L3.5 4.5 L8.5 9 L12 2 L15.5 9 L20.5 4.5 L22 14 Z" fill="currentColor"/><rect x="2" y="14.5" width="20" height="1.5" fill="currentColor"/></svg>第1位</div>
 				<h3>フレイアクリニック</h3>
 			</div>
-			<p class="point"><strong>私が1位にした理由（個人の意見）</strong><br>全身+VIOを、クイックプラン（5回52,800円・月々1,000円から）と安心プラン（5回217,000円）から選べる点を、費用の面で評価しました。カウンセリング・初診・再診・テスト照射・薬代は無料と、公式に書かれています。</p>
+			<img class="clinic-banner" src="/_emdash/api/media/file/01M8489GQNW1YBT67AVJTPTYCD.webp" alt="フレイアクリニックの公式ロゴ" width="500" height="500" loading="lazy"><p class="point"><strong>私が1位にした理由（個人の意見）</strong><br>全身+VIOを、クイックプラン（5回52,800円・月々1,000円から）と安心プラン（5回217,000円）から選べる点を、費用の面で評価しました。カウンセリング・初診・再診・テスト照射・薬代は無料と、公式に書かれています。</p>
 			<table class="detail">
 				<tr><th>料金（全身+VIO+顔・5回）</th><td class="price">安心 266,000円<br>クイック 94,600円（月々1,300円）※カウンセリング当日のみ契約可</td></tr>
 				<tr><th>料金（全身・顔とVIOを除く・5回）</th><td class="price">安心 148,000円</td></tr>
@@ -210,7 +116,7 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 				<div class="rank-badge b2"><svg class="crown" viewBox="0 0 24 16" aria-hidden="true"><path d="M2 14 L3.5 4.5 L8.5 9 L12 2 L15.5 9 L20.5 4.5 L22 14 Z" fill="currentColor"/><rect x="2" y="14.5" width="20" height="1.5" fill="currentColor"/></svg>第2位</div>
 				<h3>レジーナクリニック</h3>
 			</div>
-			<p class="point"><strong>私が2位にした理由（個人の意見）</strong><br>脱毛機の機種（ジェントルマックスプロ、ジェントルレーズプロなど）を、公式に明記しています。変更・キャンセルの期限は、予約日の2営業日前20時です。デビュープランは女性限定で、予告なく終わる可能性があります。</p>
+			<img class="clinic-banner" src="/_emdash/api/media/file/01M848CMG5RKFE4K3A327GKV32.webp" alt="レジーナクリニックの公式ロゴ" width="500" height="500" loading="lazy"><p class="point"><strong>私が2位にした理由（個人の意見）</strong><br>脱毛機の機種（ジェントルマックスプロ、ジェントルレーズプロなど）を、公式に明記しています。変更・キャンセルの期限は、予約日の2営業日前20時です。デビュープランは女性限定で、予告なく終わる可能性があります。</p>
 			<table class="detail">
 				<tr><th>料金（全身+VIO+顔・5回）</th><td class="price">デビュー 99,000円<br>オーダーメイド 326,400円（セット割引後）</td></tr>
 				<tr><th>料金（全身・顔とVIOを除く・5回）</th><td class="price">216,000円</td></tr>
@@ -228,7 +134,7 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 				<div class="rank-badge b3"><svg class="crown" viewBox="0 0 24 16" aria-hidden="true"><path d="M2 14 L3.5 4.5 L8.5 9 L12 2 L15.5 9 L20.5 4.5 L22 14 Z" fill="currentColor"/><rect x="2" y="14.5" width="20" height="1.5" fill="currentColor"/></svg>第3位</div>
 				<h3>リゼクリニック</h3>
 			</div>
-			<p class="point"><strong>私が3位にした理由（個人の意見）</strong><br>キャンセル料0円、有効期限5年、カウンセリング・初診・再診が0円と、公式に書かれています。平日割（10%OFF）と学割（10%OFF・併用不可）があります。全身+VIOは、他の2院より高めです。</p>
+			<img class="clinic-banner" src="/_emdash/api/media/file/01M84B74DWJZ83Z1J4S9NQPT2C.webp" alt="リゼクリニックの公式ロゴ" width="500" height="500" loading="lazy"><p class="point"><strong>私が3位にした理由（個人の意見）</strong><br>キャンセル料0円、有効期限5年、カウンセリング・初診・再診が0円と、公式に書かれています。平日割（10%OFF）と学割（10%OFF・併用不可）があります。全身+VIOは、他の2院より高めです。</p>
 			<table class="detail">
 				<tr><th>料金（全身・5回）</th><td class="price">77,800円（7回104,800円・9回129,800円）</td></tr>
 				<tr><th>料金（全身+VIO+顔・5回）</th><td class="price">144,800円（7回199,800円・9回248,800円）</td></tr>
@@ -283,6 +189,7 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 		.lp3 h2.ribbon .crown { display: inline-block; vertical-align: middle; color: var(--gold); width: 30px; height: 20px; margin: 0 6px 4px 0; }
 		.lp3 h2.ribbon { font-weight: 700; }
 		.lp3 .detail-band { padding: 20px 14px 6px; }
+		.lp3 .clinic-banner { display: block; width: 100%; max-width: 260px; height: auto; margin: 0 auto 14px; object-fit: contain; }
 		.lp3 table.compare th { background: #fdeeee; }
 		.lp3 table.compare thead th { background: var(--head); }
 		.lp3 h2.sec { font-size: 20px; text-align: center; margin: 36px 0 14px; scroll-margin-top: 60px; }
@@ -321,21 +228,261 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 		.lp3 table.compare .cta-row td { text-align: center; }
 		.lp3 table.compare th.c1 { border: 3px solid var(--gold); }
 		.lp3 h3.tbl-title { font-size: 16px; margin: 20px 0 4px; }
-		.lp3 .ptab { background: #fff; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); }
-		.lp3 .ptab input[type="radio"] { display: none; }
-		.lp3 .ptab-labels { display: flex; }
-		.lp3 .ptab-labels label { flex: 1; text-align: center; padding: 14px 8px; font-weight: 700; font-size: 15px; background: #9fd9c4; color: #1f5f4f; cursor: pointer; }
-		.lp3 .ptab-labels label + label { border-left: 2px solid #fff; }
-		.lp3 .panel { display: none; }
-		.lp3 #pt1:checked ~ .ptab-labels label[for="pt1"],
-		.lp3 #pt2:checked ~ .ptab-labels label[for="pt2"],
-		.lp3 #pt3:checked ~ .ptab-labels label[for="pt3"] { background: #1f6f5c; color: #fff; }
-		.lp3 #pt1:checked ~ .panel-1, .lp3 #pt2:checked ~ .panel-2, .lp3 #pt3:checked ~ .panel-3 { display: block; }
-		.lp3 table.ptable { width: 100%; border-collapse: collapse; font-size: 13px; margin: 0; }
-		.lp3 table.ptable th, .lp3 table.ptable td { border: 1px solid #e3e3e3; padding: 10px 8px; text-align: center; vertical-align: middle; }
-		.lp3 table.ptable thead th { background: #f3f3f3; font-weight: 700; }
-		.lp3 table.ptable tbody th { text-align: left; font-weight: 700; }
-		.lp3 table.ptable small { color: #666; font-size: 11px; }
+			.dt-root .dt-wrap{background:#fff;border:1px solid #d9dee4;border-radius:10px;overflow-x:auto}
+			.dt-root table{border-collapse:separate;border-spacing:0;width:100%;min-width:760px}
+			.dt-root th,.dt-root td{vertical-align:top;text-align:left;border-bottom:1px solid #e6e9ed;border-right:1px solid #e6e9ed;padding:10px 12px;font-size:14px}
+			.dt-root tr>:last-child{border-right:0}
+			.dt-root tbody tr:last-child>*{border-bottom:0}
+			.dt-root thead th{color:#1f2933;background:#eef1f4}
+			.dt-root th.dt-corner{background:#eef1f4;border-bottom:1px solid #e6e9ed;width:96px;min-width:96px}
+			.dt-root th.dt-grp{text-align:center;color:#1f2933;background:#dfe5eb;border-bottom:1px solid #cfd6de;font-size:13px;font-weight:700}
+			.dt-root th.dt-name{text-align:center;background:#f6f8fa;width:25%;font-size:14px;font-weight:700;line-height:1.45}
+			.dt-root tbody th{background:#f6f8fa;width:96px;min-width:96px;font-size:13px;font-weight:700;position:sticky;left:0}
+			.dt-root .dt-p{font-size:16px;font-weight:700;display:block}
+			.dt-root .dt-s{color:#5b6773;font-size:12px;display:block}
+			.dt-root tr.dt-price td{background:#fff}
+			.dt-root tr.dt-point td{color:#33404c;font-size:13px}
+			.dt-root .dt-btnrow td{text-align:center;vertical-align:middle}
+			.dt-root td a.dt-btn{color:#17402a;text-align:center;background:#90d6a2;border-radius:999px;padding:11px 30px 11px 14px;font-size:14px;font-weight:700;line-height:1.45;text-decoration:none;display:block;position:relative;top:0;box-shadow:0 4px #62b077}
+			.dt-root td a.dt-btn:hover{top:2px;box-shadow:0 2px #62b077}
+			.dt-root td a.dt-btn span{display:block}
+			.dt-root td a.dt-btn .dt-ch{font-size:22px;line-height:1;position:absolute;top:50%;right:12px;transform:translateY(-50%)}
+			.dt-root .dt-note{color:#5b6773;margin:8px 2px 0;font-size:12px;line-height:1.6}
+			@media (width<=640px){
+			  .dt-root th,.dt-root td{padding:8px 9px}
+			  .dt-root table{min-width:700px}
+			  .dt-root .dt-p{font-size:15px}
+			}
+			.dt-root td,.dt-root th{font-size:13px}
+			.dt-root tr.dt-hl td,.dt-root tr.dt-hl th{background:#fff8ec}
+			.dt-root span.dt-hot{color:#7a4a05;background:#fde7c8;border-radius:6px;margin-bottom:3px;padding:1px 8px;font-size:12px;font-weight:700;display:inline-block}
+			.dt-root span.dt-no{color:#5b6773;background:#eceff2;border-radius:6px;margin-bottom:3px;padding:1px 8px;font-size:12px;font-weight:700;display:inline-block}
+			.dt-root tr.dt-no td,.dt-root tr.dt-no th{color:#7b8794;background:#f3f5f8}
+			.dt-root thead th{position:static}
+			.dt-root tbody tr>th:first-child,.dt-root thead tr+tr>th:first-child{z-index:2;position:sticky;left:0}
+			.dt-root tbody tr>th:first-child{box-shadow:1px 0 #d9dee4}
+			.dt-root th.dt-corner2{background:#eef1f4;border-bottom:1px solid #e6e9ed}
+			.dt-root thead th:first-child{z-index:3;position:sticky;left:0;box-shadow:1px 0 #d9dee4}
+			.dt-root thead th:first-child,.dt-root tbody tr>th:first-child,.dt-root th.dt-corner,.dt-root th.dt-corner2{word-break:break-all;width:44px;min-width:44px;max-width:44px;padding:6px 3px;font-size:11px;line-height:1.35}
+			.dt-root .dt-row{flex-direction:column;gap:16px;display:flex}
+			.dt-root .dt-row a.dt-btn{color:#17402a;text-align:center;background:#90d6a2;border-radius:999px;width:100%;padding:16px 56px;font-size:17px;font-weight:700;line-height:1.45;text-decoration:none;display:block;position:relative;top:0;box-shadow:0 4px #62b077}
+			.dt-root .dt-row a.dt-btn:hover{top:2px;box-shadow:0 2px #62b077}
+			.dt-root .dt-row a.dt-btn .dt-ch{font-size:26px;line-height:1;position:absolute;top:50%;right:28px;transform:translateY(-50%)}
+			.dt-root .dt-row a.dt-btn span,.dt-root .dt-row a.dt-btn .dt-ch{display:block}
+			.dt-root{word-break:normal;margin:1.25em 0}
+			.dt-root .dt-wrap{-webkit-overflow-scrolling:touch}
+			.dt-root table{color:#1f2933;margin:0;font-family:inherit;line-height:1.6}
+			.dt-root th,.dt-root td{color:#1f2933;font-weight:400}
+			.dt-root tbody th,.dt-root thead th{font-weight:700}
+			.dt-root .dt-note{margin:8px 2px 0}
+			.dt-root caption{caption-side:top;text-align:left;color:#1f2933;background:#fff;border-bottom:1px solid #e6e9ed;padding:10px 12px;font-size:15px;font-weight:700}
+			.dt-root caption span{color:#5b6773;margin-top:2px;font-size:12px;font-weight:400;display:block}
+			.dt-root th,.dt-root td{padding:5px 6px}
+			.dt-root table{min-width:560px}
+			.dt-root thead th:first-child,.dt-root tbody tr>th:first-child,.dt-root th.dt-corner,.dt-root th.dt-corner2{padding:5px 3px;font-size:11px}
+			@media (width<=640px){
+			  .dt-root th,.dt-root td{padding:4px 5px;font-size:12px;line-height:1.4}
+			  .dt-root table{min-width:520px}
+			  .dt-root .dt-p{font-size:13px}
+			  .dt-root thead th:first-child,.dt-root tbody tr>th:first-child,.dt-root th.dt-corner,.dt-root th.dt-corner2{padding:4px 2px;font-size:11px}
+			  .dt-root caption{padding:6px 8px;font-size:14px}
+			}
+			@media (width>=641px){
+			  .dt-root th,.dt-root td{padding:7px 9px;font-size:13px}
+			  .dt-root thead th:first-child,.dt-root tbody tr>th:first-child,.dt-root th.dt-corner,.dt-root th.dt-corner2{word-break:normal;width:112px;min-width:112px;max-width:112px;padding:7px 9px;font-size:13px;line-height:1.45}
+			}
+			@media (width<=640px){
+			  .dt-root th,.dt-root td{padding:3px 4px;font-size:11px;line-height:1.35}
+			  .dt-root thead th:first-child,.dt-root tbody tr>th:first-child,.dt-root th.dt-corner,.dt-root th.dt-corner2{width:42px;min-width:42px;max-width:42px;padding:3px 2px;font-size:10px;line-height:1.3}
+			  .dt-root th.dt-grp,.dt-root th.dt-name{font-size:11px}
+			  .dt-root .dt-hot,.dt-root .dt-no{padding:0 5px;font-size:10px}
+			  .dt-root .dt-p{font-size:12px}
+			  .dt-root .dt-s{font-size:10px}
+			  .dt-root table{min-width:480px}
+			}
+			.dt-root{position:relative}
+			.dt-root caption{padding-right:48px}
+			.dt-fs-btn{z-index:5;color:#1f2933;cursor:pointer;background:#fffffff2;border:1px solid #b8c2cc;border-radius:50%;justify-content:center;align-items:center;width:30px;height:30px;padding:0;display:flex;position:absolute;top:6px;right:6px;box-shadow:0 1px 3px #00000026}
+			.dt-fs-btn:hover{background:#f3f5f8}
+			.dt-fs-btn:after{content:"";position:absolute;inset:-7px}
+			.dt-fs-overlay{z-index:2000;background:#fff;flex-direction:column;display:flex;position:fixed;inset:0}
+			.dt-fs-bar{background:#fff;border-bottom:1px solid #e6e9ed;flex:none;justify-content:flex-end;align-items:center;gap:8px;padding:8px 10px;display:flex}
+			.dt-fs-ctl{color:#fff;cursor:pointer;background:#1f1f1f;border:0;border-radius:50%;width:40px;height:40px;padding:0;font-size:22px;font-weight:700;line-height:1}
+			.dt-fs-close{color:#fff;cursor:pointer;background:#1f1f1f;border:0;border-radius:999px;height:40px;padding:0 16px;font-size:14px;font-weight:700}
+			.dt-fs-scroll{-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y;flex:1;min-height:0;overflow:auto}
+			.dt-root.dt-fs{margin:0;padding:8px}
+			.dt-root.dt-fs .dt-wrap{border:0;border-radius:0;overflow:visible}
+			.dt-root.dt-fs table{min-width:720px}
+			.dt-root.dt-fs th,.dt-root.dt-fs td{padding:7px 9px;font-size:14px;line-height:1.5}
+			.dt-root.dt-fs thead th:first-child,.dt-root.dt-fs tbody tr>th:first-child,.dt-root.dt-fs th.dt-corner,.dt-root.dt-fs th.dt-corner2{word-break:normal;width:104px;min-width:104px;max-width:104px;padding:7px 8px;font-size:13px;line-height:1.45}
+			.dt-root.dt-fs thead th{z-index:2;position:sticky;top:0}
+			.dt-root.dt-fs thead th:first-child{z-index:4}
+			.dt-root.dt-fs caption{padding-right:12px}
+			.dt-root .dt-stack{flex-direction:column;gap:8px;display:flex}
+			.dt-root .dt-btnrow td{vertical-align:top}
+			.dt-root .dt-btnrow td a.dt-btn{padding:9px 22px 9px 8px;font-size:13px;line-height:1.4}
+			.dt-root .dt-btnrow td a.dt-btn span+span{font-size:12px}
+			.dt-root .dt-btnrow td a.dt-btn .dt-ch{font-size:18px;right:8px}
+			@media (width>=641px){
+			  .dt-root tr.dt-mach td{font-size:13px}
+			}
+			.dt-tabs{margin:1.25em 0}
+			.dt-tabs__tabs{border-bottom:2px solid #1f8a6e;gap:4px;margin:0;display:flex;position:relative}
+			.dt-tabs__tab{color:#172641;cursor:pointer;background:#7cdaba;border:1px solid #7cdaba;border-bottom:0;border-radius:10px 10px 0 0;flex:1 1 0;padding:11px 8px;font-family:inherit;font-size:15px;font-weight:700;line-height:1.4}
+			.dt-tabs__tab:hover{background:#6bcfae;border-color:#6bcfae}
+			.dt-tabs__tab[aria-selected=true]{color:#fff;background:#176d56;border-color:#176d56}
+			.dt-tabs__tab:focus-visible{outline-offset:2px;outline:2px solid #7cdaba}
+			.dt-tabs [hidden]{display:none}
+			.dt-tabs .dt-root{margin:0}
+			.dt-tabs .dt-root table{min-width:680px}
+			.dt-tabs .dt-root td{vertical-align:middle;font-size:13px}
+			.dt-tabs .dt-root thead th:first-child,.dt-tabs .dt-root tbody tr>th:first-child{text-align:center;vertical-align:middle;width:140px;min-width:140px;max-width:140px;padding:8px 6px}
+			.dt-tabs .dt-logoline{justify-content:center;align-items:center;gap:6px;display:flex}
+			.dt-tabs .dt-logo img{width:100px;height:auto;margin:0 auto;display:block}
+			.dt-tabs .dt-logo img:not(.dt-rank){background:#fff}
+			.dt-tabs .dt-logo img.dt-rank{flex:none;width:24px;height:auto;margin:0}
+			.dt-tabs .dt-logo a.dt-name{color:#172641;margin-top:5px;font-size:12px;font-weight:700;line-height:1.35;text-decoration:underline;display:block}
+			.dt-tabs .dt-root td small{color:#5b6773;margin-top:2px;font-size:11px;line-height:1.45;display:block}
+			.dt-tabs .dt-root td a.dt-mini{box-sizing:border-box;white-space:nowrap;color:#172641;text-align:center;background:#90d6a2;border-radius:999px;width:76px;margin:0 auto;padding:8px 4px;font-size:12px;font-weight:700;line-height:1.3;text-decoration:none;display:block;box-shadow:0 3px #62b077}
+			.dt-tabs .dt-root td a.dt-mini:hover{transform:translateY(2px);box-shadow:0 1px #62b077}
+			@media (width<=640px){
+			  .dt-tabs__tab{padding:10px 4px;font-size:13px}
+			  .dt-tabs .dt-root thead th:first-child,.dt-tabs .dt-root tbody tr>th:first-child{width:104px;min-width:104px;max-width:104px;padding:5px 3px}
+			  .dt-tabs .dt-logo img{width:64px}
+			  .dt-tabs .dt-logo img.dt-rank{width:20px}
+			  .dt-tabs .dt-logo a.dt-name{font-size:11px}
+			  .dt-tabs .dt-root td{font-size:12px}
+			  .dt-tabs .dt-root table{min-width:600px}
+			}
+			.dt-tabs__note{color:#5b6773;margin:8px 2px 0;font-size:12px;line-height:1.6}
+			.dt-root .dt-stores{margin-top:6px}
+			.dt-root .dt-stores__label{color:#172641;margin-bottom:3px;font-size:11px;display:block}
+			.dt-root .dt-stores__btn{color:#172641;width:100%;font:inherit;text-align:left;cursor:pointer;background:#fff;border:1px solid #cfd6de;border-radius:6px;justify-content:space-between;align-items:center;padding:4px 8px;font-size:11px;font-weight:400;line-height:1.4;display:flex}
+			.dt-root a.dt-stores__btn{box-sizing:border-box;text-decoration:none}
+			.dt-root .dt-stores__btn:after{content:"›";color:#5b6773;margin-left:6px;font-size:13px}
+			.dt-root .dt-stores ul{background:#fff;border:1px solid #e6e9ed;border-radius:6px;max-height:170px;margin:4px 0 0;padding:0;list-style:none;overflow-y:auto}
+			.dt-root .dt-stores li{margin:0;padding:0;list-style:none}
+			.dt-root .dt-stores li:before{content:none;display:none}
+			.dt-root .dt-stores li::marker{content:none;display:none}
+			.dt-root .dt-stores ul{padding-left:0}
+			.dt-root .dt-stores li a{color:#172641;border-bottom:1px solid #f0f2f5;padding:3px 8px;font-size:11px;line-height:1.4;text-decoration:none;display:block}
+			.dt-root .dt-stores li:last-child a{border-bottom:0}
+			.dt-root .dt-stores li a:hover{background:#f1faf6;text-decoration:underline}
+			.dt-tabs [data-tab-title^=料金] table{table-layout:fixed;min-width:560px}
+			.dt-tabs [data-tab-title^=料金] thead th:first-child{width:140px}
+			.dt-tabs [data-tab-title=料金（ヒゲ）] thead th:nth-child(n+2):nth-child(-n+4){width:calc(33.3333% - 78.6667px)}
+			.dt-tabs [data-tab-title=料金（全身・VIO）] thead th:nth-child(n+2):nth-child(-n+3){width:calc(50% - 118px)}
+			.dt-tabs [data-tab-title=料金（ヒゲ）] thead th:nth-child(5),.dt-tabs [data-tab-title=料金（全身・VIO）] thead th:nth-child(4){width:96px}
+			.dt-tabs [data-tab-title^=料金] td{white-space:nowrap;padding:8px 10px}
+			.dt-tabs [data-tab-title^=料金] td small{white-space:normal}
+			.dt-m{margin:0 0 3px;line-height:1.55}
+			.dt-tag{color:#fff;vertical-align:1px;white-space:nowrap;border-radius:999px;margin-right:4px;padding:0 6px;font-size:10px;font-weight:700;line-height:17px;display:inline-block}
+			.dt-tag--heat{background:#b54812}
+			.dt-tag--store{background:#176da1}
+			.dt-tag--both{background:linear-gradient(90deg,#b54812 50%,#176da1 50%)}
+			.dt-notes{color:#525e6b;margin:8px 2px 0;line-height:1.7}
+			.dt-notes small{font-size:11px;display:block}
+			.dt-p span{display:block}
+			.dt-r{color:#525e6b;font-size:11px;font-weight:400;display:inline}
+			.dt-m{justify-content:flex-start;align-items:flex-start;gap:4px;display:flex}
+			.dt-m .dt-tag{flex:none;margin-top:2px;margin-right:0}
+			.dt-tabs .dt-root thead th{border-bottom:1px solid #b9c3ce;border-right:1px solid #b9c3ce}
+			.dt-tabs .dt-root thead th:last-child{border-right:0}
+			.dt-root .dt-stores__btn{justify-content:center}
+			.dt-modal{z-index:9999;background:#0f19238c;justify-content:center;align-items:center;padding:16px;display:flex;position:fixed;inset:0}
+			.dt-modal__box{background:#fff;border-radius:12px;flex-direction:column;width:min(640px,100%);max-height:min(80vh,640px);display:flex;overflow:hidden;box-shadow:0 10px 40px #0000004d}
+			.dt-modal__head{border-bottom:1px solid #e6e9ed;justify-content:space-between;align-items:center;gap:8px;padding:12px 16px;font-size:15px;display:flex}
+			.dt-modal__close{color:#1f2933;cursor:pointer;background:#eef1f4;border:0;border-radius:50%;flex:none;width:32px;height:32px;font-size:20px;line-height:1}
+			.dt-modal__body{padding:6px 16px 16px;overflow-y:auto}
+			.dt-modal__reg h4{color:#172641;border-bottom:2px solid #7cdaba;margin:14px 0 6px;padding:0 0 4px;font-size:13px}
+			.dt-modal__reg ul{flex-wrap:wrap;gap:6px 8px;margin:0;padding:0;list-style:none;display:flex}
+			.dt-modal__reg li{margin:0}
+			.dt-modal__reg a{color:#172641;background:#f6f8fa;border:1px solid #cfd6de;border-radius:999px;padding:4px 10px;font-size:13px;text-decoration:none;display:block}
+			.dt-modal__reg a:hover{background:#e4f6ef;border-color:#7cdaba}
+			.dt-tabs [data-tab-title=サービス] table{table-layout:auto;min-width:828px}
+			.dt-tabs [data-tab-title=サービス] thead th:nth-child(5){width:96px}
+			.dt-tabs [data-tab-title=サービス] .dt-m{white-space:nowrap}
+			.dt-tabs .dt-root td,.dt-tabs .dt-root tbody tr>th:first-child{padding-top:5px;padding-bottom:5px}
+			.dt-tabs [data-tab-title=サービス] td{padding-left:6px;padding-right:6px;font-size:11.5px;line-height:1.35}
+			.dt-tabs [data-tab-title=サービス] .dt-m{margin:0;line-height:1.35}
+			.dt-tabs [data-tab-title=サービス] .dt-tag{margin-top:0;padding:0 5px;font-size:9px;line-height:14px}
+			.dt-tabs [data-tab-title^=料金] td{padding-top:5px;padding-bottom:5px}
+			.dt-tabs [data-tab-title^=料金] .dt-p{font-size:13px;line-height:1.4}
+			.dt-tabs .dt-root td small.dt-r{font-size:11px;line-height:inherit;color:#525e6b;margin:0 0 0 2px;display:inline}
+			.dt-tabs .dt-root thead th:last-child,.dt-tabs .dt-root tbody tr>td:last-child{width:96px;min-width:96px;max-width:96px}
+			.dt-clogo{margin:0 0 10px}
+			.dt-clogo img{width:100%;height:auto;display:block}
+			.dt-root table.dt-count{min-width:0}
+			.dt-root table.dt-count thead th{text-align:center;color:#1f6f59;font-size:14px}
+			.dt-root table.dt-count tbody th{text-align:center;vertical-align:middle;width:84px;min-width:84px;max-width:84px;font-size:15px}
+			.dt-root table.dt-count td{vertical-align:middle;padding:12px 14px}
+			.dt-g strong{color:#1f2933;margin:0 0 4px;font-size:16px;display:block}
+			.dt-g span{color:#33404c;font-size:13px;line-height:1.7;display:block}
+			.dt-root table.dt-spec{min-width:0}
+			.dt-root table.dt-spec thead th{text-align:center;color:#1f6f59;font-size:13px}
+			.dt-root table.dt-spec tbody th{text-align:left;vertical-align:top;word-break:normal;background:#f6f8fa;width:96px;min-width:96px;max-width:96px;padding:8px 10px;font-size:13px;position:static}
+			.dt-root table.dt-spec td{vertical-align:top;padding:8px 10px;font-size:13px;line-height:1.6}
+			.dt-root table.dt-spec.dt-p4 td{text-align:center;vertical-align:middle}
+			.dt-root table.dt-spec.dt-p4 .dt-g strong{font-size:15px}
+			.dt-root table.dt-goal tbody th{width:128px;min-width:128px;max-width:128px}
+			.dt-root table.dt-goal tbody th small{color:#525e6b;margin-top:2px;font-size:11px;font-weight:400;display:block}
+			@media (width<=640px){
+			  .dt-root table.dt-goal tbody th{width:104px;min-width:104px;max-width:104px;font-size:12px}
+			  .dt-root table.dt-goal td{font-size:12px}
+			}
+			.dt-root table.dt-spec .dt-m{margin:0 0 3px}
+			.dt-root table.dt-spec small.dt-r{color:#525e6b;font-size:11px}
+			.emdash-html-block:has(>.dt-pts){margin-top:4px!important;margin-bottom:12px!important}
+			.prose p:has(+.emdash-html-block>.dt-pts),article p:has(+.emdash-html-block>.dt-pts){margin-bottom:4px!important}
+			.dt-pts{gap:6px;display:grid;margin:0!important}
+			.dt-pt{background:#f3fbf8;border:1px solid #cdeee2;border-left:4px solid #7cdaba;border-radius:8px;align-items:flex-start;gap:10px;padding:8px 12px;display:flex}
+			.dt-pt__n{color:#172641;text-align:center;background:#7cdaba;border-radius:50%;flex:none;width:24px;height:24px;font-size:13px;font-weight:700;line-height:24px}
+			.dt-pt__b strong{color:#172641;margin:0 0 2px;font-size:14px;display:block}
+			.dt-pt__b p{color:#33404c;margin:0;font-size:13px;line-height:1.55}
+			.dt-root table.dt-spec .dt-k{color:#525e6b;flex:none;width:7.2em;font-size:12px;display:inline-block}
+			.dt-root table.dt-spec .dt-v{font-weight:700}
+			.dt-tabs [data-tab-title=サービス] table{table-layout:fixed;width:100%;min-width:828px}
+			.dt-tabs [data-tab-title=サービス] thead th:nth-child(2){width:235px}
+			.dt-tabs [data-tab-title=サービス] thead th:nth-child(3){width:148px}
+			.dt-tabs [data-tab-title=サービス] tbody td:nth-child(3) .dt-m,.dt-tabs [data-tab-title=サービス] tbody td:nth-child(4) .dt-m{white-space:normal}
+			.dt-map-panel{background:#fff;border:1px solid #cdeee2;border-top:0;border-radius:0 0 10px 10px;padding:14px}
+			.dt-map-desc{color:#33404c;margin:0 0 10px;font-size:13px;line-height:1.65}
+			.dt-map-box{background:#f3f5f7;border:1px solid #d8dee4;border-radius:8px;width:100%;min-height:420px;overflow:hidden}
+			.dt-map-box iframe{border:0;width:100%;height:420px;display:block}
+			.dt-map-box a.dt-map-embed{color:#176d56;justify-content:center;align-items:center;width:100%;height:420px;font-weight:700;text-decoration:underline;display:flex}
+			.dt-map-facade{background:#f3f5f7;justify-content:center;align-items:center;width:100%;height:420px;display:flex}
+			.dt-map-btn{color:#fff;cursor:pointer;background:#176d56;border:0;border-radius:999px;min-height:44px;padding:.6rem 1.4rem;font-size:.9375rem;font-weight:700}
+			.dt-map-btn:hover{background:#125643}
+			.dt-map-list{margin:12px 0 2px;padding-left:20px}
+			.dt-map-list li{margin:6px 0;font-size:14px;line-height:1.6}
+			.dt-map-list a{color:#172641;text-decoration:underline}
+			.dt-map-list small{color:#5b6773;margin-top:2px;font-size:12px;display:block}
+			@media (width<=640px){
+			  .dt-map-tabs .dt-tabs__tab{padding:9px 2px;font-size:12px}
+			  .dt-map-panel{padding:10px}
+			  .dt-map-box,.dt-map-box iframe,.dt-map-box a.dt-map-embed,.dt-map-facade{height:340px;min-height:340px}
+			}
+			.dt-tabs [data-tab-title=仕様] table,.dt-tabs [data-tab-title=効果・痛み] table,.dt-tabs [data-tab-title=価格・承認] table{table-layout:fixed;min-width:640px}
+			.dt-tabs [data-tab-title=仕様] thead th:first-child,.dt-tabs [data-tab-title=仕様] tbody tr>th:first-child{width:19%;min-width:0;max-width:none}
+			.dt-tabs [data-tab-title=仕様] thead th:nth-child(2){width:17%}
+			.dt-tabs [data-tab-title=仕様] thead th:nth-child(3){width:27%}
+			.dt-tabs [data-tab-title=仕様] thead th:nth-child(4){width:37%}
+			.dt-tabs [data-tab-title=効果・痛み] thead th:first-child,.dt-tabs [data-tab-title=効果・痛み] tbody tr>th:first-child{width:19%;min-width:0;max-width:none}
+			.dt-tabs [data-tab-title=効果・痛み] thead th:nth-child(2),.dt-tabs [data-tab-title=効果・痛み] thead th:nth-child(3),.dt-tabs [data-tab-title=効果・痛み] thead th:nth-child(4),.dt-tabs [data-tab-title=効果・痛み] thead th:nth-child(5){width:20.25%}
+			.dt-tabs [data-tab-title=価格・承認] thead th:first-child,.dt-tabs [data-tab-title=価格・承認] tbody tr>th:first-child{width:19%;min-width:0;max-width:none}
+			.dt-tabs [data-tab-title=価格・承認] thead th:nth-child(2){width:30%}
+			.dt-tabs [data-tab-title=価格・承認] thead th:nth-child(3){width:22%}
+			.dt-tabs [data-tab-title=価格・承認] thead th:nth-child(4){width:29%}
+			.dt-r{white-space:nowrap;border-radius:999px;padding:1px 10px;font-size:12px;font-weight:700;line-height:20px;display:inline-block}
+			.dt-r--3{color:#fff;background:#176d56}
+			.dt-r--2{color:#0f3d30;background:#8fd0b3}
+			.dt-r--1{color:#33404c;background:#e3e7eb}
+			.dt-r--0{color:#fff;background:#c0562b}
+			.lp-dt input[type="radio"] { display: none; }
+			.lp-dt .lp-panel { display: none; }
+			.lp-dt #lt1:checked ~ .lp-panel-1, .lp-dt #lt2:checked ~ .lp-panel-2, .lp-dt #lt3:checked ~ .lp-panel-3 { display: block; }
+			.lp-dt #lt1:checked ~ .dt-tabs__tabs label[for="lt1"], .lp-dt #lt2:checked ~ .dt-tabs__tabs label[for="lt2"], .lp-dt #lt3:checked ~ .dt-tabs__tabs label[for="lt3"] { color: #fff; background: #176d56; border-color: #176d56; }
+			.lp-dt .dt-tabs__tab { cursor: pointer; }
 		.lp3 .rk { display: inline-block; width: 20px; height: 20px; line-height: 20px; border-radius: 50%; text-align: center; color: #fff; background: var(--gold); font-size: 12px; margin-right: 6px; }
 		.lp3 .pbtn { display: inline-block; background: #1f6f5c; color: #fff; text-decoration: none; padding: 8px 10px; border-radius: 999px; font-weight: 700; font-size: 12px; white-space: nowrap; }
 		.lp3 .notes { font-size: 13px; color: var(--sub); background: #fff; border-radius: 8px; padding: 12px 12px 12px 30px; }
