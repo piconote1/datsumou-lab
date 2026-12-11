@@ -184,13 +184,7 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 			<li><a href="/posts/course-parts-guide">脱毛の部位・コースの選び方</a>：脱毛の部位、VIOの意味、コースのおもな種類（範囲と支払い・回数）を、図で整理します。申し込む前に確認することも紹介します。</li>
 		</ul>
 
-<h2 class="sec">選ぶときに確認すること</h2>
-		<ul class="notes">
-			<li>料金は「回数」「部位」「プラン」の組み合わせで変わります。同じ5回でも、プランの条件が違うことがあります。</li>
-			<li>割引（当日割・学割・平日割・期間限定）は、併用できないものがあります。</li>
-			<li>有効期限、キャンセル期限、麻酔の追加費用は、契約前に必ず確認してください。</li>
-			<li>効果や痛みの感じ方には個人差があります。</li>
-		</ul>
+
 	</div>
 
 	<style is:global>
@@ -224,11 +218,11 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 		.lp3 h2.ribbon .crown { display: inline-block; vertical-align: middle; color: var(--gold); width: 30px; height: 20px; margin: 0 6px 4px 0; }
 		.lp3 h2.ribbon { font-weight: 700; }
 		.lp3 .detail-band { padding: 20px 14px 6px; }
-		.lp3 .dsub { font-size: 17px; font-weight: 700; color: #fff; background: #345394; text-align: center; padding: 10px 12px; margin: 22px -20px 12px; }
-		.lp3 ol.bubbles { list-style: none; counter-reset: pt; margin: 4px 0 8px; padding: 0; }
-		.lp3 ol.bubbles li { position: relative; counter-increment: pt; background: #f1f5fc; border: 2px solid #345394; border-radius: 14px; padding: 12px 14px 12px 58px; margin: 0 0 16px 10px; font-size: 14px; line-height: 1.7; }
-		.lp3 ol.bubbles li::before { content: counter(pt); position: absolute; left: 13px; top: 50%; transform: translateY(-50%); width: 30px; height: 30px; border-radius: 50%; background: #345394; color: #fff; font-weight: 700; font-size: 15px; line-height: 30px; text-align: center; }
-		.lp3 ol.bubbles li::after { content: ""; position: absolute; left: -12px; top: 50%; transform: translateY(-50%); border-style: solid; border-width: 8px 12px 8px 0; border-color: transparent #345394 transparent transparent; }
+		.lp3 .dsub { font-size: 17px; font-weight: 700; color: #172641; background: #e8eefb; text-align: center; padding: 10px 12px; margin: 22px -20px 12px; }
+		.lp3 ol.bubbles { list-style: none; counter-reset: pt; margin: 6px 0 10px; padding: 0; }
+		.lp3 ol.bubbles li { position: relative; counter-increment: pt; background: #fff; border: 1px solid #d9d9d9; border-radius: 36px; padding: 16px 18px 14px 22px; margin: 0 0 16px; font-size: 14px; line-height: 1.75; color: #333; }
+		.lp3 ol.bubbles li::before { content: counter(pt, decimal-leading-zero) "."; position: absolute; left: 12px; top: -12px; min-width: 42px; height: 34px; padding: 0 8px; border-radius: 17px; background: #345394; color: #fff; font-weight: 700; font-size: 14px; line-height: 34px; text-align: center; box-sizing: border-box; }
+		.lp3 ol.bubbles li::after { content: ""; position: absolute; left: 22px; top: 20px; width: 0; height: 0; }
 		.lp3 ul.pts { margin: 0 0 4px; padding-left: 20px; font-size: 14px; line-height: 1.7; }
 		.lp3 table.course th { text-align: left; }
 		.lp3 .store-name { font-size: 13px; color: #555; margin: 6px 0 2px; }
