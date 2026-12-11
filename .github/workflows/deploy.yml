@@ -39,7 +39,7 @@ jobs:
         run: |
           node -e '
             (async () => {
-              const origin = "https://datsumou-lab.com";
+              const origin = "https://womens-datsumou-lab.com";
               const key = "4f8b2e91c3a74d608e5b19f2a7c4d038";
               const idx = await (await fetch(`${origin}/sitemap.xml`)).text();
               const maps = [...idx.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
@@ -52,7 +52,7 @@ jobs:
               const res = await fetch("https://api.indexnow.org/indexnow", {
                 method: "POST",
                 headers: { "Content-Type": "application/json; charset=utf-8" },
-                body: JSON.stringify({ host: "datsumou-lab.com", key, keyLocation: `${origin}/${key}.txt`, urlList: urls }),
+                body: JSON.stringify({ host: "womens-datsumou-lab.com", key, keyLocation: `${origin}/${key}.txt`, urlList: urls }),
               });
               console.log("IndexNow status:", res.status, "urls:", urls.length);
             })();
