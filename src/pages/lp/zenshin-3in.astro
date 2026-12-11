@@ -1,10 +1,10 @@
 ---
 export const prerender = false;
 
-import Base from "../../layouts/Base.astro";
+import LpStandalone from "../../layouts/LpStandalone.astro";
 ---
 
-<Base
+<LpStandalone
 	title="全身脱毛3院の比較｜フレイア・レジーナ・リゼ"
 	description="フレイア・レジーナ・リゼの全身脱毛の料金・条件を、同じ項目で並べました。確認日は2026-11-10です。"
 	canonical={`${Astro.url.origin}/lp/zenshin-3in`}
@@ -12,6 +12,7 @@ import Base from "../../layouts/Base.astro";
 	robots="noindex, nofollow"
 >
 	<div class="lp3">
+		<img class="lp3-kv" src="/lp/zenshin-3in-og.png" alt="医療脱毛ランキングとサービス比較｜脱毛研究室" width="1672" height="941" />
 		<p class="pr-note">
 			当ページは広告（アフィリエイトリンクを含む）です。掲載している料金・条件は、各院の公式サイトの記載を、確認日（2026-11-10）時点で書いたものです。料金は税込で、予告なく変わることがあります。最新の内容は、申込み前に各院の公式サイトで確認してください。
 		</p>
@@ -148,6 +149,7 @@ import Base from "../../layouts/Base.astro";
 			font-size: 15px;
 		}
 		.lp3 a { color: #1d3557; }
+		.lp3 .lp3-kv { display: block; width: 100%; height: auto; margin: 0 0 8px; border-radius: 8px; }
 		.lp3 .pr-note { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; font-size: 12px; color: var(--sub); margin: 16px 0; }
 		.lp3-head { background: #fff; border-radius: 10px; padding: 22px 18px; text-align: center; }
 		.lp3-kicker { display: inline-block; font-size: 13px; color: #fff; background: var(--gold); padding: 2px 12px; border-radius: 4px; margin: 0 0 8px; }
@@ -182,4 +184,4 @@ import Base from "../../layouts/Base.astro";
 		.lp3 .notes { font-size: 13px; color: var(--sub); background: #fff; border-radius: 8px; padding: 12px 12px 12px 30px; }
 		.lp3 .notes li { margin-bottom: 4px; }
 	</style>
-</Base>
+</LpStandalone>
