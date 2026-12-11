@@ -12,12 +12,16 @@ import Base from "../../layouts/Base.astro";
 	robots="noindex, nofollow"
 >
 	<div class="lp3">
-		<div class="pr-note">
+		<p class="pr-note">
 			当ページは広告（アフィリエイトリンクを含む）です。掲載している料金・条件は、各院の公式サイトの記載を、確認日（2026-11-10）時点で書いたものです。料金は税込で、予告なく変わることがあります。最新の内容は、申込み前に各院の公式サイトで確認してください。
-		</div>
+		</p>
 
-		<h1>全身脱毛、フレイア・レジーナ・リゼの3院を、同じ項目で比べました</h1>
-		<p class="lead">料金・追加費用・キャンセル・有効期限・脱毛機の方式を並べ、私が選んだ理由を添えています。順位は、私の判断による「おすすめ」です。</p>
+		<header class="lp3-head">
+			<p class="lp3-kicker">全身脱毛 3院ランキング</p>
+			<h1>フレイア・レジーナ・リゼを、同じ項目で比べました</h1>
+			<p class="lp3-lead">料金・追加費用・キャンセル・有効期限・脱毛機の方式を並べ、私が選んだ理由を添えています。順位は、私の判断による「おすすめ」です。</p>
+			<p class="lp3-date">確認日：2026-11-10</p>
+		</header>
 
 		<nav class="tabs" aria-label="比較する院">
 			<ul>
@@ -28,14 +32,19 @@ import Base from "../../layouts/Base.astro";
 			</ul>
 		</nav>
 
-		<section class="rank" id="rank1">
-			<span class="rank-no">1位</span>
-			<h2>フレイアクリニック</h2>
-			<p class="reason"><span class="reason-label">私が1位にした理由（個人の意見）</span><br>
-				全身+VIOを、クイックプラン（5回52,800円・月々1,000円から）と安心プラン（5回217,000円）から選べる点を、費用の面で評価しました。カウンセリング・初診・再診・テスト照射・薬代は無料と公式に書かれています。</p>
-
-			<table>
-				<tr><th>全身+VIO（5回）</th><td class="price">安心プラン 217,000円<br>クイックプラン 52,800円（月々1,000円）</td></tr>
+		<section class="rank-card" id="rank1">
+			<div class="rank-top">
+				<span class="rank-badge">第1位</span>
+				<div>
+					<h2>フレイアクリニック</h2>
+					<p class="rank-reason"><span class="reason-label">私が1位にした理由（個人の意見）</span><br>全身+VIOを、クイックプラン（5回52,800円・月々1,000円から）と安心プラン（5回217,000円）から選べる点を、費用の面で評価しました。カウンセリング・初診・再診・テスト照射・薬代は無料と公式に書かれています。</p>
+				</div>
+			</div>
+			<table class="summary">
+				<thead><tr><th>全身+VIO（5回）</th><th>キャンセル・変更</th><th>脱毛機の方式</th></tr></thead>
+				<tbody><tr><td>安心 217,000円<br>クイック 52,800円（月々1,000円）</td><td>施術日の1営業日前19時まで</td><td>メディオスターシリーズ（全院）</td></tr></tbody>
+			</table>
+			<table class="detail">
 				<tr><th>全身+VIO+顔（5回）</th><td class="price">安心プラン 266,000円<br>クイックプラン 94,600円（月々1,300円）※カウンセリング当日のみ契約可</td></tr>
 				<tr><th>全身（顔・VIO除く・5回）</th><td class="price">安心プラン 148,000円</td></tr>
 				<tr><th>脱毛機の方式</th><td>メディオスターシリーズ（全院）。蓄熱式と熱破壊式を使い分け。機種は指定できません。</td></tr>
@@ -48,14 +57,19 @@ import Base from "../../layouts/Base.astro";
 			<p class="cta-sub">※ 承認後、アフィリエイトリンクに差し替え（現在は公式サイトのリンク）</p>
 		</section>
 
-		<section class="rank" id="rank2">
-			<span class="rank-no">2位</span>
-			<h2>レジーナクリニック</h2>
-			<p class="reason"><span class="reason-label">私が2位にした理由（個人の意見）</span><br>
-				脱毛機の機種（ジェントルマックスプロ、ジェントルレーズプロなど）を公式に明記しています。変更・キャンセルの期限は、予約日の2営業日前20時と書かれています。デビュープランは女性限定で、予告なく終了する可能性があります。</p>
-
-			<table>
-				<tr><th>全身+VIO（5回）</th><td class="price">デビュープラン 52,800円<br>オーダーメイド 265,200円（セット割引適用後）</td></tr>
+		<section class="rank-card" id="rank2">
+			<div class="rank-top">
+				<span class="rank-badge">第2位</span>
+				<div>
+					<h2>レジーナクリニック</h2>
+					<p class="rank-reason"><span class="reason-label">私が2位にした理由（個人の意見）</span><br>脱毛機の機種（ジェントルマックスプロ、ジェントルレーズプロなど）を公式に明記しています。変更・キャンセルの期限は、予約日の2営業日前20時と書かれています。デビュープランは女性限定で、予告なく終了する可能性があります。</p>
+				</div>
+			</div>
+			<table class="summary">
+				<thead><tr><th>全身+VIO（5回）</th><th>キャンセル・変更</th><th>脱毛機の方式</th></tr></thead>
+				<tbody><tr><td>デビュー 52,800円<br>オーダーメイド 265,200円（セット割引適用後）</td><td>予約日の2営業日前20時まで</td><td>ジェントルマックスプロ など（熱破壊式）</td></tr></tbody>
+			</table>
+			<table class="detail">
 				<tr><th>全身+VIO+顔（5回）</th><td class="price">デビュープラン 99,000円<br>オーダーメイド 326,400円（セット割引適用後）</td></tr>
 				<tr><th>全身（顔・VIO除く・5回）</th><td class="price">216,000円</td></tr>
 				<tr><th>脱毛機の方式</th><td>ジェントルマックスプロ、ジェントルマックスプロプラス、ジェントルレーズプロ（熱破壊式）。ソプラノチタニウム（院により・蓄熱式）。デビュープランは機種を選べません。</td></tr>
@@ -68,21 +82,24 @@ import Base from "../../layouts/Base.astro";
 			<p class="cta-sub">※ 承認後、アフィリエイトリンクに差し替え（現在は公式サイトのリンク）</p>
 		</section>
 
-		<section class="rank" id="rank3">
-			<span class="rank-no">3位</span>
-			<h2>リゼクリニック</h2>
-			<p class="reason"><span class="reason-label">私が3位にした理由（個人の意見）</span><br>
-				キャンセル料0円、有効期限5年、カウンセリング・初診・再診が0円と、公式に書かれています。平日割（10%OFF）と学割（10%OFF・併用不可）があります。全身+VIOは他の2院より高めです。</p>
-
-			<table>
+		<section class="rank-card" id="rank3">
+			<div class="rank-top">
+				<span class="rank-badge">第3位</span>
+				<div>
+					<h2>リゼクリニック</h2>
+					<p class="rank-reason"><span class="reason-label">私が3位にした理由（個人の意見）</span><br>キャンセル料0円、有効期限5年、カウンセリング・初診・再診が0円と、公式に書かれています。平日割（10%OFF）と学割（10%OFF・併用不可）があります。全身+VIOは他の2院より高めです。</p>
+				</div>
+			</div>
+			<table class="summary">
+				<thead><tr><th>全身+VIO（5回）</th><th>キャンセル・変更</th><th>有効期限</th></tr></thead>
+				<tbody><tr><td>109,800円（7回149,800円・9回188,800円）</td><td>キャンセル料0円</td><td>5年間</td></tr></tbody>
+			</table>
+			<table class="detail">
 				<tr><th>全身（5回）</th><td class="price">77,800円（7回104,800円・9回129,800円）</td></tr>
-				<tr><th>全身+VIO（5回）</th><td class="price">109,800円（7回149,800円・9回188,800円）</td></tr>
 				<tr><th>全身+VIO+顔（5回）</th><td class="price">144,800円（7回199,800円・9回248,800円）</td></tr>
 				<tr><th>割引</th><td>平日割：平日の初回カウンセリングで当日契約すると10%OFF（照射は平日のみ）。学割：10%OFF（他の割引と併用不可）。</td></tr>
 				<tr><th>脱毛機の方式</th><td>ラシャ（熱破壊式と蓄熱式を切替）、メディオスターNeXT PRO（蓄熱式）、ジェントルYAGプロ（熱破壊式）。</td></tr>
 				<tr><th>追加費用（麻酔）</th><td>クリーム3,300円（1本）／笑気3,300円（30分）／テープ550円（1枚）。</td></tr>
-				<tr><th>キャンセル・変更</th><td>変更・キャンセル料は0円。</td></tr>
-				<tr><th>有効期限</th><td>5年間。</td></tr>
 				<tr><th>院数</th><td>29院（公式トップの記載）</td></tr>
 			</table>
 			<p class="small">注意: 支払いは月々の分割（24回払い）にできます。分割の手数料などは、申込み前に公式で確認してください。</p>
@@ -92,13 +109,16 @@ import Base from "../../layouts/Base.astro";
 
 		<h2 class="sec" id="compare">3院を一覧で比べる</h2>
 		<table class="compare">
-			<tr><th>項目</th><th>フレイア</th><th>レジーナ</th><th>リゼ</th></tr>
-			<tr><td>全身+VIO（5回・税込）</td><td>クイック 52,800円<br>安心 217,000円</td><td>デビュー 52,800円<br>オーダーメイド 265,200円</td><td>109,800円</td></tr>
-			<tr><td>全身+VIO+顔（5回・税込）</td><td>クイック 94,600円<br>安心 266,000円</td><td>デビュー 99,000円<br>オーダーメイド 326,400円</td><td>144,800円</td></tr>
-			<tr><td>脱毛機の方式</td><td>蓄熱式と熱破壊式（使い分け）</td><td>熱破壊式（主）。蓄熱式（院により）</td><td>熱破壊式と蓄熱式（機種により）</td></tr>
-			<tr><td>キャンセル・変更</td><td>施術日の1営業日前19時</td><td>予約日の2営業日前20時</td><td>キャンセル料0円</td></tr>
-			<tr><td>有効期限</td><td>公式の記載なし</td><td>5回365日／8回以上730日</td><td>5年間</td></tr>
-			<tr><td>院数</td><td>19院</td><td>公式で未確認</td><td>29院</td></tr>
+			<thead><tr><th>項目</th><th>フレイア</th><th>レジーナ</th><th>リゼ</th></tr></thead>
+			<tbody>
+				<tr><td>全身+VIO（5回・税込）</td><td>クイック 52,800円<br>安心 217,000円</td><td>デビュー 52,800円<br>オーダーメイド 265,200円</td><td>109,800円</td></tr>
+				<tr><td>全身+VIO+顔（5回・税込）</td><td>クイック 94,600円<br>安心 266,000円</td><td>デビュー 99,000円<br>オーダーメイド 326,400円</td><td>144,800円</td></tr>
+				<tr><td>脱毛機の方式</td><td>蓄熱式と熱破壊式（使い分け）</td><td>熱破壊式（主）。蓄熱式（院により）</td><td>熱破壊式と蓄熱式（機種により）</td></tr>
+				<tr><td>キャンセル・変更</td><td>施術日の1営業日前19時</td><td>予約日の2営業日前20時</td><td>キャンセル料0円</td></tr>
+				<tr><td>有効期限</td><td>公式の記載なし</td><td>5回365日／8回以上730日</td><td>5年間</td></tr>
+				<tr><td>院数</td><td>19院</td><td>公式で未確認</td><td>29院</td></tr>
+				<tr class="cta-row"><td>公式サイト</td><td><a href="https://frey-a.jp/" rel="sponsored noopener" target="_blank">公式を見る</a></td><td><a href="https://reginaclinic.jp/" rel="sponsored noopener" target="_blank">公式を見る</a></td><td><a href="https://rizeclinic.com/" rel="sponsored noopener" target="_blank">公式を見る</a></td></tr>
+			</tbody>
 		</table>
 		<p class="small">料金は税込。プラン名と条件は、表の中に書いています。「セット割引適用後」など、割引前後の違いに注意してください。</p>
 
@@ -113,42 +133,53 @@ import Base from "../../layouts/Base.astro";
 
 	<style>
 		.lp3 {
-			--ink: #1f2933;
-			--sub: #52606d;
-			--line: #d9dee3;
-			--soft: #f4f6f8;
-			--accent: #1d3557;
-			max-width: 760px;
+			--ink: #222;
+			--sub: #666;
+			--line: #e3e3e3;
+			--page: #f7f7f7;
+			--gold: #d4a017;
+			--head: #eef1fb;
+			max-width: 830px;
 			margin: 0 auto;
-			padding: 0 16px 40px;
+			padding: 0 16px 48px;
+			background: var(--page);
 			color: var(--ink);
 			line-height: 1.7;
-			font-size: 16px;
+			font-size: 15px;
 		}
-		.lp3 a { color: var(--accent); }
-		.lp3 .pr-note { background: var(--soft); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; font-size: 13px; color: var(--sub); margin: 16px 0; }
-		.lp3 h1 { font-size: 24px; line-height: 1.4; margin: 20px 0 8px; }
-		.lp3 .lead { color: var(--sub); margin: 0 0 16px; }
-		.lp3 nav.tabs { position: sticky; top: 0; background: #fff; border-bottom: 1px solid var(--line); z-index: 2; }
+		.lp3 a { color: #1d3557; }
+		.lp3 .pr-note { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; font-size: 12px; color: var(--sub); margin: 16px 0; }
+		.lp3-head { background: #fff; border-radius: 10px; padding: 22px 18px; text-align: center; }
+		.lp3-kicker { display: inline-block; font-size: 13px; color: #fff; background: var(--gold); padding: 2px 12px; border-radius: 4px; margin: 0 0 8px; }
+		.lp3 h1 { font-size: 22px; line-height: 1.4; margin: 0 0 8px; }
+		.lp3-lead { color: var(--sub); font-size: 14px; margin: 0 0 6px; }
+		.lp3-date { font-size: 12px; color: var(--sub); margin: 0; }
+		.lp3 nav.tabs { position: sticky; top: 0; background: #fff; border-bottom: 1px solid var(--line); z-index: 2; margin-top: 16px; }
 		.lp3 nav.tabs ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 6px; overflow-x: auto; }
 		.lp3 nav.tabs li a { display: block; padding: 12px 10px; text-decoration: none; color: var(--ink); white-space: nowrap; font-size: 14px; border-bottom: 3px solid transparent; }
-		.lp3 nav.tabs li a:hover { border-bottom-color: var(--accent); }
-		.lp3 section.rank { border: 1px solid var(--line); border-radius: 8px; padding: 18px; margin: 22px 0; scroll-margin-top: 60px; }
-		.lp3 .rank-no { display: inline-block; background: var(--accent); color: #fff; font-size: 13px; padding: 2px 10px; border-radius: 4px; }
-		.lp3 .rank h2 { font-size: 20px; margin: 8px 0 4px; }
-		.lp3 .rank .reason { margin: 8px 0 12px; }
-		.lp3 .reason-label { font-size: 13px; color: var(--sub); }
-		.lp3 table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0 12px; }
-		.lp3 th, .lp3 td { border-bottom: 1px solid var(--line); padding: 8px 6px; text-align: left; vertical-align: top; }
-		.lp3 th { width: 34%; color: var(--sub); font-weight: 600; }
+		.lp3 nav.tabs li a:hover { border-bottom-color: var(--gold); }
+		.lp3 .rank-card { background: #fff; border: 3px solid var(--gold); border-radius: 12px; padding: 18px; margin: 24px 0; scroll-margin-top: 60px; }
+		.lp3 .rank-top { display: flex; gap: 14px; align-items: flex-start; }
+		.lp3 .rank-badge { flex: 0 0 auto; background: var(--gold); color: #fff; font-weight: 700; font-size: 15px; padding: 6px 12px; border-radius: 6px; }
+		.lp3 .rank-card h2 { font-size: 20px; margin: 0 0 6px; }
+		.lp3 .rank-reason { font-size: 13px; margin: 0 0 4px; }
+		.lp3 .reason-label { font-size: 12px; color: var(--sub); }
+		.lp3 table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 12px 0 0; }
+		.lp3 th, .lp3 td { border: 1px solid var(--line); padding: 8px 6px; text-align: left; vertical-align: top; }
+		.lp3 table.summary th { background: var(--head); text-align: center; font-weight: 600; }
+		.lp3 table.summary td { text-align: center; }
+		.lp3 table.detail th { width: 32%; background: #fafafa; color: var(--sub); font-weight: 600; }
 		.lp3 .price { font-variant-numeric: tabular-nums; }
-		.lp3 .small { font-size: 12px; color: var(--sub); }
-		.lp3 .cta { display: block; text-align: center; background: var(--accent); color: #fff; text-decoration: none; padding: 14px; border-radius: 6px; font-weight: 700; margin-top: 10px; }
+		.lp3 .small { font-size: 12px; color: var(--sub); margin: 8px 0 0; }
+		.lp3 .cta { display: block; text-align: center; background: var(--gold); color: #fff; text-decoration: none; padding: 14px; border-radius: 8px; font-weight: 700; margin-top: 14px; }
 		.lp3 .cta-sub { font-size: 12px; color: var(--sub); text-align: center; margin: 6px 0 0; }
-		.lp3 h2.sec { font-size: 20px; margin: 36px 0 10px; scroll-margin-top: 60px; }
-		.lp3 .compare th, .lp3 .compare td { text-align: center; width: auto; }
-		.lp3 .compare th:first-child, .lp3 .compare td:first-child { text-align: left; }
-		.lp3 .notes { font-size: 13px; color: var(--sub); }
+		.lp3 h2.sec { font-size: 20px; text-align: center; margin: 32px 0 12px; scroll-margin-top: 60px; }
+		.lp3 table.compare { background: #fff; }
+		.lp3 table.compare th { background: var(--head); text-align: center; }
+		.lp3 table.compare td { text-align: center; }
+		.lp3 table.compare td:first-child { text-align: left; font-weight: 600; }
+		.lp3 table.compare .cta-row a { display: inline-block; background: var(--gold); color: #fff; text-decoration: none; padding: 8px 12px; border-radius: 6px; font-weight: 700; }
+		.lp3 .notes { font-size: 13px; color: var(--sub); background: #fff; border-radius: 8px; padding: 12px 12px 12px 30px; }
 		.lp3 .notes li { margin-bottom: 4px; }
 	</style>
 </Base>
