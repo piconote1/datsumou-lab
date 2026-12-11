@@ -158,7 +158,7 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 		</ul>
 	</div>
 
-	<style>
+	<style is:global>
 		.lp3 {
 			--ink: #222;
 			--sub: #666;
@@ -221,6 +221,7 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 		.lp3 table.summary { table-layout: fixed; }
 		.lp3 table.summary th, .lp3 table.summary td { width: 33.333%; }
 		.lp3 .rank-badge img.medal { height: 30px; width: auto; vertical-align: middle; }
+		.lp3 .rank-badge { background: transparent !important; padding: 0; border: 0; }
 		.lp3 table.summary .mk-img { display: block; height: 30px; width: auto; margin: 0 auto 4px; }
 		.lp3 table.summary .mk { display: block; font-size: 20px; font-weight: 700; line-height: 1.2; color: var(--gold); margin-bottom: 4px; }
 		.lp3 table.summary .mk.na { color: #888; }
@@ -487,8 +488,12 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 			.lp-dt input[type="radio"] { display: none; }
 			.lp-dt .lp-panel { display: none; }
 			.lp-dt #lt1:checked ~ .lp-panel-1, .lp-dt #lt2:checked ~ .lp-panel-2, .lp-dt #lt3:checked ~ .lp-panel-3 { display: block; }
-			.lp-dt #lt1:checked ~ .dt-tabs__tabs label[for="lt1"], .lp-dt #lt2:checked ~ .dt-tabs__tabs label[for="lt2"], .lp-dt #lt3:checked ~ .dt-tabs__tabs label[for="lt3"] { color: #fff; background: #176d56; border-color: #176d56; }
+			.lp-dt #lt1:checked ~ .dt-tabs__tabs label[for="lt1"], .lp-dt #lt2:checked ~ .dt-tabs__tabs label[for="lt2"], .lp-dt #lt3:checked ~ .dt-tabs__tabs label[for="lt3"] { color: #1f2933; background: #fff; border-color: #b9c3ce; }
 			.lp-dt .dt-tabs__tab { cursor: pointer; }
+			.lp-dt .dt-tabs__tabs { border-bottom: 2px solid #b9c3ce; }
+			.lp-dt .dt-tabs__tab { background: #e8eefb; border-color: #e8eefb; color: #1f2933; }
+			.lp-dt .dt-root td a.dt-mini { background: #1db7aa; color: #fff; }
+			.lp-dt .dt-root td a.dt-mini:hover { box-shadow: 0 1px #17998d; }
 		.lp3 .rk { display: inline-block; width: 20px; height: 20px; line-height: 20px; border-radius: 50%; text-align: center; color: #fff; background: var(--gold); font-size: 12px; margin-right: 6px; }
 		.lp3 .pbtn { display: inline-block; background: #1f6f5c; color: #fff; text-decoration: none; padding: 8px 10px; border-radius: 999px; font-weight: 700; font-size: 12px; white-space: nowrap; }
 		.lp3 .notes { font-size: 13px; color: var(--sub); background: #fff; border-radius: 8px; padding: 12px 12px 12px 30px; }
