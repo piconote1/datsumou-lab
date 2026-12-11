@@ -36,7 +36,7 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 				<p class="tagline">費用の面で選びやすい、2つのプランがあります。</p>
 				<table class="summary">
 					<thead><tr><th>おすすめ（全身+VIO・5回）</th><th>口コミ</th><th>特徴</th></tr></thead>
-					<tbody><tr><td>安心 217,000円<br>クイック 52,800円（月々1,000円）</td><td>未確認</td><td>施術日の1営業日前19時までキャンセル可</td></tr></tbody>
+					<tbody><tr><td><span class="mk">◎</span>安心 217,000円<br>クイック 52,800円（月々1,000円）</td><td><span class="mk na">－</span>未確認</td><td><span class="mk">○</span>施術日の1営業日前19時までキャンセル可</td></tr></tbody>
 				</table>
 				<div class="btn-row">
 					<a class="btn-line" href="#rank1">詳しく見る<span class="arr">⌄</span></a>
@@ -52,7 +52,7 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 				<p class="tagline">脱毛機の機種を、公式に書いています。</p>
 				<table class="summary">
 					<thead><tr><th>おすすめ（全身+VIO・5回）</th><th>口コミ</th><th>特徴</th></tr></thead>
-					<tbody><tr><td>デビュー 52,800円<br>オーダーメイド 265,200円（セット割引後）</td><td>未確認</td><td>予約日の2営業日前20時まで変更・キャンセル可</td></tr></tbody>
+					<tbody><tr><td><span class="mk">○</span>デビュー 52,800円<br>オーダーメイド 265,200円（セット割引後）</td><td><span class="mk na">－</span>未確認</td><td><span class="mk">○</span>予約日の2営業日前20時まで変更・キャンセル可</td></tr></tbody>
 				</table>
 				<div class="btn-row">
 					<a class="btn-line" href="#rank2">詳しく見る<span class="arr">⌄</span></a>
@@ -68,7 +68,7 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 				<p class="tagline">キャンセル料は0円。有効期限は5年です。</p>
 				<table class="summary">
 					<thead><tr><th>おすすめ（全身+VIO・5回）</th><th>口コミ</th><th>特徴</th></tr></thead>
-					<tbody><tr><td>109,800円（7回149,800円・9回188,800円）</td><td>未確認</td><td>キャンセル料0円・有効期限5年</td></tr></tbody>
+					<tbody><tr><td><span class="mk">○</span>109,800円（7回149,800円・9回188,800円）</td><td><span class="mk na">－</span>未確認</td><td><span class="mk">○</span>キャンセル料0円・有効期限5年</td></tr></tbody>
 				</table>
 				<div class="btn-row">
 					<a class="btn-line" href="#rank3">詳しく見る<span class="arr">⌄</span></a>
@@ -205,7 +205,7 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 		.lp3 .btn-row .btn-line { flex: 1; }
 		.lp3 .btn-row .btn { flex: 1.4; }
 		.lp3 .cta { display: block; text-align: center; background: var(--teal); color: #fff; text-decoration: none; padding: 14px; border-radius: 999px; font-weight: 700; margin-top: 16px; }
-		.lp3 .rank-band { background: linear-gradient(180deg, #fdf7d9 0%, #f3ecf7 45%, #fbe3e3 100%); border-radius: 40px; padding: 22px 16px 16px; margin: 16px 0 0; }
+		.lp3 .rank-band { background: linear-gradient(180deg, #dcecfb 0%, #f3ecf7 45%, #fbe3e3 100%); border-radius: 40px; padding: 22px 16px 16px; margin: 16px 0 0; }
 		.lp3 .rank-card, .lp3 .detail-card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 22px 20px; margin: 0 0 20px; scroll-margin-top: 60px; }
 		.lp3 .rank-card.gold, .lp3 .detail-card.gold { border: 3px solid var(--gold); }
 		.lp3 .rank-top { display: flex; gap: 16px; align-items: center; }
@@ -218,6 +218,10 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 		.lp3 .point { font-size: 14px; margin: 14px 0 0; background: #fafafa; border-radius: 8px; padding: 12px 14px; }
 		.lp3 table.summary th { background: var(--head); text-align: center; font-weight: 600; }
 		.lp3 table.summary td { text-align: center; }
+		.lp3 table.summary { table-layout: fixed; }
+		.lp3 table.summary th, .lp3 table.summary td { width: 33.333%; }
+		.lp3 table.summary .mk { display: block; font-size: 20px; font-weight: 700; line-height: 1.2; color: var(--gold); margin-bottom: 4px; }
+		.lp3 table.summary .mk.na { color: #888; }
 		.lp3 table.detail th { width: 32%; background: #fafafa; color: var(--sub); font-weight: 600; }
 		.lp3 .price { font-variant-numeric: tabular-nums; }
 		.lp3 table.compare { font-size: 13px; }
@@ -488,4 +492,9 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 		.lp3 .notes { font-size: 13px; color: var(--sub); background: #fff; border-radius: 8px; padding: 12px 12px 12px 30px; }
 		.lp3 .notes li { margin-bottom: 4px; }
 	</style>
+<script is:inline>
+(function(){
+var t=[[`北海道`,[`札幌`,`旭川`]],[`東北`,[`青森`,`八戸`,`盛岡`,`仙台`,`秋田`,`郡山`,`いわき`]],[`関東`,[`新宿`,`銀座`,`渋谷`,`池袋`,`上野`,`立川`,`町田`,`吉祥寺`,`東銀座`,`大宮`,`千葉`,`柏`,`船橋`,`横浜`,`桜木町`,`川崎`,`高崎`,`宇都宮`,`水戸`]],[`甲信越・北陸`,[`新潟`,`富山`,`金沢`,`福井`,`長野`]],[`東海`,[`岐阜`,`静岡`,`浜松`,`名古屋`,`名駅`,`四日市`]],[`近畿`,[`梅田`,`心斎橋`,`天王寺`,`なんば`,`京都`,`神戸`,`姫路`,`奈良`,`和歌山`,`彦根`,`大阪`]],[`中国・四国`,[`広島`,`岡山`,`山口`,`徳島`,`高松`,`松山`,`高知`]],[`九州・沖縄`,[`福岡`,`天神`,`博多`,`小倉`,`久留米`,`長崎`,`佐世保`,`大分`,`熊本`,`宮崎`,`鹿児島`,`那覇`,`沖縄`]]],n=e=>t.find(([,t])=>t.some(t=>e.includes(t)))?.[0]??`その他`,r=(e,r)=>{let i=document.createElement(`div`);i.className=`dt-modal`,i.setAttribute(`role`,`dialog`),i.setAttribute(`aria-modal`,`true`);let a=document.createElement(`div`);a.className=`dt-modal__box`;let o=document.createElement(`div`);o.className=`dt-modal__head`;let s=document.createElement(`strong`);s.textContent=e;let c=document.createElement(`button`);c.type=`button`,c.className=`dt-modal__close`,c.setAttribute(`aria-label`,`閉じる`),c.textContent=`×`,o.append(s,c);let l=document.createElement(`div`);l.className=`dt-modal__body`;let u=new Map;for(let e of r){let t=n(e.textContent||``);u.has(t)||u.set(t,[]),u.get(t)?.push(e)}for(let e of[...t.map(([e])=>e),`その他`]){let t=u.get(e);if(!t)continue;let n=document.createElement(`section`);n.className=`dt-modal__reg`;let i=document.createElement(`h4`);i.textContent=e===`その他`&&r.length===1?`公式サイトの一覧`:e;let a=document.createElement(`ul`);for(let e of t){let t=document.createElement(`li`),n=document.createElement(`a`);n.href=e.href,n.target=`_blank`,n.rel=`noopener`,n.textContent=e.textContent,t.appendChild(n),a.appendChild(t)}n.append(i,a),l.appendChild(n)}a.append(o,l),i.appendChild(a);let d=document.activeElement,f=e=>{e.key===`Escape`&&p()},p=()=>{i.remove(),document.removeEventListener(`keydown`,f),document.body.style.overflow=``,d?.focus()};c.addEventListener(`click`,p),i.addEventListener(`click`,e=>{e.target===i&&p()}),document.addEventListener(`keydown`,f),document.body.style.overflow=`hidden`,document.body.appendChild(i),c.focus()},i=e=>{let t=e.closest(`tr`)?.querySelector(`a.dt-name`)?.textContent?.trim();if(t)return t;let n=e.closest(`.dt-root`);for(;n;){let e=n.previousElementSibling;for(;e;){if(e.tagName===`H3`)return e.textContent?.trim()||``;e=e.previousElementSibling}n=n.parentElement}return``};for(let e of document.querySelectorAll(`.dt-root .dt-stores`)){let t=e.querySelector(`.dt-stores__label`),n=e.querySelector(`ul`);if(!t||!n)continue;let a=Array.from(n.querySelectorAll(`a`)),o=i(e),s=document.createElement(`button`);s.type=`button`,s.className=`dt-stores__btn`,s.textContent=`店舗一覧を見る`,s.setAttribute(`aria-haspopup`,`dialog`),t.replaceWith(s),n.hidden=!0,s.addEventListener(`click`,()=>r(a.length>1?`${o}の店舗一覧（${a.length}院）`:`${o}の店舗一覧`,a))}
+})();
+</script>
 </LpStandalone>
