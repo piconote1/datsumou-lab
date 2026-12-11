@@ -24,14 +24,6 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 	<div class="lp3">
 		<img class="lp3-kv" src="/lp/zenshin-3in-og.png" alt="医療脱毛ランキングとサービス比較｜脱毛研究室" width="1672" height="941" />
 
-		<nav class="tabs" aria-label="比較する院">
-			<ul>
-				<li><a href="#rank1">1位 フレイア</a></li>
-				<li><a href="#rank2">2位 レジーナ</a></li>
-				<li><a href="#rank3">3位 リゼ</a></li>
-				<li><a href="#compare">一覧で比べる</a></li>
-			</ul>
-		</nav>
 
 		<h2 class="ribbon"><span class="spark">✦</span><svg class="crown" viewBox="0 0 24 16" aria-hidden="true"><path d="M2 14 L3.5 4.5 L8.5 9 L12 2 L15.5 9 L20.5 4.5 L22 14 Z" fill="currentColor"/><rect x="2" y="14.5" width="20" height="1.5" fill="currentColor"/></svg>失敗したくない方へ、おすすめ3院<span class="spark">✦</span></h2>
 
@@ -86,23 +78,111 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 		</div>
 
 		<h2 class="ribbon" id="compare"><span class="spark">✦</span>3院の違いを一覧で比べる<span class="spark">✦</span></h2>
-		<table class="compare">
-			<thead>
-				<tr><th>項目</th><th class="c1">フレイア</th><th>レジーナ</th><th>リゼ</th></tr>
-			</thead>
-			<tbody>
-				<tr><th>全身+VIO（5回・税込）</th><td class="c1">クイック 52,800円（月々1,000円）<br>安心 217,000円</td><td>デビュー 52,800円<br>オーダーメイド 265,200円（セット割引後）</td><td>109,800円</td></tr>
-				<tr><th>全身+VIO+顔（5回・税込）</th><td class="c1">クイック 94,600円（月々1,300円）<br>安心 266,000円</td><td>デビュー 99,000円<br>オーダーメイド 326,400円（セット割引後）</td><td>144,800円</td></tr>
-				<tr><th>脱毛機</th><td class="c1">蓄熱式と熱破壊式を使い分け</td><td>熱破壊式が中心。蓄熱式（院による）</td><td>熱破壊式と蓄熱式（機種による）</td></tr>
-				<tr><th>キャンセル・変更</th><td class="c1">施術日の1営業日前19時まで</td><td>予約日の2営業日前20時まで</td><td>キャンセル料0円</td></tr>
-				<tr><th>有効期限</th><td class="c1">公式の記載なし</td><td>5回365日／8回以上730日</td><td>5年間</td></tr>
-				<tr><th>院数</th><td class="c1">19院</td><td>公式で未確認</td><td>29院</td></tr>
-				<tr><th>口コミ</th><td class="c1">未確認</td><td>未確認</td><td>未確認</td></tr>
-				<tr><th>保証体制</th><td class="c1">未確認</td><td>未確認</td><td>未確認</td></tr>
-				<tr class="cta-row"><th>公式サイト</th><td class="c1"><a class="btn" href="https://frey-a.jp/" rel="sponsored noopener" target="_blank">公式へ</a></td><td><a class="btn" href="https://reginaclinic.jp/" rel="sponsored noopener" target="_blank">公式へ</a></td><td><a class="btn" href="https://rizeclinic.com/" rel="sponsored noopener" target="_blank">公式へ</a></td></tr>
-			</tbody>
-		</table>
-		<p class="small">料金は税込です。「未確認」は、公式サイトで確認できなかった項目です。</p>
+
+		<div class="ptab">
+			<input type="radio" name="ptab" id="pt1" checked>
+			<input type="radio" name="ptab" id="pt2">
+			<input type="radio" name="ptab" id="pt3">
+			<div class="ptab-labels">
+				<label for="pt1">料金</label>
+				<label for="pt2">追加費用・契約・保証</label>
+				<label for="pt3">機種・店舗情報</label>
+			</div>
+
+			<div class="panel panel-1">
+				<table class="ptable">
+					<thead><tr><th>クリニック</th><th>全身</th><th>全身+VIO</th><th>全身+顔+VIO</th><th>詳細</th></tr></thead>
+					<tbody>
+						<tr>
+							<th><span class="rk">1</span>フレイアクリニック</th>
+							<td><small>安心</small><br>5回 148,000円</td>
+							<td><small>クイック</small><br>5回 52,800円<br><small>安心</small><br>5回 217,000円</td>
+							<td><small>クイック</small><br>5回 94,600円<br><small>安心</small><br>5回 266,000円</td>
+							<td><a class="pbtn" href="https://frey-a.jp/" rel="sponsored noopener" target="_blank">公式サイト</a></td>
+						</tr>
+						<tr>
+							<th><span class="rk">2</span>レジーナクリニック</th>
+							<td>5回 216,000円</td>
+							<td><small>デビュー</small><br>5回 52,800円<br><small>オーダーメイド</small><br>5回 265,200円</td>
+							<td><small>デビュー</small><br>5回 99,000円<br><small>オーダーメイド</small><br>5回 326,400円</td>
+							<td><a class="pbtn" href="https://reginaclinic.jp/" rel="sponsored noopener" target="_blank">公式サイト</a></td>
+						</tr>
+						<tr>
+							<th><span class="rk">3</span>リゼクリニック</th>
+							<td>5回 77,800円<br><small>（7回104,800円・9回129,800円）</small></td>
+							<td>5回 109,800円<br><small>（7回149,800円・9回188,800円）</small></td>
+							<td>5回 144,800円<br><small>（7回199,800円・9回248,800円）</small></td>
+							<td><a class="pbtn" href="https://rizeclinic.com/" rel="sponsored noopener" target="_blank">公式サイト</a></td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+
+			<div class="panel panel-2">
+				<table class="ptable">
+					<thead><tr><th>クリニック</th><th>シェービング</th><th>麻酔</th><th>キャンセル・変更</th><th>有効期限</th><th>初診・薬代</th><th>詳細</th></tr></thead>
+					<tbody>
+						<tr>
+							<th><span class="rk">1</span>フレイアクリニック</th>
+							<td>手が届かない範囲は無料（クイックは背面のみ）</td>
+							<td>安心：追加なし／クイック：1部位3,300円</td>
+							<td>施術日の1営業日前19時まで（安心は期限後も1人1回無料照射）</td>
+							<td>未確認</td>
+							<td>無料</td>
+							<td><a class="pbtn" href="https://frey-a.jp/" rel="sponsored noopener" target="_blank">公式サイト</a></td>
+						</tr>
+						<tr>
+							<th><span class="rk">2</span>レジーナクリニック</th>
+							<td>プランの範囲で追加費用なし</td>
+							<td>追加費用なし（デビュープランのみ3,300円）</td>
+							<td>予約日の2営業日前20時まで</td>
+							<td>5回365日／8回以上730日</td>
+							<td>未確認</td>
+							<td><a class="pbtn" href="https://reginaclinic.jp/" rel="sponsored noopener" target="_blank">公式サイト</a></td>
+						</tr>
+						<tr>
+							<th><span class="rk">3</span>リゼクリニック</th>
+							<td>0円</td>
+							<td>クリーム3,300円（1本）／笑気3,300円（30分）／テープ550円（1枚）</td>
+							<td>変更・キャンセル料0円</td>
+							<td>5年間</td>
+							<td>カウンセリング0円・初診再診0円</td>
+							<td><a class="pbtn" href="https://rizeclinic.com/" rel="sponsored noopener" target="_blank">公式サイト</a></td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+
+			<div class="panel panel-3">
+				<table class="ptable">
+					<thead><tr><th>クリニック</th><th>機種</th><th>方式</th><th>院数</th><th>詳細</th></tr></thead>
+					<tbody>
+						<tr>
+							<th><span class="rk">1</span>フレイアクリニック</th>
+							<td>メディオスターシリーズ（機種は指定できません）</td>
+							<td>蓄熱式と熱破壊式の使い分け</td>
+							<td>19院</td>
+							<td><a class="pbtn" href="https://frey-a.jp/" rel="sponsored noopener" target="_blank">公式サイト</a></td>
+						</tr>
+						<tr>
+							<th><span class="rk">2</span>レジーナクリニック</th>
+							<td>ジェントルマックスプロ／ジェントルマックスプロプラス／ジェントルレーズプロ</td>
+							<td>熱破壊式・蓄熱式（プランにより選択。デビュープランは機種を選べません）</td>
+							<td>未確認</td>
+							<td><a class="pbtn" href="https://reginaclinic.jp/" rel="sponsored noopener" target="_blank">公式サイト</a></td>
+						</tr>
+						<tr>
+							<th><span class="rk">3</span>リゼクリニック</th>
+							<td>ラシャ／メディオスターNeXT PRO／ジェントルYAGプロ</td>
+							<td>ラシャは熱破壊式と蓄熱式を切替。NeXT PROは蓄熱式</td>
+							<td>29院</td>
+							<td><a class="pbtn" href="https://rizeclinic.com/" rel="sponsored noopener" target="_blank">公式サイト</a></td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+		</div>
+		<p class="small">料金は税込です。デビュープランは女性限定で、予告なく終わる可能性があります。「未確認」は、公式サイトで確認できなかった項目です。</p>
 
 		<h2 class="ribbon"><span class="spark">✦</span>院ごとの詳しい情報<span class="spark">✦</span></h2>
 		<div class="rank-band detail-band">
@@ -239,6 +319,25 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 		.lp3 table.compare td { text-align: center; }
 		.lp3 table.compare td.c1, .lp3 table.compare thead th.c1 { border: 3px solid var(--gold); }
 		.lp3 table.compare .cta-row td { text-align: center; }
+		.lp3 table.compare th.c1 { border: 3px solid var(--gold); }
+		.lp3 h3.tbl-title { font-size: 16px; margin: 20px 0 4px; }
+		.lp3 .ptab { background: #fff; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); }
+		.lp3 .ptab input[type="radio"] { display: none; }
+		.lp3 .ptab-labels { display: flex; }
+		.lp3 .ptab-labels label { flex: 1; text-align: center; padding: 14px 8px; font-weight: 700; font-size: 15px; background: #9fd9c4; color: #1f5f4f; cursor: pointer; }
+		.lp3 .ptab-labels label + label { border-left: 2px solid #fff; }
+		.lp3 .panel { display: none; }
+		.lp3 #pt1:checked ~ .ptab-labels label[for="pt1"],
+		.lp3 #pt2:checked ~ .ptab-labels label[for="pt2"],
+		.lp3 #pt3:checked ~ .ptab-labels label[for="pt3"] { background: #1f6f5c; color: #fff; }
+		.lp3 #pt1:checked ~ .panel-1, .lp3 #pt2:checked ~ .panel-2, .lp3 #pt3:checked ~ .panel-3 { display: block; }
+		.lp3 table.ptable { width: 100%; border-collapse: collapse; font-size: 13px; margin: 0; }
+		.lp3 table.ptable th, .lp3 table.ptable td { border: 1px solid #e3e3e3; padding: 10px 8px; text-align: center; vertical-align: middle; }
+		.lp3 table.ptable thead th { background: #f3f3f3; font-weight: 700; }
+		.lp3 table.ptable tbody th { text-align: left; font-weight: 700; }
+		.lp3 table.ptable small { color: #666; font-size: 11px; }
+		.lp3 .rk { display: inline-block; width: 20px; height: 20px; line-height: 20px; border-radius: 50%; text-align: center; color: #fff; background: var(--gold); font-size: 12px; margin-right: 6px; }
+		.lp3 .pbtn { display: inline-block; background: #1f6f5c; color: #fff; text-decoration: none; padding: 8px 10px; border-radius: 999px; font-weight: 700; font-size: 12px; white-space: nowrap; }
 		.lp3 .notes { font-size: 13px; color: var(--sub); background: #fff; border-radius: 8px; padding: 12px 12px 12px 30px; }
 		.lp3 .notes li { margin-bottom: 4px; }
 	</style>
