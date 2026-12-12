@@ -248,12 +248,12 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 		.lp3 .btn, .lp3 .btn-line { display: flex; align-items: center; justify-content: center; gap: 6px; text-align: center; text-decoration: none; border-radius: 999px; padding: 12px 14px; font-weight: 700; font-size: 15px; }
 		.lp3 .btn { background: var(--teal); color: #fff; }
 		.lp3 .btn-line { border: 2px solid var(--teal); color: var(--teal); background: #fff; }
-		.lp3 .btn, .lp3 .btn-line { position: relative; overflow: hidden; min-height: 62px; padding: 14px 50px 14px 24px; font-size: 18px; font-weight: 700; }
+		.lp3 .btn, .lp3 .btn-line { position: relative; overflow: hidden; min-height: 48px; padding: 10px 50px 10px 24px; font-size: 20px; font-weight: 700; }
 		.lp3 .btn-line .chev, .lp3 .btn .chev { position: absolute; right: 20px; top: 50%; transform: translateY(-50%); width: 26px; height: 26px; }
 		.lp3 .btn { color: #fff; background: #50cdc3; box-shadow: none; z-index: 0; }
-		.lp3 .btn::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 56%; background: #1bbeb1; border-radius: 0 0 50% 50% / 0 0 42% 42%; z-index: -1; pointer-events: none; }
-		.lp3 .btn::after { content: ""; position: absolute; top: -10%; bottom: -10%; left: 0; width: 38%; background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0)); z-index: 1; transform: translateX(-120%) skewX(-20deg); animation: lp3-shine 3s ease-in-out infinite; pointer-events: none; }
-		@keyframes lp3-shine { 0% { transform: translateX(-120%); } 60%, 100% { transform: translateX(260%); } }
+		.lp3 .btn::before { content: ""; position: absolute; left: 0; right: 0; top: 0; bottom: 0; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0 H100 V42 Q50 18 0 42 Z' fill='%231bbeb1'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat; z-index: -1; pointer-events: none; }
+		.lp3 .btn::after { content: ""; position: absolute; top: -20%; bottom: -20%; left: 0; width: 16%; background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0)); z-index: 1; transform: translateX(-150%) skewX(-25deg); animation: lp3-shine 2.6s ease-in-out infinite; pointer-events: none; }
+		@keyframes lp3-shine { 0% { transform: translateX(-150%) skewX(-25deg); } 70%, 100% { transform: translateX(650%) skewX(-25deg); } }
 		.lp3 .arr { font-size: 18px; line-height: 1; }
 		.lp3 .btn-row { display: flex; gap: 12px; margin-top: 16px; }
 		.lp3 .btn-row .btn-line { flex: 1; }
@@ -279,7 +279,7 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 		.lp3 .rank-top .tagline { margin: 6px 0 0; font-size: 14px; line-height: 1.7; color: #333; }
 		.lp3 .rank-badge img.medal { height: 64px; width: auto; vertical-align: middle; }
 		.lp3 .rank-badge { background: transparent !important; padding: 0; border: 0; }
-		.lp3 table.summary .mk-img { display: block; height: 30px; width: auto; margin: 0 auto 4px; }
+		.lp3 table.summary .mk-img { display: block; height: 56px; width: auto; margin: 0 auto 4px; }
 		.lp3 table.summary .mk { display: block; font-size: 20px; font-weight: 700; line-height: 1.2; color: var(--gold); margin-bottom: 4px; }
 		.lp3 table.summary .mk.na { color: #888; }
 		.lp3 table.detail th { width: 32%; background: #fafafa; color: var(--sub); font-weight: 600; }
