@@ -248,10 +248,11 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 		.lp3 .btn, .lp3 .btn-line { display: flex; align-items: center; justify-content: center; gap: 6px; text-align: center; text-decoration: none; border-radius: 999px; padding: 12px 14px; font-weight: 700; font-size: 15px; }
 		.lp3 .btn { background: var(--teal); color: #fff; }
 		.lp3 .btn-line { border: 2px solid var(--teal); color: var(--teal); background: #fff; }
-		.lp3 .btn, .lp3 .btn-line { position: relative; padding: 12px 46px 12px 20px; min-height: 50px; font-size: 15px; }
-		.lp3 .btn-line .chev, .lp3 .btn .chev { position: absolute; right: 16px; top: 50%; transform: translateY(-50%); width: 24px; height: 24px; }
-		.lp3 .btn { color: #fff; overflow: hidden; background: linear-gradient(90deg, #17a798 0%, #5fd3c6 100%); box-shadow: none; }
-		.lp3 .btn::before { content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 45%; background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0)); transform: translateX(-120%); animation: lp3-shine 3s ease-in-out infinite; pointer-events: none; }
+		.lp3 .btn, .lp3 .btn-line { position: relative; overflow: hidden; min-height: 62px; padding: 14px 50px 14px 24px; font-size: 18px; font-weight: 700; }
+		.lp3 .btn-line .chev, .lp3 .btn .chev { position: absolute; right: 20px; top: 50%; transform: translateY(-50%); width: 26px; height: 26px; }
+		.lp3 .btn { color: #fff; background: #50cdc3; box-shadow: none; z-index: 0; }
+		.lp3 .btn::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 56%; background: #1bbeb1; border-radius: 0 0 50% 50% / 0 0 42% 42%; z-index: -1; pointer-events: none; }
+		.lp3 .btn::after { content: ""; position: absolute; top: -10%; bottom: -10%; left: 0; width: 38%; background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0)); z-index: 1; transform: translateX(-120%) skewX(-20deg); animation: lp3-shine 3s ease-in-out infinite; pointer-events: none; }
 		@keyframes lp3-shine { 0% { transform: translateX(-120%); } 60%, 100% { transform: translateX(260%); } }
 		.lp3 .arr { font-size: 18px; line-height: 1; }
 		.lp3 .btn-row { display: flex; gap: 12px; margin-top: 16px; }
