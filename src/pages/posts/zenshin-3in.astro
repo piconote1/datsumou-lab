@@ -248,12 +248,11 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 		.lp3 .btn, .lp3 .btn-line { display: flex; align-items: center; justify-content: center; gap: 6px; text-align: center; text-decoration: none; border-radius: 999px; padding: 12px 14px; font-weight: 700; font-size: 15px; }
 		.lp3 .btn { background: var(--teal); color: #fff; }
 		.lp3 .btn-line { border: 2px solid var(--teal); color: var(--teal); background: #fff; }
-		.lp3 .btn, .lp3 .btn-line { position: relative; padding: 16px 52px 16px 22px; min-height: 58px; font-size: 16px; }
-		.lp3 .btn-line .chev, .lp3 .btn .chev { position: absolute; right: 18px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px; }
-		.lp3 .btn { background: #1db7aa; color: #fff; overflow: hidden; box-shadow: none; transition: box-shadow 0.25s; }
-		.lp3 .btn::before { content: ""; position: absolute; left: 8%; right: 8%; top: 5px; height: 45%; border-radius: 999px; background: linear-gradient(180deg, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0)); opacity: 0; transition: opacity 0.25s; pointer-events: none; }
-		.lp3 .btn:hover { box-shadow: 0 0 0 3px rgba(27, 185, 171, 0.25), 0 6px 18px rgba(27, 185, 171, 0.55); }
-		.lp3 .btn:hover::before { opacity: 1; }
+		.lp3 .btn, .lp3 .btn-line { position: relative; padding: 12px 46px 12px 20px; min-height: 50px; font-size: 15px; }
+		.lp3 .btn-line .chev, .lp3 .btn .chev { position: absolute; right: 16px; top: 50%; transform: translateY(-50%); width: 24px; height: 24px; }
+		.lp3 .btn { color: #fff; overflow: hidden; background: linear-gradient(90deg, #17a798 0%, #5fd3c6 100%); box-shadow: none; }
+		.lp3 .btn::before { content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 45%; background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0)); transform: translateX(-120%); animation: lp3-shine 3s ease-in-out infinite; pointer-events: none; }
+		@keyframes lp3-shine { 0% { transform: translateX(-120%); } 60%, 100% { transform: translateX(260%); } }
 		.lp3 .arr { font-size: 18px; line-height: 1; }
 		.lp3 .btn-row { display: flex; gap: 12px; margin-top: 16px; }
 		.lp3 .btn-row .btn-line { flex: 1; }
