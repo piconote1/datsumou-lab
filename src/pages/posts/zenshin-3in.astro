@@ -251,13 +251,14 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 		.lp3 .btn, .lp3 .btn-line { position: relative; overflow: hidden; min-height: 48px; padding: 10px 50px 10px 24px; font-size: 22px; font-weight: 700; }
 		.lp3 .btn-line .chev, .lp3 .btn .chev { position: absolute; right: 20px; top: 50%; transform: translateY(-50%); width: 26px; height: 26px; }
 		.lp3 .btn { color: #fff; background: #50cdc3; box-shadow: none; z-index: 0; }
-		.lp3 .btn::before { content: ""; position: absolute; left: 0; right: 0; top: 0; bottom: 0; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0 H100 V42 Q50 18 0 42 Z' fill='%231bbeb1'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat; z-index: -1; pointer-events: none; }
-		.lp3 .btn::after { content: ""; position: absolute; top: -30%; bottom: -30%; left: 0; width: 22%; background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.95) 50%, rgba(255, 255, 255, 0)); z-index: 1; opacity: 0; transform: translateX(-120%) rotate(25deg); animation: lp3-shine 3s ease-in-out infinite; pointer-events: none; }
+		.lp3 .btn::before, .lp3 .cta::before { content: ""; position: absolute; left: 0; right: 0; top: 0; bottom: 0; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0 H100 V42 Q50 18 0 42 Z' fill='%231bbeb1'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat; z-index: -1; pointer-events: none; }
+		.lp3 .btn::after, .lp3 .cta::after { content: ""; position: absolute; top: -30%; bottom: -30%; left: 0; width: 22%; background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.95) 50%, rgba(255, 255, 255, 0)); z-index: 1; opacity: 0; transform: translateX(-120%) rotate(25deg); animation: lp3-shine 3s ease-in-out infinite; pointer-events: none; }
 		@keyframes lp3-shine { 0% { transform: translateX(-120%) rotate(25deg); opacity: 0; } 15% { opacity: 1; } 50% { transform: translateX(520%) rotate(25deg); opacity: 1; } 60%, 100% { transform: translateX(520%) rotate(25deg); opacity: 0; } }
 		.lp3 .btn-row { display: flex; gap: 12px; margin-top: 16px; }
 		.lp3 .btn-row .btn-line { flex: 1; }
 		.lp3 .btn-row .btn { flex: 1.4; }
 		.lp3 .cta { display: block; text-align: center; background: var(--teal); color: #fff; text-decoration: none; padding: 14px; border-radius: 999px; font-weight: 700; margin-top: 16px; }
+		.lp3 .cta { position: relative; overflow: hidden; z-index: 0; background: #50cdc3; box-shadow: none; }
 		.lp3 .rank-band { background: linear-gradient(180deg, #dcecfb 0%, #f3ecf7 45%, #fbe3e3 100%); border-radius: 40px; padding: 22px 16px 16px; margin: 16px 0 0; }
 		.lp3 .rank-card, .lp3 .detail-card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 22px 20px; margin: 0 0 20px; scroll-margin-top: 60px; }
 		.lp3 .rank-card.gold, .lp3 .detail-card.gold { border: 3px solid var(--gold); }
