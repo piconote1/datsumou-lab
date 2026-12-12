@@ -553,6 +553,9 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 			.lp-dt .dt-tabs__tab { background: #e8eefb; border-color: #e8eefb; color: #1f2933; }
 			.lp-dt .dt-root td a.dt-mini { background: #1db7aa; color: #fff; }
 			.lp-dt .dt-root td a.dt-mini:hover { box-shadow: 0 1px #17998d; }
+			.lp-dt .dt-root td a.dt-mini { position: relative; overflow: hidden; z-index: 0; background: #50cdc3; color: #fff; box-shadow: none; }
+			.lp-dt .dt-root td a.dt-mini::before { content: ""; position: absolute; left: 0; right: 0; top: 0; bottom: 0; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0 H100 V42 Q50 18 0 42 Z' fill='%231bbeb1'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat; z-index: -1; pointer-events: none; }
+			.lp-dt .dt-root td a.dt-mini::after { content: ""; position: absolute; top: -30%; bottom: -30%; left: 0; width: 22%; background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.95) 50%, rgba(255, 255, 255, 0)); z-index: 1; opacity: 0; transform: translateX(-120%) rotate(25deg); animation: lp3-shine 3s ease-in-out infinite; pointer-events: none; }
 		.lp3 .rk { display: inline-block; width: 20px; height: 20px; line-height: 20px; border-radius: 50%; text-align: center; color: #fff; background: var(--gold); font-size: 12px; margin-right: 6px; }
 		.lp3 .pbtn { display: inline-block; background: #1f6f5c; color: #fff; text-decoration: none; padding: 8px 10px; border-radius: 999px; font-weight: 700; font-size: 12px; white-space: nowrap; }
 		.lp3 .notes { font-size: 13px; color: var(--sub); background: #fff; border-radius: 8px; padding: 12px 12px 12px 30px; }
