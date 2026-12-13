@@ -102,7 +102,9 @@ export default {
 		const edgeCacheKey = isPublicGetHtml ? new Request(url.toString(), { method: "GET" }) : null;
 		if (edgeCache && edgeCacheKey) {
 			const cached = await edgeCache.match(edgeCacheKey);
-			if (cached) {
+			// 保存から5分を過ぎた古いHTMLは使わない（古いまま残り続けて、トップの変更が反映されなかったため）。
+				const cachedAt = Number(cached?.headers.get("X-Edge-Cached-At") ?? 0);
+				if (cached && cachedAt > 0 && Date.now() - cachedAt < 300_000) {
 				const hitHeaders = new Headers(cached.headers);
 				hitHeaders.set("Cache-Control", "public, max-age=0, s-maxage=300, stale-while-revalidate=86400");
 				hitHeaders.set("X-Worker-Cache", "HIT");
@@ -280,6 +282,7 @@ export default {
 			if (edgeCache && edgeCacheKey && !headers.has("set-cookie")) {
 				const ch = new Headers(transformed.headers);
 				ch.set("Cache-Control", "public, max-age=300");
+				ch.set("X-Edge-Cached-At", String(Date.now()));
 				const forCache = new Response(transformed.clone().body, {
 					status: transformed.status,
 					statusText: transformed.statusText,
