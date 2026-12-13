@@ -609,6 +609,75 @@ const postTitle = (post.data.title as string | undefined) || "全身脱毛3院�
 		.lp3 .pbtn { display: inline-block; background: #1f6f5c; color: #fff; text-decoration: none; padding: 8px 10px; border-radius: 999px; font-weight: 700; font-size: 12px; white-space: nowrap; }
 		.lp3 .notes { font-size: 13px; color: var(--sub); background: #fff; border-radius: 8px; padding: 12px 12px 12px 30px; }
 		.lp3 .notes li { margin-bottom: 4px; }
+				/* ===== スマホ表示（640px以下）の調整。余白を詰めて、表・ボタン・カードの大きさをそろえる。2026-12-14 ===== */
+			@media (max-width: 640px) {
+				.lp3 { padding: 0 10px 40px; font-size: 14px; }
+				.lp3 h2.ribbon { font-size: 18px; line-height: 1.5; margin-top: 24px; }
+				.lp3 h2.ribbon .spark { margin: 0 4px; font-size: 12px; }
+				.lp3 .rank-band { padding: 14px 8px 8px; border-radius: 28px; }
+				.lp3 .detail-band { padding: 14px 8px 4px; }
+				.lp3 .rank-card, .lp3 .detail-card { padding: 16px 12px; border-radius: 14px; margin-bottom: 14px; }
+				.lp3 .guide-box { padding: 16px 12px; border-radius: 14px; }
+				.lp3 .dsub { font-size: 15px; padding: 8px 10px; margin: 18px -12px 10px; }
+				/* 順位カードの見出し */
+				.lp3 .rank-top { gap: 10px; }
+				.lp3 .rank-badge { flex: 0 0 64px; }
+				.lp3 .rank-badge img.medal { height: 64px; }
+				.lp3 .rank-head h3, .lp3 .rank-top h3 { font-size: 21px; line-height: 1.3; }
+				.lp3 .rank-top .tagline, .lp3 .tagline { font-size: 13px; line-height: 1.6; margin-top: 4px; }
+				.lp3 .clinic-banner { max-width: 200px; margin-bottom: 10px; }
+				/* 要約の表（ヒゲ・全身・口コミ・特徴） */
+				.lp3 table.summary { font-size: 12px; margin-top: 10px; }
+				.lp3 table.summary th, .lp3 table.summary td { width: 22%; padding: 6px 3px; font-size: 11px; line-height: 1.45; }
+				.lp3 table.summary th { font-size: 11.5px; }
+				.lp3 table.summary th:nth-child(4), .lp3 table.summary td:nth-child(4) { width: 34%; }
+				.lp3 table.summary .mk-img { height: 40px; }
+				.lp3 .dt-sym { width: 30px; height: 30px; margin: 0 auto 4px; }
+				.lp3 table.summary .mk, .lp3 table.summary .mk.rev { font-size: 16px; }
+				.lp3 table.summary .rev-label { font-size: 10px; }
+				.lp3 table.summary small { font-size: 10px; }
+				/* ボタン */
+				.lp3 .btn-row { flex-direction: column; gap: 10px; margin-top: 12px; }
+				.lp3 .btn-row .btn, .lp3 .btn-row .btn-line { flex: none; width: 100%; box-sizing: border-box; }
+				.lp3 .btn, .lp3 .btn-line { min-height: 46px; padding: 8px 40px 8px 16px; font-size: 16px; }
+				.lp3 .btn-line .chev, .lp3 .btn .chev { right: 14px; width: 22px; height: 22px; }
+				.lp3 .cta { padding: 12px; font-size: 15px; margin-top: 12px; }
+				/* ここがポイント */
+				.lp3 ol.bubbles li { padding: 12px 12px 12px 56px; border-radius: 20px; min-height: 0; margin-bottom: 12px; font-size: 13px; }
+				.lp3 ol.bubbles li::before { left: 10px; top: 12px; width: 36px; height: 28px; line-height: 28px; font-size: 12px; border-radius: 14px; }
+				.lp3 ol.bubbles li .ph { font-size: 14px; }
+				/* 脱毛機のカード：画像を上、項目を下に */
+				.lp3 .mach-wrap { padding: 0; }
+				.lp3 .mach-card { flex-direction: column; align-items: stretch; gap: 8px; padding: 10px; }
+				.lp3 .mach-img { width: 140px; max-width: 55%; margin: 0 auto; }
+				.lp3 .mach-body h5 { font-size: 15px; margin-bottom: 6px; text-align: center; }
+				.lp3 .mach-body dl > div, .lp3 .mach-body dl > .mach-star { grid-template-columns: 82px 1fr; }
+				.lp3 .mach-body dt { font-size: 12px; padding: 5px 2px; }
+				.lp3 .mach-body dd { font-size: 12px; padding: 5px 8px; }
+				.lp3 .mach-prev, .lp3 .mach-next { width: 34px; height: 34px; font-size: 28px; padding: 0 0 3px; top: 100px; transform: none; }
+				.lp3 .mach-prev { left: 4px; }
+				.lp3 .mach-next { right: 4px; }
+				/* タブの中の表 */
+				.lp3 .dt-tabs__tab, .lp3 .lp-dt .dt-tabs__tab { font-size: 12px; padding: 9px 2px; }
+				.lp3 .dt-tabs .dt-root thead th:first-child, .lp3 .dt-tabs .dt-root tbody tr > th:first-child { width: 84px; min-width: 84px; max-width: 84px; padding: 4px 2px; }
+				.lp3 .dt-tabs .dt-logo img { width: 56px; }
+				.lp3 .dt-tabs .dt-root td { font-size: 12px; }
+				.lp3 .dt-tabs [data-tab-title^="料金"] .dt-sym { width: 26px; height: 26px; margin: 0 0 2px; }
+				.lp3 .dt-tabs .dt-root td a.dt-mini { width: 68px; padding: 7px 2px; font-size: 11px; }
+				.lp3 .dt-tabs .dt-root thead th:last-child, .lp3 .dt-tabs .dt-root tbody tr > td:last-child { width: 84px; min-width: 84px; max-width: 84px; }
+				.lp3 .dt-tabs__note, .lp3 .dt-notes small { font-size: 11px; }
+				/* 回数の目安の表 */
+				.lp3 .dt-root table.dt-count thead th { font-size: 12px; padding: 5px 4px; }
+				.lp3 .dt-root table.dt-count tbody th { width: 50px; min-width: 50px; max-width: 50px; font-size: 13px; padding: 6px 3px; }
+				.lp3 .dt-root table.dt-count td { padding: 8px; }
+				.lp3 .dt-g strong { font-size: 14px; white-space: nowrap; margin-bottom: 3px; }
+				.lp3 .dt-g span { font-size: 11.5px; line-height: 1.55; }
+				/* 詳細の表・注意書き */
+				.lp3 table.detail th { width: 38%; }
+				.lp3 table, .lp3 .small { font-size: 12.5px; }
+				.lp3 .mach-note { font-size: 12.5px; }
+				.lp3 .store-name { font-size: 12.5px; }
+			}
 	</style>
 <script is:inline>
 (function(){
