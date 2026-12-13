@@ -1,0 +1,538 @@
+---
+export const prerender = false;
+
+import { getEmDashEntry } from "emdash";
+import LpStandalone from "../../layouts/LpStandalone.astro";
+
+// 管理画面の「投稿」（slug: zenshin-3in-men）が無ければ表示しない。
+// 本文（表・カード）はこのファイルに置き、タイトル・説明は管理画面の投稿から取る。
+const { entry: post, cacheHint } = await getEmDashEntry("posts", "zenshin-3in-men");
+if (!post) {
+	return Astro.rewrite("/404");
+}
+if (Astro.cache?.enabled) Astro.cache.set(cacheHint);
+const postTitle = (post.data.title as string | undefined) || "医療脱毛の比較｜メンズの料金・脱毛機・保証";
+---
+
+<LpStandalone
+	title={postTitle}
+	description="メンズ医療脱毛の3院（フレイア・レジーナ・リゼ）の料金・追加費用・割引・脱毛機を、公式サイトの表示をもとに並べました。確認日は2026-12-13です。"
+	canonical={`${Astro.url.origin}/posts/zenshin-3in-men`}
+	image={`${Astro.url.origin}/lp/zenshin-3in-men-og.png`}
+	robots="noindex, nofollow"
+>
+	<div class="lp3">
+		<img class="lp3-kv" src="/lp/zenshin-3in-men-og.png" alt="医療脱毛ランキングとサービス比較｜メンズ脱毛研究室" width="1672" height="941" />
+
+		<h2 class="ribbon"><span class="spark">✦</span><svg class="crown" viewBox="0 0 24 16" aria-hidden="true"><path d="M2 14 L3.5 4.5 L8.5 9 L12 2 L15.5 9 L20.5 4.5 L22 14 Z" fill="currentColor"/><rect x="2" y="14.5" width="20" height="1.5" fill="currentColor"/></svg>迷ったら比べたい、メンズ医療脱毛の3院<span class="spark">✦</span></h2>
+
+		<div class="rank-band">
+			<section class="rank-card gold">
+				<div class="rank-top">
+					<div class="rank-badge b1"><svg class="crown" viewBox="0 0 24 16" aria-hidden="true"><path d="M2 14 L3.5 4.5 L8.5 9 L12 2 L15.5 9 L20.5 4.5 L22 14 Z" fill="currentColor"/></svg>1位</div>
+					<div class="rank-head"><h3>フレイアクリニック（メンズ）</h3>
+					<p class="tagline">割引を併用でき、追加費用なし（一部プランは対象外）</p>
+					</div>
+				</div>
+				<table class="summary">
+					<thead><tr><th>全身（VIO除く）5回</th><th>VIO 5回</th><th>ヒゲ（3部位）5回</th></tr></thead>
+					<tbody><tr><td>225,600円（税込）</td><td>95,000円（税込）</td><td>35,400円（税込）</td></tr></tbody>
+				</table>
+				<div class="btn-row">
+					<a class="btn-line" href="#rank1">詳しく見る</a>
+					<a class="btn" href="https://www.mens.frey-a.jp/menu/" rel="sponsored noopener" target="_blank">公式サイトを見る</a>
+				</div>
+			</section>
+
+			<section class="rank-card">
+				<div class="rank-top">
+					<div class="rank-badge b2"><svg class="crown" viewBox="0 0 24 16" aria-hidden="true"><path d="M2 14 L3.5 4.5 L8.5 9 L12 2 L15.5 9 L20.5 4.5 L22 14 Z" fill="currentColor"/></svg>2位</div>
+					<div class="rank-head"><h3>レジーナクリニックオム</h3>
+					<p class="tagline">ヒゲ・全身・VIOなど部位ごとのプランがあり、前払金保証あり</p>
+					</div>
+				</div>
+				<table class="summary">
+					<thead><tr><th>全身（VIO除く）5回</th><th>VIO 5回</th><th>ヒゲ（3部位）5回</th></tr></thead>
+					<tbody><tr><td>258,000円（税込）</td><td>111,000円（税込）</td><td>39,800円（税込）</td></tr></tbody>
+				</table>
+				<div class="btn-row">
+					<a class="btn-line" href="#rank2">詳しく見る</a>
+					<a class="btn" href="https://www.homme.reginaclinic.jp/price/" rel="sponsored noopener" target="_blank">公式サイトを見る</a>
+				</div>
+			</section>
+
+			<section class="rank-card">
+				<div class="rank-top">
+					<div class="rank-badge b3"><svg class="crown" viewBox="0 0 24 16" aria-hidden="true"><path d="M2 14 L3.5 4.5 L8.5 9 L12 2 L15.5 9 L20.5 4.5 L22 14 Z" fill="currentColor"/></svg>3位</div>
+					<div class="rank-head"><h3>リゼクリニック（メンズリゼ）</h3>
+					<p class="tagline">学割・ペア割・平日割など割引あり、特別返金保証あり</p>
+					</div>
+				</div>
+				<table class="summary">
+					<thead><tr><th>全身（VIO除く）5回</th><th>VIO 5回</th><th>ヒゲ（3部位）5回</th></tr></thead>
+					<tbody><tr><td>229,800円（税込）</td><td>99,800円（税込）</td><td>14,000円（税込・初回契約の方のみ）</td></tr></tbody>
+				</table>
+				<div class="btn-row">
+					<a class="btn-line" href="#rank3">詳しく見る</a>
+					<a class="btn" href="https://www.mens-rize.com/price/" rel="sponsored noopener" target="_blank">公式サイトを見る</a>
+				</div>
+			</section>
+		</div>
+
+		<h2 class="ribbon" id="compare"><span class="spark">✦</span>3院の違いを一覧で比べる<span class="spark">✦</span></h2>
+		<div class="dt-root"><div class="dt-wrap">
+			<table>
+				<thead><tr><th>項目</th><th>フレイア</th><th>レジーナ</th><th>リゼ</th></tr></thead>
+				<tbody>
+					<tr><th>脱毛機</th><td>メディオスターNeXT PRO・モノリス（蓄熱式・熱破壊式を部位で使い分け）、ソプラノチタニウム。機器は選べません</td><td>ジェントルマックスプロ・ジェントルレーズプロ（熱破壊式）、ソプラノチタニウム（蓄熱式）。部位で使い分け</td><td>GentleMax Pro・GentleYAG Pro-u（熱破壊式、ヒゲ・VIOなど）、MEDIOSTAR NEXT PRO・Lasya（蓄熱式、全身など）。院によって取扱い機械が異なる</td></tr>
+					<tr><th>追加費用</th><td>診察代・麻酔代・シェービングなどに追加費用なし（一部プランは対象外）</td><td>脱毛料金以外の追加費用なし。ヒゲデビュープランは当日キャンセル料・剃毛代・麻酔代が有償</td><td>カウンセリング料・お薬代・再診料・肌トラブル治療代・予約キャンセル料などの追加費用なし。剃毛料は剃り残しの分が無料</td></tr>
+					<tr><th>割引</th><td>初回割20%OFF（5回以上・初回のみ）、ペア割20,000円OFF、学割10,000円OFF、乗り換え割3,000円OFF</td><td>学生割・お友達紹介・のりかえ割が各10%OFF（併用可・上限20%）。複数プランの同時契約で15〜20%OFF</td><td>学割・乗り換え割・ペア割・平日割が各10%OFF、紹介割5%OFF（条件は公式サイトで確認）</td></tr>
+					<tr><th>保証</th><td>未確認（公式サイトで確認）</td><td>前払金保証制度（施術料金を保証会社が保証）</td><td>特別返金保証（10回プラン契約者のみ・5回以上の照射で適用）</td></tr>
+				</tbody>
+			</table>
+		</div></div>
+		<p class="small">料金はすべて税込。フレイアの表示価格は初回割適用後です。レジーナのヒゲデビュープラン（3部位・3回・9,900円）と足デビュープラン（3回・39,800円）は初回限定です。リゼの料金は総額で、医療ローンの月々の支払い額は公式サイトに記載があります。</p>
+
+		<h2 class="ribbon"><span class="spark">✦</span>院ごとの詳しい情報<span class="spark">✦</span></h2>
+
+		<section class="detail-card gold" id="rank1">
+			<div class="rank-top"><div class="rank-badge b1"><svg class="crown" viewBox="0 0 24 16" aria-hidden="true"><path d="M2 14 L3.5 4.5 L8.5 9 L12 2 L15.5 9 L20.5 4.5 L22 14 Z" fill="currentColor"/></svg>1位</div><h3>フレイアクリニック（メンズ）</h3></div>
+			<table class="detail">
+				<tr><th>料金（5回・税込）</th><td>全身（VIO除く）225,600円／VIO 95,000円／ヒゲ（3部位）35,400円。全身・VIO・ヒゲの1回料金と10回コースもあります</td></tr>
+				<tr><th>割引</th><td>初回割20%OFF（5回以上・初回のみ）、ペア割20,000円OFF、学割10,000円OFF、乗り換え割3,000円OFF。割引は併用できます</td></tr>
+				<tr><th>脱毛機</th><td>メディオスターNeXT PRO・メディオスターモノリス（蓄熱式・熱破壊式を部位で使い分け）。プランによって選べない場合があります</td></tr>
+				<tr><th>支払い</th><td>現金・クレジットカード・デビットカード・医療ローン（分割はクレジットカードと医療ローン）</td></tr>
+			</table>
+			<a class="cta" href="https://www.mens.frey-a.jp/menu/" rel="sponsored noopener" target="_blank">フレイアメンズの公式サイトを見る</a>
+		</section>
+
+		<section class="detail-card" id="rank2">
+			<div class="rank-top"><div class="rank-badge b2"><svg class="crown" viewBox="0 0 24 16" aria-hidden="true"><path d="M2 14 L3.5 4.5 L8.5 9 L12 2 L15.5 9 L20.5 4.5 L22 14 Z" fill="currentColor"/></svg>2位</div><h3>レジーナクリニックオム</h3></div>
+			<table class="detail">
+				<tr><th>料金（5回・税込）</th><td>全身（VIO除く）258,000円／全身＋VIO 313,650円／VIO 111,000円／全身セレクト 199,800円／ヒゲ（3部位）39,800円</td></tr>
+				<tr><th>割引</th><td>学生割・お友達紹介・のりかえ割が各10%OFF（併用可・上限20%）。複数プランの同時契約で15〜20%OFF</td></tr>
+				<tr><th>脱毛機</th><td>ジェントルマックスプロ・ジェントルレーズプロ（熱破壊式）、ソプラノチタニウム（蓄熱式）。部位や肌・毛質で使い分け</td></tr>
+				<tr><th>保証</th><td>前払金保証制度（お支払いいただいた施術料金を保証会社が保証）</td></tr>
+			</table>
+			<a class="cta" href="https://www.homme.reginaclinic.jp/price/" rel="sponsored noopener" target="_blank">レジーナクリニックオムの公式サイトを見る</a>
+		</section>
+
+		<section class="detail-card" id="rank3">
+			<div class="rank-top"><div class="rank-badge b3"><svg class="crown" viewBox="0 0 24 16" aria-hidden="true"><path d="M2 14 L3.5 4.5 L8.5 9 L12 2 L15.5 9 L20.5 4.5 L22 14 Z" fill="currentColor"/></svg>3位</div><h3>リゼクリニック（メンズリゼ）</h3></div>
+			<table class="detail">
+				<tr><th>料金（5回・税込）</th><td>全身（VIO除く）229,800円／全身＋VIO 319,800円／VIO 99,800円／ヒゲ（3部位）14,000円（初回契約の方のみ）。料金は総額で、医療ローンの月々の支払いもあります</td></tr>
+				<tr><th>割引</th><td>学割・乗り換え割・ペア割・平日割が各10%OFF、紹介割5%OFF（条件は公式サイトで確認）</td></tr>
+				<tr><th>追加費用</th><td>カウンセリング料・お薬代・再診料・肌トラブル治療代・予約キャンセル料などの追加費用なし。剃毛料は剃り残しの分が無料</td></tr>
+				<tr><th>保証</th><td>特別返金保証（10回プラン契約者のみ。5回以上の照射で適用。条件は公式サイトで確認）</td></tr>
+			</table>
+			<a class="cta" href="https://www.mens-rize.com/price/" rel="sponsored noopener" target="_blank">メンズリゼの公式サイトを見る</a>
+		</section>
+
+		<p class="small">この比較は、各院の公式サイトの表示（2026-12-13時点）をもとにしています。料金・割引・保証の条件は変わることがあるため、申込み前に必ず公式サイトでご確認ください。効果には個人差があります。</p>
+	</div>
+
+	<style is:global>
+		.lp3 {
+			--ink: #222;
+			--sub: #666;
+			--line: #e3e3e3;
+			--teal: #1bb9ab;
+			--gold: #d4a017;
+			--head: #e8eefc;
+			max-width: 830px;
+			margin: 0 auto;
+			padding: 0 16px 48px;
+			background: #f8f8f8;
+			color: var(--ink);
+			line-height: 1.7;
+			font-size: 15px;
+		}
+		.lp3 a { color: #1d3557; }
+		.lp3 .lp3-kv { display: block; width: 100%; height: auto; margin: 0 0 8px; border-radius: 8px; }
+		.lp3 nav.tabs { position: sticky; top: 0; background: #fff; border-bottom: 1px solid var(--line); z-index: 2; margin-top: 8px; }
+		.lp3 nav.tabs ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 6px; overflow-x: auto; }
+		.lp3 nav.tabs li a { display: block; padding: 12px 10px; text-decoration: none; color: var(--ink); white-space: nowrap; font-size: 14px; border-bottom: 3px solid transparent; }
+		.lp3 nav.tabs li a:hover { border-bottom-color: var(--teal); }
+		.lp3 h2.ribbon { font-size: 22px; text-align: center; margin: 32px 0 0; color: #333; }
+		.lp3 h2.ribbon .crown, .lp3 .rank-badge .crown { color: var(--gold); }
+		.lp3 h2.ribbon .crown { font-size: 26px; margin-right: 6px; }
+		.lp3 h2.ribbon .spark { color: var(--gold); font-size: 14px; margin: 0 8px; vertical-align: middle; }
+		.lp3 .crown { display: block; width: 28px; height: 19px; margin: 0 auto 2px; }
+		.lp3 .rank-badge .crown { color: #fff; width: 26px; height: 18px; }
+		.lp3 h2.ribbon .crown { display: inline-block; vertical-align: middle; color: var(--gold); width: 30px; height: 20px; margin: 0 6px 4px 0; }
+		.lp3 h2.ribbon { font-weight: 700; }
+		.lp3 .guide-box { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 22px 20px; margin: 0 0 20px; }
+		.lp3 .detail-band { padding: 20px 14px 6px; }
+		.lp3 .dsub { font-size: 17px; font-weight: 700; color: #172641; background: #e8eefb; text-align: center; padding: 10px 12px; margin: 22px -20px 12px; }
+		.lp3 ol.bubbles { list-style: none; counter-reset: pt; margin: 6px 0 10px; padding: 0; }
+		.lp3 ol.bubbles li { position: relative; counter-increment: pt; background: #fff; border: 1px solid #d9d9d9; border-radius: 28px; padding: 16px 18px 16px 74px; margin: 0 0 16px; font-size: 14px; line-height: 1.75; color: #333; min-height: 66px; box-sizing: border-box; }
+		.lp3 ol.bubbles li::before { content: counter(pt, decimal-leading-zero) "."; position: absolute; left: 14px; top: 16px; transform: none; width: 46px; height: 34px; border-radius: 17px; background: #345394; color: #fff; font-weight: 700; font-size: 14px; line-height: 34px; text-align: center; box-sizing: border-box; }
+		.lp3 ol.bubbles li .hr { color: #e5484d; font-weight: 700; }
+		.lp3 ol.bubbles li .ph { display: block; font-weight: 700; font-size: 15px; color: #172641; padding-bottom: 6px; margin-bottom: 6px; border-bottom: 1px solid #e6e9ef; }
+		.lp3 ol.bubbles li .pb { display: block; }
+		.lp3 ol.bubbles li .hy { background: linear-gradient(transparent 58%, #fff07a 58%); color: inherit; font-weight: 700; padding: 0 1px; }
+		.lp3 ul.pts { margin: 0 0 4px; padding-left: 20px; font-size: 14px; line-height: 1.7; }
+		.lp3 table.course th { text-align: left; }
+		.lp3 .store-name { font-size: 13px; color: #555; margin: 6px 0 2px; }
+		.lp3 .clinic-banner { display: block; width: 100%; max-width: 260px; height: auto; margin: 0 auto 14px; object-fit: contain; }
+		.lp3 table.compare th { background: #fdeeee; }
+		.lp3 table.compare thead th { background: var(--head); }
+		.lp3 h2.sec { font-size: 20px; text-align: center; margin: 36px 0 14px; scroll-margin-top: 60px; }
+		.lp3 h3 { font-size: 21px; margin: 0; }
+		.lp3 table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 12px 0 0; background: #fff; }
+		.lp3 th, .lp3 td { border: 1px solid var(--line); padding: 9px 8px; text-align: left; vertical-align: top; }
+		.lp3 .small { font-size: 12px; color: var(--sub); margin: 8px 0 0; }
+		.lp3 .btn, .lp3 .btn-line { display: flex; align-items: center; justify-content: center; gap: 6px; text-align: center; text-decoration: none; border-radius: 999px; padding: 12px 14px; font-weight: 700; font-size: 15px; }
+		.lp3 .btn { background: var(--teal); color: #fff; }
+		.lp3 .btn-line { border: 2px solid var(--teal); color: var(--teal); background: #fff; }
+		.lp3 .btn, .lp3 .btn-line { position: relative; overflow: hidden; min-height: 48px; padding: 10px 50px 10px 24px; font-size: 22px; font-weight: 700; }
+		.lp3 .btn-line .chev, .lp3 .btn .chev { position: absolute; right: 20px; top: 50%; transform: translateY(-50%); width: 26px; height: 26px; }
+		.lp3 .btn { color: #fff; background: #50cdc3; box-shadow: none; z-index: 0; }
+		.lp3 .btn::before, .lp3 .cta::before { content: ""; position: absolute; left: 0; right: 0; top: 0; bottom: 0; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0 H100 V42 Q50 18 0 42 Z' fill='%231bbeb1'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat; z-index: -1; pointer-events: none; }
+		.lp3 .btn::after, .lp3 .cta::after { content: ""; position: absolute; top: -30%; bottom: -30%; left: 0; width: 22%; background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.95) 50%, rgba(255, 255, 255, 0)); z-index: 1; opacity: 0; transform: translateX(-120%) rotate(25deg); animation: lp3-shine 3s ease-in-out infinite; pointer-events: none; }
+		@keyframes lp3-shine { 0% { transform: translateX(-120%) rotate(25deg); opacity: 0; } 15% { opacity: 1; } 50% { transform: translateX(520%) rotate(25deg); opacity: 1; } 60%, 100% { transform: translateX(520%) rotate(25deg); opacity: 0; } }
+		.lp3 .btn-row { display: flex; gap: 12px; margin-top: 16px; }
+		.lp3 .btn-row .btn-line { flex: 1; }
+		.lp3 .btn-row .btn { flex: 1.4; }
+		.lp3 .cta { display: block; text-align: center; background: var(--teal); color: #fff; text-decoration: none; padding: 14px; border-radius: 999px; font-weight: 700; margin-top: 16px; }
+		.lp3 .cta { position: relative; overflow: hidden; z-index: 0; background: #50cdc3; box-shadow: none; }
+		.lp3 .rank-band { background: linear-gradient(180deg, #dcecfb 0%, #f3ecf7 45%, #fbe3e3 100%); border-radius: 40px; padding: 22px 16px 16px; margin: 16px 0 0; }
+		.lp3 .rank-card, .lp3 .detail-card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 22px 20px; margin: 0 0 20px; scroll-margin-top: 60px; }
+		.lp3 .rank-card.gold, .lp3 .detail-card.gold { border: 3px solid var(--gold); }
+		.lp3 .rank-top { display: flex; gap: 16px; align-items: center; }
+		.lp3 .rank-badge { flex: 0 0 auto; color: #fff; font-weight: 700; font-size: 16px; padding: 8px 12px 6px; border-radius: 6px; text-align: center; line-height: 1.2; }
+		.lp3 .rank-badge .crown { display: block; font-size: 22px; color: #fff; }
+		.lp3 .b1 { background: var(--gold); }
+		.lp3 .b2 { background: #b3ac98; }
+		.lp3 .b3 { background: #9c8a5c; }
+		.lp3 .tagline { font-size: 15px; margin: 12px 0 0; }
+		.lp3 .point { font-size: 14px; margin: 14px 0 0; background: #fafafa; border-radius: 8px; padding: 12px 14px; }
+		.lp3 table.summary th { background: var(--head); text-align: center; font-weight: 600; }
+		.lp3 table.summary td { text-align: center; }
+		.lp3 table.summary { table-layout: fixed; }
+		.lp3 table.summary th, .lp3 table.summary td { width: 33.333%; }
+		.lp3 .rank-head { flex: 1; min-width: 0; }
+		.lp3 .rank-head h3 { margin: 0; }
+		.lp3 .rank-top .tagline { margin: 6px 0 0; font-size: 16px; line-height: 1.7; color: #333; }
+		.lp3 .rank-head h3 { font-size: 34px; }
+		.lp3 table.summary { font-size: 16px; }
+		.lp3 .rank-badge img.medal { height: 100px; width: auto; vertical-align: middle; }
+		.lp3 .rank-badge { background: transparent !important; padding: 0; border: 0; }
+		.lp3 .rank-top { gap: 22px; }
+		.lp3 .rank-badge { flex: 0 0 116px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+		.lp3 table.summary .mk-img { display: block; height: 56px; width: auto; margin: 0 auto 4px; }
+		.lp3 table.summary .mk { display: block; font-size: 20px; font-weight: 700; line-height: 1.2; color: var(--gold); margin-bottom: 4px; }
+		.lp3 table.summary .mk.na { color: #888; }
+		.lp3 .mach-row { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 10px 0 6px; }
+		.lp3 .mach-card { flex: 0 0 100%; scroll-snap-align: start; display: flex; gap: 14px; align-items: center; border: 1px solid var(--line); border-radius: 14px; padding: 14px; background: #fff; box-sizing: border-box; }
+		.lp3 .mach-img { width: 160px; max-width: 42%; height: auto; flex: 0 0 auto; object-fit: contain; }
+		.lp3 .mach-body { flex: 1; min-width: 0; }
+		.lp3 .mach-body h5 { margin: 0 0 8px; font-size: 16px; font-weight: 700; color: #172641; }
+		.lp3 .mach-body dl { margin: 0; display: grid; gap: 6px; }
+		.lp3 .mach-body dl > div { display: grid; grid-template-columns: 96px 1fr; align-items: stretch; }
+		.lp3 .mach-body dt { background: #e8eefb; color: #172641; font-weight: 700; font-size: 13px; padding: 6px 4px; border-radius: 4px; text-align: center; }
+		.lp3 .mach-sym { width: 22px; height: 22px; vertical-align: middle; margin-right: 2px; }
+		.lp3 .mach-body dd { margin: 0; padding: 6px 10px; font-size: 13px; color: #333; line-height: 1.5; }
+		.lp3 .mach-wrap { position: relative; padding: 0 46px; }
+		.lp3 .mach-row { scrollbar-width: none; }
+		.lp3 .mach-row::-webkit-scrollbar { display: none; }
+		.lp3 .mach-prev, .lp3 .mach-next { position: absolute; top: calc(50% - 9px); transform: translateY(-50%); width: 56px; height: 56px; border-radius: 50%; border: 1px solid #ccc; background: #fff; color: #4ea7d9; font-size: 52px; line-height: 1; cursor: pointer; z-index: 2; padding: 0 0 6px; display: flex; align-items: center; justify-content: center; }
+		.lp3 .mach-prev { left: 18px; }
+		.lp3 .mach-next { right: 18px; }
+		.lp3 .mach-prev:disabled, .lp3 .mach-next:disabled { opacity: .3; cursor: default; }
+		.lp3 .mach-dots { display: flex; justify-content: center; gap: 8px; margin-top: 8px; }
+		.lp3 .mach-dot { width: 9px; height: 9px; border-radius: 50%; border: 0; padding: 0; background: #ccc; cursor: pointer; }
+		.lp3 .mach-dot.on { background: #4ea7d9; }
+		.lp3 .mach-body dl > .mach-star { grid-template-columns: 96px 1fr; }
+		.lp3 .mach-body .mach-star dt { background: #f0f0f0; color: #172641; }
+		.lp3 .mach-body .mach-star dd { background: #f0f0f0; color: #f5b400; font-size: 16px; }
+		.lp3 .mach-body .mach-star dd small { color: #555; font-size: 11px; }
+		.lp3 .src-note { font-size: 12px; color: #555; text-align: right; margin: 6px 4px 0; }
+		.lp3 .dt-lbl { display: inline-block; background: #e8eefb; color: #172641; font-weight: 700; font-size: 12px; padding: 2px 8px; border-radius: 4px; margin: 6px 0 2px; }
+		.lp3 .gtag { display: inline-block; font-size: 11px; font-weight: 700; line-height: 1; padding: 3px 7px; border-radius: 4px; margin-right: 6px; vertical-align: 1px; white-space: nowrap; }
+		.lp3 .gtag--name { background: #e8eefb; color: #172641; }
+		.lp3 .dt-m:has(> .gtag--name) { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; }
+		.lp3 table.summary .mk.rev { color: #172641; font-size: 20px; }
+		.lp3 table.summary small { font-size: 12px; color: #555; }
+		.lp3 table.summary .rev-label { display: block; font-size: 13px; color: #333; }
+		.lp3 table.detail th { width: 32%; background: #fafafa; color: var(--sub); font-weight: 600; }
+		.lp3 .price { font-variant-numeric: tabular-nums; }
+		.lp3 table.compare { font-size: 13px; }
+		.lp3 table.compare th { background: var(--head); width: 26%; text-align: left; }
+		.lp3 table.compare thead th { text-align: center; }
+		.lp3 table.compare td { text-align: center; }
+		.lp3 table.compare td.c1, .lp3 table.compare thead th.c1 { border: 3px solid var(--gold); }
+		.lp3 table.compare .cta-row td { text-align: center; }
+		.lp3 table.compare th.c1 { border: 3px solid var(--gold); }
+		.lp3 h3.tbl-title { font-size: 16px; margin: 20px 0 4px; }
+			.dt-root .dt-wrap{background:#fff;border:1px solid #d9dee4;border-radius:10px;overflow-x:auto}
+			.dt-root table{border-collapse:separate;border-spacing:0;width:100%;min-width:760px}
+			.dt-root th,.dt-root td{vertical-align:top;text-align:left;border-bottom:1px solid #e6e9ed;border-right:1px solid #e6e9ed;padding:10px 12px;font-size:14px}
+			.dt-root tr>:last-child{border-right:0}
+			.dt-root tbody tr:last-child>*{border-bottom:0}
+			.dt-root thead th{color:#1f2933;background:#eef1f4}
+			.dt-root th.dt-corner{background:#eef1f4;border-bottom:1px solid #e6e9ed;width:96px;min-width:96px}
+			.dt-root th.dt-grp{text-align:center;color:#1f2933;background:#dfe5eb;border-bottom:1px solid #cfd6de;font-size:13px;font-weight:700}
+			.dt-root th.dt-name{text-align:center;background:#f6f8fa;width:25%;font-size:14px;font-weight:700;line-height:1.45}
+			.dt-root tbody th{background:#f6f8fa;width:96px;min-width:96px;font-size:13px;font-weight:700;position:sticky;left:0}
+			.dt-root .dt-p{font-size:16px;font-weight:700;display:block}
+			.dt-root .dt-s{color:#5b6773;font-size:12px;display:block}
+			.dt-root tr.dt-price td{background:#fff}
+			.dt-root tr.dt-point td{color:#33404c;font-size:13px}
+			.dt-root .dt-btnrow td{text-align:center;vertical-align:middle}
+			.dt-root td a.dt-btn{color:#17402a;text-align:center;background:#90d6a2;border-radius:999px;padding:11px 30px 11px 14px;font-size:14px;font-weight:700;line-height:1.45;text-decoration:none;display:block;position:relative;top:0;box-shadow:0 4px #62b077}
+			.dt-root td a.dt-btn:hover{top:2px;box-shadow:0 2px #62b077}
+			.dt-root td a.dt-btn span{display:block}
+			.dt-root td a.dt-btn .dt-ch{font-size:22px;line-height:1;position:absolute;top:50%;right:12px;transform:translateY(-50%)}
+			.dt-root .dt-note{color:#5b6773;margin:8px 2px 0;font-size:12px;line-height:1.6}
+			@media (width<=640px){
+			  .dt-root th,.dt-root td{padding:8px 9px}
+			  .dt-root table{min-width:700px}
+			  .dt-root .dt-p{font-size:15px}
+			}
+			.dt-root td,.dt-root th{font-size:13px}
+			.dt-root tr.dt-hl td,.dt-root tr.dt-hl th{background:#fff8ec}
+			.dt-root span.dt-hot{color:#7a4a05;background:#fde7c8;border-radius:6px;margin-bottom:3px;padding:1px 8px;font-size:12px;font-weight:700;display:inline-block}
+			.dt-root span.dt-no{color:#5b6773;background:#eceff2;border-radius:6px;margin-bottom:3px;padding:1px 8px;font-size:12px;font-weight:700;display:inline-block}
+			.dt-root tr.dt-no td,.dt-root tr.dt-no th{color:#7b8794;background:#f3f5f8}
+			.dt-root thead th{position:static}
+			.dt-root tbody tr>th:first-child,.dt-root thead tr+tr>th:first-child{z-index:2;position:sticky;left:0}
+			.dt-root tbody tr>th:first-child{box-shadow:1px 0 #d9dee4}
+			.dt-root th.dt-corner2{background:#eef1f4;border-bottom:1px solid #e6e9ed}
+			.dt-root thead th:first-child{z-index:3;position:sticky;left:0;box-shadow:1px 0 #d9dee4}
+			.dt-root thead th:first-child,.dt-root tbody tr>th:first-child,.dt-root th.dt-corner,.dt-root th.dt-corner2{word-break:break-all;width:44px;min-width:44px;max-width:44px;padding:6px 3px;font-size:11px;line-height:1.35}
+			.dt-root .dt-row{flex-direction:column;gap:16px;display:flex}
+			.dt-root .dt-row a.dt-btn{color:#17402a;text-align:center;background:#90d6a2;border-radius:999px;width:100%;padding:16px 56px;font-size:17px;font-weight:700;line-height:1.45;text-decoration:none;display:block;position:relative;top:0;box-shadow:0 4px #62b077}
+			.dt-root .dt-row a.dt-btn:hover{top:2px;box-shadow:0 2px #62b077}
+			.dt-root .dt-row a.dt-btn .dt-ch{font-size:26px;line-height:1;position:absolute;top:50%;right:28px;transform:translateY(-50%)}
+			.dt-root .dt-row a.dt-btn span,.dt-root .dt-row a.dt-btn .dt-ch{display:block}
+			.dt-root{word-break:normal;margin:1.25em 0}
+			.dt-root .dt-wrap{-webkit-overflow-scrolling:touch}
+			.dt-root table{color:#1f2933;margin:0;font-family:inherit;line-height:1.6}
+			.dt-root th,.dt-root td{color:#1f2933;font-weight:400}
+			.dt-root tbody th,.dt-root thead th{font-weight:700}
+			.dt-root .dt-note{margin:8px 2px 0}
+			.dt-root caption{caption-side:top;text-align:left;color:#1f2933;background:#fff;border-bottom:1px solid #e6e9ed;padding:10px 12px;font-size:15px;font-weight:700}
+			.dt-root caption span{color:#5b6773;margin-top:2px;font-size:12px;font-weight:400;display:block}
+			.dt-root th,.dt-root td{padding:5px 6px}
+			.dt-root table{min-width:560px}
+			.dt-root thead th:first-child,.dt-root tbody tr>th:first-child,.dt-root th.dt-corner,.dt-root th.dt-corner2{padding:5px 3px;font-size:11px}
+			@media (width<=640px){
+			  .dt-root th,.dt-root td{padding:4px 5px;font-size:12px;line-height:1.4}
+			  .dt-root table{min-width:520px}
+			  .dt-root .dt-p{font-size:13px}
+			  .dt-root thead th:first-child,.dt-root tbody tr>th:first-child,.dt-root th.dt-corner,.dt-root th.dt-corner2{padding:4px 2px;font-size:11px}
+			  .dt-root caption{padding:6px 8px;font-size:14px}
+			}
+			@media (width>=641px){
+			  .dt-root th,.dt-root td{padding:7px 9px;font-size:13px}
+			  .dt-root thead th:first-child,.dt-root tbody tr>th:first-child,.dt-root th.dt-corner,.dt-root th.dt-corner2{word-break:normal;width:112px;min-width:112px;max-width:112px;padding:7px 9px;font-size:13px;line-height:1.45}
+			}
+			@media (width<=640px){
+			  .dt-root th,.dt-root td{padding:3px 4px;font-size:11px;line-height:1.35}
+			  .dt-root thead th:first-child,.dt-root tbody tr>th:first-child,.dt-root th.dt-corner,.dt-root th.dt-corner2{width:42px;min-width:42px;max-width:42px;padding:3px 2px;font-size:10px;line-height:1.3}
+			  .dt-root th.dt-grp,.dt-root th.dt-name{font-size:11px}
+			  .dt-root .dt-hot,.dt-root .dt-no{padding:0 5px;font-size:10px}
+			  .dt-root .dt-p{font-size:12px}
+			  .dt-root .dt-s{font-size:10px}
+			  .dt-root table{min-width:480px}
+			}
+			.dt-root{position:relative}
+			.dt-root caption{padding-right:48px}
+			.dt-fs-btn{z-index:5;color:#1f2933;cursor:pointer;background:#fffffff2;border:1px solid #b8c2cc;border-radius:50%;justify-content:center;align-items:center;width:30px;height:30px;padding:0;display:flex;position:absolute;top:6px;right:6px;box-shadow:0 1px 3px #00000026}
+			.dt-fs-btn:hover{background:#f3f5f8}
+			.dt-fs-btn:after{content:"";position:absolute;inset:-7px}
+			.dt-fs-overlay{z-index:2000;background:#fff;flex-direction:column;display:flex;position:fixed;inset:0}
+			.dt-fs-bar{background:#fff;border-bottom:1px solid #e6e9ed;flex:none;justify-content:flex-end;align-items:center;gap:8px;padding:8px 10px;display:flex}
+			.dt-fs-ctl{color:#fff;cursor:pointer;background:#1f1f1f;border:0;border-radius:50%;width:40px;height:40px;padding:0;font-size:22px;font-weight:700;line-height:1}
+			.dt-fs-close{color:#fff;cursor:pointer;background:#1f1f1f;border:0;border-radius:999px;height:40px;padding:0 16px;font-size:14px;font-weight:700}
+			.dt-fs-scroll{-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y;flex:1;min-height:0;overflow:auto}
+			.dt-root.dt-fs{margin:0;padding:8px}
+			.dt-root.dt-fs .dt-wrap{border:0;border-radius:0;overflow:visible}
+			.dt-root.dt-fs table{min-width:720px}
+			.dt-root.dt-fs th,.dt-root.dt-fs td{padding:7px 9px;font-size:14px;line-height:1.5}
+			.dt-root.dt-fs thead th:first-child,.dt-root.dt-fs tbody tr>th:first-child,.dt-root.dt-fs th.dt-corner,.dt-root.dt-fs th.dt-corner2{word-break:normal;width:104px;min-width:104px;max-width:104px;padding:7px 8px;font-size:13px;line-height:1.45}
+			.dt-root.dt-fs thead th{z-index:2;position:sticky;top:0}
+			.dt-root.dt-fs thead th:first-child{z-index:4}
+			.dt-root.dt-fs caption{padding-right:12px}
+			.dt-root .dt-stack{flex-direction:column;gap:8px;display:flex}
+			.dt-root .dt-btnrow td{vertical-align:top}
+			.dt-root .dt-btnrow td a.dt-btn{padding:9px 22px 9px 8px;font-size:13px;line-height:1.4}
+			.dt-root .dt-btnrow td a.dt-btn span+span{font-size:12px}
+			.dt-root .dt-btnrow td a.dt-btn .dt-ch{font-size:18px;right:8px}
+			@media (width>=641px){
+			  .dt-root tr.dt-mach td{font-size:13px}
+			}
+			.dt-tabs{margin:1.25em 0}
+			.dt-tabs__tabs{border-bottom:2px solid #1f8a6e;gap:4px;margin:0;display:flex;position:relative}
+			.dt-tabs__tab{color:#172641;cursor:pointer;background:#7cdaba;border:1px solid #7cdaba;border-bottom:0;border-radius:10px 10px 0 0;flex:1 1 0;padding:11px 8px;font-family:inherit;font-size:15px;font-weight:700;line-height:1.4}
+			.dt-tabs__tab:hover{background:#6bcfae;border-color:#6bcfae}
+			.dt-tabs__tab[aria-selected=true]{color:#fff;background:#176d56;border-color:#176d56}
+			.dt-tabs__tab:focus-visible{outline-offset:2px;outline:2px solid #7cdaba}
+			.dt-tabs [hidden]{display:none}
+			.dt-tabs .dt-root{margin:0}
+			.dt-tabs .dt-root table{min-width:680px}
+			.dt-tabs .dt-root td{vertical-align:middle;font-size:13px}
+			.dt-tabs .dt-root thead th:first-child,.dt-tabs .dt-root tbody tr>th:first-child{text-align:center;vertical-align:middle;width:140px;min-width:140px;max-width:140px;padding:8px 6px}
+			.dt-tabs .dt-logoline{justify-content:center;align-items:center;gap:6px;display:flex}
+			.dt-tabs .dt-logo img{width:100px;height:auto;margin:0 auto;display:block}
+			.dt-tabs .dt-logo img:not(.dt-rank){background:#fff}
+			.dt-tabs .dt-logo img.dt-rank{flex:none;width:24px;height:auto;margin:0}
+			.dt-tabs .dt-logo a.dt-name{color:#172641;margin-top:5px;font-size:12px;font-weight:700;line-height:1.35;text-decoration:underline;display:block}
+			.dt-tabs .dt-root td small{color:#5b6773;margin-top:2px;font-size:11px;line-height:1.45;display:block}
+			.dt-tabs .dt-root td a.dt-mini{box-sizing:border-box;white-space:nowrap;color:#172641;text-align:center;background:#90d6a2;border-radius:999px;width:76px;margin:0 auto;padding:8px 4px;font-size:12px;font-weight:700;line-height:1.3;text-decoration:none;display:block;box-shadow:0 3px #62b077}
+			.dt-tabs .dt-root td a.dt-mini:hover{transform:translateY(2px);box-shadow:0 1px #62b077}
+			@media (width<=640px){
+			  .dt-tabs__tab{padding:10px 4px;font-size:13px}
+			  .dt-tabs .dt-root thead th:first-child,.dt-tabs .dt-root tbody tr>th:first-child{width:104px;min-width:104px;max-width:104px;padding:5px 3px}
+			  .dt-tabs .dt-logo img{width:64px}
+			  .dt-tabs .dt-logo img.dt-rank{width:20px}
+			  .dt-tabs .dt-logo a.dt-name{font-size:11px}
+			  .dt-tabs .dt-root td{font-size:12px}
+			  .dt-tabs .dt-root table{min-width:600px}
+			}
+			.dt-tabs__note{color:#5b6773;margin:8px 2px 0;font-size:12px;line-height:1.6}
+			.dt-root .dt-stores{margin-top:6px}
+			.dt-root .dt-stores__label{color:#172641;margin-bottom:3px;font-size:11px;display:block}
+			.dt-root .dt-stores__btn{color:#172641;width:100%;font:inherit;text-align:left;cursor:pointer;background:#fff;border:1px solid #cfd6de;border-radius:6px;justify-content:space-between;align-items:center;padding:4px 8px;font-size:11px;font-weight:400;line-height:1.4;display:flex}
+			.dt-root a.dt-stores__btn{box-sizing:border-box;text-decoration:none}
+			.dt-root .dt-stores__btn:after{content:"›";color:#5b6773;margin-left:6px;font-size:13px}
+			.dt-root .dt-stores ul{background:#fff;border:1px solid #e6e9ed;border-radius:6px;max-height:170px;margin:4px 0 0;padding:0;list-style:none;overflow-y:auto}
+			.dt-root .dt-stores li{margin:0;padding:0;list-style:none}
+			.dt-root .dt-stores li:before{content:none;display:none}
+			.dt-root .dt-stores li::marker{content:none;display:none}
+			.dt-root .dt-stores ul{padding-left:0}
+			.dt-root .dt-stores li a{color:#172641;border-bottom:1px solid #f0f2f5;padding:3px 8px;font-size:11px;line-height:1.4;text-decoration:none;display:block}
+			.dt-root .dt-stores li:last-child a{border-bottom:0}
+			.dt-root .dt-stores li a:hover{background:#f1faf6;text-decoration:underline}
+			.dt-tabs [data-tab-title^=料金] table{table-layout:fixed;min-width:560px}
+			.dt-tabs [data-tab-title^=料金] thead th:first-child{width:140px}
+			.dt-tabs [data-tab-title=料金（ヒゲ）] thead th:nth-child(n+2):nth-child(-n+4){width:calc(33.3333% - 78.6667px)}
+			.dt-tabs [data-tab-title=料金（全身・VIO）] thead th:nth-child(n+2):nth-child(-n+3){width:calc(50% - 118px)}
+			.dt-tabs [data-tab-title=料金（ヒゲ）] thead th:nth-child(5),.dt-tabs [data-tab-title=料金（全身・VIO）] thead th:nth-child(4){width:96px}
+			.dt-tabs [data-tab-title^=料金] td{white-space:nowrap;padding:8px 10px}
+			.dt-tabs [data-tab-title^=料金] td small{white-space:normal}
+			.dt-m{margin:0 0 3px;line-height:1.55}
+			.dt-tag{color:#fff;vertical-align:1px;white-space:nowrap;border-radius:999px;margin-right:4px;padding:0 6px;font-size:10px;font-weight:700;line-height:17px;display:inline-block}
+			.dt-tag--heat{background:#b54812}
+			.dt-tag--store{background:#176da1}
+			.dt-tag--both{background:linear-gradient(90deg,#b54812 50%,#176da1 50%)}
+			.dt-notes{color:#525e6b;margin:8px 2px 0;line-height:1.7}
+			.dt-notes small{font-size:11px;display:block}
+			.dt-p span{display:block}
+			.dt-r{color:#525e6b;font-size:11px;font-weight:400;display:inline}
+			.dt-m{justify-content:flex-start;align-items:flex-start;gap:4px;display:flex}
+			.dt-m .dt-tag{flex:none;margin-top:2px;margin-right:0}
+			.dt-tabs .dt-root thead th{border-bottom:1px solid #b9c3ce;border-right:1px solid #b9c3ce}
+			.dt-tabs .dt-root thead th:last-child{border-right:0}
+			.dt-root .dt-stores__btn{justify-content:center}
+			.dt-modal{z-index:9999;background:#0f19238c;justify-content:center;align-items:center;padding:16px;display:flex;position:fixed;inset:0}
+			.dt-modal__box{background:#fff;border-radius:12px;flex-direction:column;width:min(640px,100%);max-height:min(80vh,640px);display:flex;overflow:hidden;box-shadow:0 10px 40px #0000004d}
+			.dt-modal__head{border-bottom:1px solid #e6e9ed;justify-content:space-between;align-items:center;gap:8px;padding:12px 16px;font-size:15px;display:flex}
+			.dt-modal__close{color:#1f2933;cursor:pointer;background:#eef1f4;border:0;border-radius:50%;flex:none;width:32px;height:32px;font-size:20px;line-height:1}
+			.dt-modal__body{padding:6px 16px 16px;overflow-y:auto}
+			.dt-modal__reg h4{color:#172641;border-bottom:2px solid #7cdaba;margin:14px 0 6px;padding:0 0 4px;font-size:13px}
+			.dt-modal__reg ul{flex-wrap:wrap;gap:6px 8px;margin:0;padding:0;list-style:none;display:flex}
+			.dt-modal__reg li{margin:0}
+			.dt-modal__reg a{color:#172641;background:#f6f8fa;border:1px solid #cfd6de;border-radius:999px;padding:4px 10px;font-size:13px;text-decoration:none;display:block}
+			.dt-modal__reg a:hover{background:#e4f6ef;border-color:#7cdaba}
+			.dt-tabs [data-tab-title=サービス] table{table-layout:auto;min-width:828px}
+			.dt-tabs [data-tab-title=サービス] thead th:nth-child(5){width:96px}
+			.dt-tabs [data-tab-title=サービス] .dt-m{white-space:nowrap}
+			.dt-tabs .dt-root td,.dt-tabs .dt-root tbody tr>th:first-child{padding-top:5px;padding-bottom:5px}
+			.dt-tabs [data-tab-title=サービス] td{padding-left:6px;padding-right:6px;font-size:11.5px;line-height:1.35}
+			.dt-tabs [data-tab-title=サービス] .dt-m{margin:0;line-height:1.35}
+			.dt-tabs [data-tab-title=サービス] .dt-tag{margin-top:0;padding:0 5px;font-size:9px;line-height:14px}
+			.dt-tabs [data-tab-title^=料金] td{padding-top:5px;padding-bottom:5px}
+			.dt-tabs [data-tab-title^=料金] .dt-p{font-size:13px;line-height:1.4}
+			.dt-tabs .dt-root td small.dt-r{font-size:11px;line-height:inherit;color:#525e6b;margin:0 0 0 2px;display:inline}
+			.dt-tabs .dt-root thead th:last-child,.dt-tabs .dt-root tbody tr>td:last-child{width:96px;min-width:96px;max-width:96px}
+			.dt-clogo{margin:0 0 10px}
+			.dt-clogo img{width:100%;height:auto;display:block}
+			.dt-root table.dt-count{min-width:0}
+			.dt-root table.dt-count thead th{text-align:center;color:#1f6f59;font-size:14px}
+			.dt-root table.dt-count tbody th{text-align:center;vertical-align:middle;width:84px;min-width:84px;max-width:84px;font-size:15px}
+			.dt-root table.dt-count td{vertical-align:middle;padding:12px 14px}
+			.dt-g strong{color:#1f2933;margin:0 0 4px;font-size:16px;display:block}
+			.dt-g span{color:#33404c;font-size:13px;line-height:1.7;display:block}
+			.dt-root table.dt-spec{min-width:0}
+			.dt-root table.dt-spec thead th{text-align:center;color:#1f6f59;font-size:13px}
+			.dt-root table.dt-spec tbody th{text-align:left;vertical-align:top;word-break:normal;background:#f6f8fa;width:96px;min-width:96px;max-width:96px;padding:8px 10px;font-size:13px;position:static}
+			.dt-root table.dt-spec td{vertical-align:top;padding:8px 10px;font-size:13px;line-height:1.6}
+			.dt-root table.dt-spec.dt-p4 td{text-align:center;vertical-align:middle}
+			.dt-root table.dt-spec.dt-p4 .dt-g strong{font-size:15px}
+			.dt-root table.dt-goal tbody th{width:128px;min-width:128px;max-width:128px}
+			.dt-root table.dt-goal tbody th small{color:#525e6b;margin-top:2px;font-size:11px;font-weight:400;display:block}
+			@media (width<=640px){
+			  .dt-root table.dt-goal tbody th{width:104px;min-width:104px;max-width:104px;font-size:12px}
+			  .dt-root table.dt-goal td{font-size:12px}
+			}
+			.dt-root table.dt-spec .dt-m{margin:0 0 3px}
+			.dt-root table.dt-spec small.dt-r{color:#525e6b;font-size:11px}
+			.emdash-html-block:has(>.dt-pts){margin-top:4px!important;margin-bottom:12px!important}
+			.prose p:has(+.emdash-html-block>.dt-pts),article p:has(+.emdash-html-block>.dt-pts){margin-bottom:4px!important}
+			.dt-pts{gap:6px;display:grid;margin:0!important}
+			.dt-pt{background:#f3fbf8;border:1px solid #cdeee2;border-left:4px solid #7cdaba;border-radius:8px;align-items:flex-start;gap:10px;padding:8px 12px;display:flex}
+			.dt-pt__n{color:#172641;text-align:center;background:#7cdaba;border-radius:50%;flex:none;width:24px;height:24px;font-size:13px;font-weight:700;line-height:24px}
+			.dt-pt__b strong{color:#172641;margin:0 0 2px;font-size:14px;display:block}
+			.dt-pt__b p{color:#33404c;margin:0;font-size:13px;line-height:1.55}
+			.dt-root table.dt-spec .dt-k{color:#525e6b;flex:none;width:7.2em;font-size:12px;display:inline-block}
+			.dt-root table.dt-spec .dt-v{font-weight:700}
+			.dt-tabs [data-tab-title=サービス] table{table-layout:fixed;width:100%;min-width:828px}
+			.dt-tabs [data-tab-title=サービス] thead th:nth-child(2){width:235px}
+			.dt-tabs [data-tab-title=サービス] thead th:nth-child(3){width:148px}
+			.dt-tabs [data-tab-title=サービス] tbody td:nth-child(3) .dt-m,.dt-tabs [data-tab-title=サービス] tbody td:nth-child(4) .dt-m{white-space:normal}
+			.dt-map-panel{background:#fff;border:1px solid #cdeee2;border-top:0;border-radius:0 0 10px 10px;padding:14px}
+			.dt-map-desc{color:#33404c;margin:0 0 10px;font-size:13px;line-height:1.65}
+			.dt-map-box{background:#f3f5f7;border:1px solid #d8dee4;border-radius:8px;width:100%;min-height:420px;overflow:hidden}
+			.dt-map-box iframe{border:0;width:100%;height:420px;display:block}
+			.dt-map-box a.dt-map-embed{color:#176d56;justify-content:center;align-items:center;width:100%;height:420px;font-weight:700;text-decoration:underline;display:flex}
+			.dt-map-facade{background:#f3f5f7;justify-content:center;align-items:center;width:100%;height:420px;display:flex}
+			.dt-map-btn{color:#fff;cursor:pointer;background:#176d56;border:0;border-radius:999px;min-height:44px;padding:.6rem 1.4rem;font-size:.9375rem;font-weight:700}
+			.dt-map-btn:hover{background:#125643}
+			.dt-map-list{margin:12px 0 2px;padding-left:20px}
+			.dt-map-list li{margin:6px 0;font-size:14px;line-height:1.6}
+			.dt-map-list a{color:#172641;text-decoration:underline}
+			.dt-map-list small{color:#5b6773;margin-top:2px;font-size:12px;display:block}
+			@media (width<=640px){
+			  .dt-map-tabs .dt-tabs__tab{padding:9px 2px;font-size:12px}
+			  .dt-map-panel{padding:10px}
+			  .dt-map-box,.dt-map-box iframe,.dt-map-box a.dt-map-embed,.dt-map-facade{height:340px;min-height:340px}
+			}
+			.dt-tabs [data-tab-title=仕様] table,.dt-tabs [data-tab-title=効果・痛み] table,.dt-tabs [data-tab-title=価格・承認] table{table-layout:fixed;min-width:640px}
+			.dt-tabs [data-tab-title=仕様] thead th:first-child,.dt-tabs [data-tab-title=仕様] tbody tr>th:first-child{width:19%;min-width:0;max-width:none}
+			.dt-tabs [data-tab-title=仕様] thead th:nth-child(2){width:17%}
+			.dt-tabs [data-tab-title=仕様] thead th:nth-child(3){width:27%}
+			.dt-tabs [data-tab-title=仕様] thead th:nth-child(4){width:37%}
+			.dt-tabs [data-tab-title=効果・痛み] thead th:first-child,.dt-tabs [data-tab-title=効果・痛み] tbody tr>th:first-child{width:19%;min-width:0;max-width:none}
+			.dt-tabs [data-tab-title=効果・痛み] thead th:nth-child(2),.dt-tabs [data-tab-title=効果・痛み] thead th:nth-child(3),.dt-tabs [data-tab-title=効果・痛み] thead th:nth-child(4),.dt-tabs [data-tab-title=効果・痛み] thead th:nth-child(5){width:20.25%}
+			.dt-tabs [data-tab-title=価格・承認] thead th:first-child,.dt-tabs [data-tab-title=価格・承認] tbody tr>th:first-child{width:19%;min-width:0;max-width:none}
+			.dt-tabs [data-tab-title=価格・承認] thead th:nth-child(2){width:30%}
+			.dt-tabs [data-tab-title=価格・承認] thead th:nth-child(3){width:22%}
+			.dt-tabs [data-tab-title=価格・承認] thead th:nth-child(4){width:29%}
+			.dt-r{white-space:nowrap;border-radius:999px;padding:1px 10px;font-size:12px;font-weight:700;line-height:20px;display:inline-block}
+			.dt-r--3{color:#fff;background:#176d56}
+			.dt-r--2{color:#0f3d30;background:#8fd0b3}
+			.dt-r--1{color:#33404c;background:#e3e7eb}
+			.dt-r--0{color:#fff;background:#c0562b}
+			.lp-dt input[type="radio"] { display: none; }
+			.lp-dt { display: grid; }
+			.lp-dt > input[type="radio"] { display: none; }
+			.lp-dt > .dt-tabs__tabs { grid-row: 1; grid-column: 1; }
+			.lp-dt > .lp-panel { display: block; grid-row: 2; grid-column: 1; visibility: hidden; min-width: 0; }
+			.lp-dt #lt1:checked ~ .lp-panel-1, .lp-dt #lt2:checked ~ .lp-panel-2, .lp-dt #lt3:checked ~ .lp-panel-3 { visibility: visible; }
+			.lp-dt #lt1:checked ~ .dt-tabs__tabs label[for="lt1"], .lp-dt #lt2:checked ~ .dt-tabs__tabs label[for="lt2"], .lp-dt #lt3:checked ~ .dt-tabs__tabs label[for="lt3"] { color: #fff; background: #2f5597; border-color: #2f5597; }
+			.lp-dt .dt-tabs__tab { cursor: pointer; }
+			.lp-dt .dt-tabs__tabs { border-bottom: 2px solid #b9c3ce; }
+			.lp-dt .dt-tabs__tab { background: #e8eefb; border-color: #e8eefb; color: #1f2933; }
+			.lp-dt .dt-root td a.dt-mini { background: #1db7aa; color: #fff; }
+			.lp-dt .dt-root td a.dt-mini:hover { box-shadow: 0 1px #17998d; }
+			.lp-dt .dt-root td a.dt-mini { position: relative; overflow: hidden; z-index: 0; background: #50cdc3; color: #fff; box-shadow: none; }
+			.lp-dt .dt-root td a.dt-mini::before { content: ""; position: absolute; left: 0; right: 0; top: 0; bottom: 0; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0 H100 V42 Q50 18 0 42 Z' fill='%231bbeb1'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat; z-index: -1; pointer-events: none; }
+			.lp-dt .dt-root td a.dt-mini::after { content: ""; position: absolute; top: -30%; bottom: -30%; left: 0; width: 22%; background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.95) 50%, rgba(255, 255, 255, 0)); z-index: 1; opacity: 0; transform: translateX(-120%) rotate(25deg); animation: lp3-shine 3s ease-in-out infinite; pointer-events: none; }
+		.lp3 .rk { display: inline-block; width: 20px; height: 20px; line-height: 20px; border-radius: 50%; text-align: center; color: #fff; background: var(--gold); font-size: 12px; margin-right: 6px; }
+		.lp3 .pbtn { display: inline-block; background: #1f6f5c; color: #fff; text-decoration: none; padding: 8px 10px; border-radius: 999px; font-weight: 700; font-size: 12px; white-space: nowrap; }
+		.lp3 .notes { font-size: 13px; color: var(--sub); background: #fff; border-radius: 8px; padding: 12px 12px 12px 30px; }
+		.lp3 .notes li { margin-bottom: 4px; }
+	</style>
+</LpStandalone>

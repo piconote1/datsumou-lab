@@ -15,6 +15,8 @@ const HOME_DESCRIPTION =
 	"医療脱毛クリニックを選ぶときの確認ポイントを、公式に公開されている情報をもとに整理するサイト。料金・追加費用・契約と解約・脱毛機・通い方まで、決める順番に沿って解説します。";
 const homeCanonical = `${Astro.url.origin}/`;
 const homeImage = `${Astro.url.origin}/brand/og-default.png`;
+// ヒーローの「料金・条件を比較する」は、サイトごとの比較LPへ（メンズは mens- のホスト）。
+const compareHref = Astro.url.hostname.startsWith("mens-") ? "/posts/zenshin-3in-men" : "/posts/zenshin-3in";
 
 // トップの構成：カテゴリー（大分類）ごとに、トップに出したい記事だけを固定で並べる。
 // 固定にしていない記事は、トップには出ない（各見出しの「すべて見る」ボタンから、カテゴリーのページで読める）。
@@ -25,7 +27,7 @@ const GROUPS: Group[] = [
 		slug: "select",
 		title: "脱毛を選ぶ",
 		featured: true,
-		pinned: ["zenshin-3in", "datsumo-price-compare", "datsumo-gentlemax-pro", "datsumo-tsudo-barai"],
+		pinned: ["zenshin-3in", "zenshin-3in-men", "datsumo-price-compare", "datsumo-gentlemax-pro", "datsumo-tsudo-barai"],
 	},
 	{
 		// 地域別の比較記事（2026-11-20 追加）。専用カテゴリー「地域で選ぶ」（slug: region）。
@@ -91,7 +93,7 @@ const labelsOf = (id: string) =>
 					<h1 class="hero__title">{siteShortTitle}</h1>
 					<p class="hero__lead">全身・VIOの料金総額、麻酔・剃毛の追加費用、脱毛機、通いやすさを公式情報で比較</p>
 					<div class="hero__actions">
-						<a href="/posts/datsumo-price-compare" class="hero__cta">料金・条件を比較する</a>
+						<a href={compareHref} class="hero__cta">料金・条件を比較する</a>
 						<a href="/posts/datsumo-selection-guide" class="hero__cta hero__cta--sub">選び方ガイド</a>
 						<a href="/category/region" class="hero__cta hero__cta--sub">地域別で探す</a>
 					</div>
